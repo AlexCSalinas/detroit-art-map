@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "moore-pillars",
+    "title": "Pillars of the Frontier",
+    "artists": "Mario Moore",
+    "year": "2024 · from the series A New Frontier",
+    "medium": "Oil on linen, 84 × 96. Grand Rapids Art Museum, museum purchase (2024.78).",
+    "places": [
+      {
+        "name": "Grand Rapids Art Museum, 101 Monroe Center St NW, Grand Rapids, MI (Level 3, Gallery 6)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum; work in permanent collection",
+        "lat": 42.965033,
+        "lon": -85.670903
+      },
+      {
+        "name": "Flint Institute of Arts, 1120 E Kearsley St, Flint, MI (Revolutionary Times, Jan 21–Apr 14, 2024)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum. Shows the series tour; whether Pillars itself hung in Flint is unverified",
+        "lat": 43.022237,
+        "lon": -83.677567
+      },
+      {
+        "name": "UMMA, 525 S State St, Ann Arbor (Penny Stamps Speaker Series talk, Oct 16, 2025)",
+        "role": "encountered",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public university museum",
+        "lat": 42.275591,
+        "lon": -83.739838
+      },
+      {
+        "name": "Detroit River / early Detroit (historical setting of the fur trade the series addresses)",
+        "role": "history",
+        "geo": "historical",
+        "precision": "area",
+        "precisionReason": "Approximate: the early Detroit riverfront, not a specific site.",
+        "lat": 42.3285,
+        "lon": -83.044
+      },
+      {
+        "name": "Homes of the five women depicted (Moore's family)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Private individuals; no place should be pinned"
+      }
+    ],
+    "geographies": {
+      "physical": "The painting shows the five women in a snowy Michigan landscape (Grand Rapids Art Museum 2024).",
+      "social": "Sitters are five women in Moore's life: his grandmother, sister, wife, mother, and maternal grandmother (Grand Rapids Art Museum 2024).",
+      "historical": "A New Frontier looks at early Detroit, when French colonists established the fur trade along the Detroit River, and the parallel growth of the slave trade, which relied on enslaved Black and Indigenous labor (Grand Rapids Art Museum 2024b).",
+      "material": "Oil on linen; acquired as a museum purchase funded by named donors (incl. Khan and Liza Nedd, Bill and India Manns, Tasha and Will Blackmon, North Star Legacy Group) and general accessions funds (Grand Rapids Art Museum 2024).",
+      "representational": "GRAM describes the series as examining 'the forgotten history of enslaved Black labor in the Detroit fur trade' (paraphrase of Grand Rapids Art Museum 2024)."
+    },
+    "background": "Moore is a Detroit native with a BFA from the College for Creative Studies (2009) and an MFA in Painting from Yale School of Art (2013), and lives and works in Detroit (Grand Rapids Art Museum 2024b). Mario Moore: Revolutionary Times, part of GRAM's Michigan Artist Series, ran April 27–August 18, 2024, curated by Jennifer Wcisel, and comprised A New Republic, Midnight and Canaan, and A New Frontier (Grand Rapids Art Museum 2024b). He is a 2023 Kresge Arts Fellow; his work is in the Detroit Institute of Arts, Studio Museum in Harlem and Princeton University Art Museum collections (UMMA 2025).",
+    "artistWords": [
+      {
+        "quote": "I'm always trying to bridge the gap between the past and the present",
+        "speaker": "Mario Moore",
+        "cite": "Grand Rapids Art Museum 2024"
+      },
+      {
+        "quote": "as democratic as possible",
+        "speaker": "Mario Moore, on his aim for the work",
+        "cite": "Grand Rapids Art Museum 2024"
+      },
+      {
+        "quote": "For me, this work at the Grand Rapids Art Museum asks the public to consider Michigan's important place in American history.",
+        "speaker": "Mario Moore",
+        "cite": "Grand Rapids Art Museum 2024b"
+      },
+      {
+        "quote": "These paintings deftly collapse the past and present and bring the viewer into these important histories.",
+        "speaker": "Jennifer Wcisel, curator",
+        "cite": "Grand Rapids Art Museum 2024b"
+      }
+    ],
+    "connections": [
+      {
+        "to": "umma",
+        "reason": "Moore gave the Penny Stamps Distinguished Speakers Series talk at UMMA's venue, Oct 16, 2025.",
+        "status": "sourced",
+        "cite": "UMMA 2025"
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "Both are Kresge-funded Detroit artists (Moore 2023 Kresge Arts Fellow; Dabls 2011 Fellow, 2022 Eminent Artist).",
+        "status": "sourced",
+        "cite": "UMMA 2025; Christian 2022, 9"
+      },
+      {
+        "to": "cass-corridor",
+        "reason": "Moore's first museum survey, Enriched, opened at the Charles H. Wright Museum, which also shows McGee's United We Stand.",
+        "status": "needs research",
+        "cite": "UMMA 2025"
+      }
+    ],
+    "flags": [
+      "GRAM object page gives dimensions '84 x 96' without units.",
+      "The series A New Frontier described in GRAM press release (Apr 2024) does not mention Pillars of the Frontier by name; the object page links the painting to the series.",
+      "Flint dates come from search excerpts only; FIA page not read.",
+      "The student annotation says 'five women in his family': GRAM lists grandmother, sister, wife, mother, maternal grandmother (wife is family by marriage; two grandmothers).",
+      "The fur-trade riverfront marker is placed approximately by the mapmaker; sources do not give a site.",
+      "Connection to cass-corridor also relies on: Sharp 2022 (search excerpt).",
+      "GRAM gives the dimensions as \"84 x 96\" with no units; inches is likely but comes only from search excerpts."
+    ],
+    "present": {
+      "text": "As of Dec 2, 2026 the GRAM object page lists the work at Level 3, Gallery 6 (on-view status should be rechecked before publishing).",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/moore-pillars-0.jpg",
+        "alt": "Large realist oil painting of five Black women of different generations, wearing fur coats, standing and seated in a snowy Michigan landscape; one woman sketches.",
+        "credit": "Mario Moore, *Pillars of the Frontier*, 2024. Oil on linen, 84 × 96. Grand Rapids Art Museum, museum purchase, 2024.78.",
+        "source": "https://www.artmuseumgr.org/collection/pillars-of-the-frontier"
+      },
+      {
+        "src": "/img/art/moore-pillars-1.jpg",
+        "alt": "Installation view of 'Mario Moore: Revolutionary Times' at GRAM: a docent in a blue apron speaks to a group of visitors in front of a wall of small framed portraits under the wall title 'A New Republic, 2021'.",
+        "credit": "*Mario Moore: Revolutionary Times*, installation view during a gallery chat, Grand Rapids Art Museum, 2024. No photo credit printed.",
+        "source": "https://www.artmuseumgr.org/events/gallery-chat-mario-moore-3"
+      }
+    ]
+  },
+  {
+    "id": "dabls-mbad",
+    "title": "MBAD African Bead Museum",
+    "artists": "Olayami Dabls",
+    "year": "1998–present",
+    "medium": "Outdoor installations and murals of wood, iron, glass, mirror and paint; bead collection",
+    "places": [
+      {
+        "name": "MBAD African Bead Museum, Grand River Ave at W Grand Blvd, Detroit (OSM lists 6559 Grand River Ave)",
+        "role": "made",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public outdoor art site and museum, visible from the street and I-96",
+        "lat": 42.355667,
+        "lon": -83.108122
+      },
+      {
+        "name": "Canton, Mississippi (birthplace)",
+        "role": "history",
+        "geo": "historical",
+        "precision": "area",
+        "precisionReason": "Town-level only; childhood home not pinned",
+        "lat": 32.612602,
+        "lon": -90.036751
+      },
+      {
+        "name": "Former downtown Detroit galleries: David Whitney Building; Dabls' Bead Gallery near Book Cadillac Hotel on Washington Blvd (1985 onward)",
+        "role": "history",
+        "geo": "historical",
+        "precision": "withhold",
+        "precisionReason": "Historical businesses; buildings named but not geocoded here No single mapped location."
+      },
+      {
+        "name": "The Kresge Foundation, 3215 W Big Beaver Rd, Troy, MI",
+        "role": "funding",
+        "geo": "material",
+        "precision": "exact",
+        "precisionReason": "Public foundation office; address printed in the monograph colophon",
+        "lat": 42.56057,
+        "lon": -83.191584
+      }
+    ],
+    "geographies": {
+      "physical": "The campus is a full block of buildings, former row houses and outdoor installations at Grand River and Grand Boulevard; its south side is visible from I-96 (Christian 2022, 18–19).",
+      "social": "Visitors join Dabls on the shop stoop or on tours of the installations; the book says many tourists are white (Christian 2022, 18).",
+      "historical": "Dabls says he arrived in 1998 to a site with 'debris and trash everywhere' and no windows or doors (Christian 2022, 19). The initial property was donated by Ardie Riddick on a handshake (Christian 2022, 56–57).",
+      "material": "Repurposed scraps of wood, iron and glass, broken mirrors, painted dots, lines and African symbols (Christian 2022, 16–18). A $100,000 crowdfunding campaign in late 2018 helped open the first public gallery; architect Lorcan O'Herlihy (LOHA) donated design work (Christian 2022, 19, 96–98). The Eminent Artist Award is an unrestricted $50,000 prize (Christian 2022, 111).",
+      "representational": "The monograph calls the corner 'once a patch of urban desolation' (Christian 2022, 18); Panton lists it with Heidelberg and Corbin as a 'triangular circuit' of projects (Panton 2026)."
+    },
+    "background": "Dabls was born James Arthur Lewis in October 1948 in Canton, Mississippi, and came to Detroit at 'about 10 or 11' (Christian 2022, 29). He opened the first of two downtown galleries in 1985 (Christian 2022, 54). The museum was founded in 1998 and includes a sculpture garden with 18 outdoor installations, the African Bead Gallery, Nkisi House and the 150-foot African Scripted Language Wall (Christian 2022, 110). He was a 2011 Kresge Artist Fellow and the first Fellow to become a Kresge Eminent Artist (2022) (Christian 2022, 9).",
+    "artistWords": [
+      {
+        "quote": "If you say you’re an artist, then there’s a perimeter which you’re working in. If you’re a storyteller, that means there has to be some relevance to whatever you’re doing.",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 13"
+      },
+      {
+        "quote": "I’m telling a story for the community and for myself.",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 13"
+      },
+      {
+        "quote": "Where you have symbols, you don’t necessarily need a lot of words. You let people come and figure out what they need to know",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 16"
+      },
+      {
+        "quote": "The dots represent the children",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 18"
+      },
+      {
+        "quote": "The mirrors are the portals.",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 18"
+      },
+      {
+        "quote": "It was designed just to get people who were driving down Grand River to look",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 18"
+      },
+      {
+        "quote": "When I came here in 1998, people thought I was out of my mind",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 19"
+      },
+      {
+        "quote": "I got it in my head to open a bead museum because I realized beads gave me a softer inroad to expose my people to African culture",
+        "speaker": "Olayami Dabls",
+        "cite": "Christian 2022, 56"
+      },
+      {
+        "quote": "If you mimic or assimilate to someone else’s culture, then your own culture deteriorates",
+        "speaker": "Olayami Dabls (quoted by Christina deRoos)",
+        "cite": "Christian 2022, 110"
+      }
+    ],
+    "connections": [
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Panton places Dabls (Grand River and Grand Boulevard, 1998–present) in a 'triangular circuit' with Guyton's Heidelberg and Matt Corbin.",
+        "status": "sourced",
+        "cite": "Panton 2026"
+      },
+      {
+        "to": "cass-corridor",
+        "reason": "Kresge foreword compares Dabls to 'the late muralist Charles McGee' (2008 Eminent Artist) as artists who altered Detroit's physical landscape.",
+        "status": "sourced",
+        "cite": "Christian 2022, 9, 117"
+      },
+      {
+        "to": "snowden",
+        "reason": "Kresge foreword names the Gilda Awards for early-career artists; that they are named for Snowden is from search excerpts only.",
+        "status": "needs research",
+        "cite": "Christian 2022, 8"
+      }
+    ],
+    "flags": [
+      "Installation title in the monograph is 'Iron Teaching Rocks How to Rust' (p. 18); do not use other versions without a source.",
+      "Street number 6559 Grand River comes from OpenStreetMap, not from the course sources; sources give only the intersection.",
+      "Page numbers are the printed folios from the Lo-Res PDF; PDF page index is about +1.",
+      "Monograph title page reads 'Olayami Dabls’ Grand Vision'; full title likely 'The Culture Keeper: Olayami Dabls’ Grand Vision'. Confirm on the cover before citing."
+    ],
+    "present": {
+      "text": "As of the 2022 monograph: the corner museum building facing Grand River and Grand Boulevard had not opened for lack of resources, COVID-19 halted gallery activities, and renovation plans by LOHA were pending (Christian 2022, 19, 21, 96–98). Current 2026 status not verified.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/dabls-mbad-0.jpg",
+        "alt": "Mural-covered walls at the MBAD campus (the African Scripted Language Wall), with mirror fragments, symbols and red and black lettering, on a grassy lot.",
+        "credit": "Olayami Dabls, African Language Wall, MBAD African Bead Museum campus. Image via Kresge Arts in Detroit; no photo credit printed.",
+        "source": "https://kresgeartsindetroit.org/artist/olayami-dabls/"
+      },
+      {
+        "src": "/img/art/dabls-mbad-1.jpg",
+        "alt": "Exterior of the N'kisi House at MBAD African Bead Museum: a three-gabled house covered in mirror shards and painted panels, with a painted car on the lawn in front.",
+        "credit": "N’kisi House, MBAD African Bead Museum. Image via Kresge Arts in Detroit; no photo credit printed.",
+        "source": "https://kresgeartsindetroit.org/artist/olayami-dabls/"
+      },
+      {
+        "src": "/img/art/dabls-mbad-2.jpg",
+        "alt": "Dabls mural with African-inspired symbols, a bird and dotted patterns on a building wall, reflected in a glossy surface below.",
+        "credit": "Olayami Dabls, mural near Grand River and Warren. Image via Kresge Arts in Detroit; no photo credit printed.",
+        "source": "https://kresgeartsindetroit.org/artist/olayami-dabls/"
+      }
+    ]
+  },
+  {
+    "id": "mother-cyborg",
+    "title": "Crafting Our Digital Legacy",
+    "artists": "Mother Cyborg (Diana J. Nucera)",
+    "year": "Stamps Gallery, May 26–July 23, 2022",
+    "medium": "Quilts; the artist also works in music and zines",
+    "places": [
+      {
+        "name": "Stamps Gallery, 201 S Division St, Ann Arbor, MI",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public university gallery",
+        "lat": 42.280231,
+        "lon": -83.743881
+      },
+      {
+        "name": "Detroit EII neighborhoods: Vernor/Lawndale (Southwest), Islandview, North End",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Neighborhood-level community wireless network work; no coordinates sourced No single mapped location."
+      },
+      {
+        "name": "Artist residence / studio",
+        "role": "made",
+        "geo": "physical",
+        "precision": "withhold",
+        "precisionReason": "Private; sources say only 'Detroit-based'"
+      }
+    ],
+    "geographies": {
+      "social": "Nucera draws on more than 15 years of community organizing in Detroit, where residents gained access to and control over internet infrastructure, including running their own internet service providers (Stamps Gallery 2022).",
+      "material": "Quilts using bright colors, geometric shapes and patterns about digital technology, data mining and security (Stamps Gallery 2022).",
+      "historical": "DCTP, a sponsored project of Allied Media Projects, has trained 'Digital Stewards' in seven Detroit neighborhoods since 2012 and launched the Equitable Internet Initiative in 2016 (Detroit Community Technology Project 2016)."
+    },
+    "background": "Mother Cyborg is the artist name of Detroit-based artist, musician and educator Diana J. Nucera (Stamps Gallery 2022). Her quilt exhibition Crafting Our Digital Legacy, curated by Srimoyee Mitra, ran at the Stamps Gallery May 26–July 23, 2022 (Stamps Gallery 2022). Michigan Public's Stateside podcast revisited a conversation with her on December 14, 2022, about technology that serves 'need and not just commerce' (Ishikawa 2022). A 2016 DCTP post identifies Nucera as DCTP director (Detroit Community Technology Project 2016).",
+    "artistWords": [
+      {
+        "quote": "This work aims to return a sense of wonder and magic to all of us",
+        "speaker": "Stamps Gallery exhibition text",
+        "cite": "Stamps Gallery 2022"
+      },
+      {
+        "quote": "These psychedelic quilts mesmerize while spotlighting surveillance tactics embedded within society",
+        "speaker": "Stamps Gallery exhibition text",
+        "cite": "Stamps Gallery 2022"
+      }
+    ],
+    "connections": [
+      {
+        "to": "lafleur-manifest-destiny",
+        "reason": "LaFleur's interview cites a Detroit community mesh network project responding to limited internet access; it does not name DCTP.",
+        "status": "needs research",
+        "cite": "Catlow 2019"
+      },
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Search excerpts list Steve Panton as a panelist with Nucera at a Stamps Gallery panel on the exhibition.",
+        "status": "needs research",
+        "cite": null
+      },
+      {
+        "to": "umma",
+        "reason": "Both are U-M Ann Arbor venues; no documented UMMA link to this exhibition.",
+        "status": "needs research",
+        "cite": null
+      }
+    ],
+    "flags": [
+      "Michigan Public page names no host, producer, runtime or transcript; author byline is Rachel Ishikawa (podcast producer). Get host and runtime from the audio itself.",
+      "No timestamped quotes possible without transcript; listen and timestamp before quoting.",
+      "Brooklyn Rail review and US Artists page returned HTTP 403 (blocked); nine-quilt count and Mestizos404 detail are from search excerpts only.",
+      "Connection to heidelberg-good-shepherd also relies on: Stamps Gallery panel event page (search excerpt only).",
+      "The quilt title Mestizos404 (2020) and the music and zine work come from search excerpts only.",
+      "The two Stamps Gallery quotations are exhibition-page text; the page does not say whether they are the artist’s words. Quotes from the podcast audio itself would be stronger (no transcript was available)."
+    ],
+    "present": {
+      "text": "Exhibition closed July 23, 2022 (Ishikawa 2022 notes it had ended). Search excerpts say KWMC (Bristol, UK) displayed her quilts in June 2026 (unverified).",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/mother-cyborg-0.jpg",
+        "alt": "Patchwork quilt with a geometric pattern of stacked cubes and stars in orange, cyan, magenta, purple and green, with a yellow and green border.",
+        "credit": "Mother Cyborg, *The System’s System*, quilt, 2021. Image via Stamps Gallery.",
+        "source": "https://stamps.umich.edu/events/mother-cyborg-crafting-our-digital-legacy"
+      },
+      {
+        "src": "/img/art/mother-cyborg-1.jpg",
+        "alt": "Installation view at Stamps Gallery: a large multicolored striped and checkered quilt on a white wall, beside the orange exhibition title wall reading 'MOTHER CYBORG:'.",
+        "credit": "*Crafting Our Digital Legacy*, installation view, Stamps Gallery, 2022. Image via the artist’s website; no photo credit printed.",
+        "source": "https://www.mothercyborg.com/crafting-our-digital-future"
+      },
+      {
+        "src": "/img/art/mother-cyborg-2.jpg",
+        "alt": "Installation view: a square quilt with an orange and yellow diamond and blue border, with embroidered text and a pixelated blue center, hung on a white gallery wall next to a wall label.",
+        "credit": "*Crafting Our Digital Legacy*, installation view, Stamps Gallery, 2022. Image via the artist’s website; no photo credit printed.",
+        "source": "https://www.mothercyborg.com/crafting-our-digital-future"
+      }
+    ]
+  },
+  {
+    "id": "lafleur-manifest-destiny",
+    "title": "Manifest Destiny",
+    "artists": "Curated by Ingrid LaFleur",
+    "year": "July 20–October 5, 2019",
+    "medium": "Group exhibition (Hyphen Labs, Satch Hoyt, Alisha B. Wormsley, Maikoiyo Alley-Barnes, Jasmine Murrell, Utē Petit): installation, painting, film, sculpture, AR panels, workshops",
+    "places": [
+      {
+        "name": "Library Street Collective, 1260 Library St, Detroit (2019 address)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public commercial gallery. Catlow names the gallery, not the street number; 1260 is its former address per search excerpts",
+        "lat": 42.33463,
+        "lon": -83.04707
+      },
+      {
+        "name": "The Belt (alley), downtown Detroit: five AR panels from Digitalia (MoAD San Francisco)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public alley",
+        "lat": 42.334439,
+        "lon": -83.046163
+      },
+      {
+        "name": "Wormsley billboard 'above a bar near public transit'",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "withhold",
+        "precisionReason": "Location not specified by source No single mapped location."
+      }
+    ],
+    "geographies": {
+      "social": "LaFleur says downtown Detroit is about 90 percent white while the city is about 85 percent Black (Catlow 2019).",
+      "historical": "LaFleur ran for mayor of Detroit on an Afrofuturist platform and proposed a universal basic income using a city-created cryptocurrency (Catlow 2019).",
+      "material": "DINKINESH sold affordable prints, zines and hand-printed bags; DACTROIT, an EOS project, was exploring a community token to fund mesh network infrastructure (Catlow 2019).",
+      "representational": "LaFleur describes the exhibition as a way to confront anti-Blackness and fear (Catlow 2019)."
+    },
+    "background": "Catlow's July 2019 interview, published September 30, 2019, describes Manifest Destiny at Library Street Collective, July 20–October 5, 2019, as a culmination of LaFleur's art and blockchain work (Catlow 2019). Workshops included Rasheedah Phillips on quantum futurism, The Black School (pyramid building), Onyx Ashanti (3D printing), LaFleur on decentralizing power, and Tony Patrick's three-day worldbuilding session on Detroit in 2040 (Catlow 2019). LaFleur is described as Director of Social Impact at Detroit Blockchain Center and founder of AFROTOPIA (Catlow 2019).",
+    "artistWords": [
+      {
+        "quote": "I was the first political candidate to use Afrofuturism as a framework in a mayoral campaign.",
+        "speaker": "Ingrid LaFleur",
+        "cite": "Catlow 2019"
+      },
+      {
+        "quote": "You cannot heal that which you do not acknowledge exists",
+        "speaker": "Ingrid LaFleur",
+        "cite": "Catlow 2019"
+      },
+      {
+        "quote": "Detroit is going through a major transformation",
+        "speaker": "Ingrid LaFleur",
+        "cite": "Catlow 2019"
+      },
+      {
+        "quote": "the planning phase should be a heart-led process.",
+        "speaker": "Ingrid LaFleur",
+        "cite": "Catlow 2019"
+      }
+    ],
+    "connections": [
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Manifest Destiny was at Library Street Collective; MOCAD names The Shepherd as a Library Street Collective space, and Panton names the Curises (founders) as Good Shepherd founders.",
+        "status": "sourced",
+        "cite": "Catlow 2019; Museum of Contemporary Art Detroit 2024; Panton 2026"
+      },
+      {
+        "to": "mother-cyborg",
+        "reason": "Both reference Detroit community mesh-network / internet-access work; no direct link documented.",
+        "status": "needs research",
+        "cite": "Catlow 2019; Stamps Gallery 2022"
+      }
+    ],
+    "flags": [
+      "Year of LaFleur's mayoral run (2017) is not stated in Catlow; do not add without a source.",
+      "Demographic figures are interview claims; cite as LaFleur's statements, not as data.",
+      "Interview transcribed by Anna Monkman."
+    ],
+    "present": {
+      "text": "Catlow (2019) says the Belt AR panels would be up for a year; the 40% internet-access and 90%/85% demographic figures are LaFleur's/interview figures as of 2019, not verified statistics. Library Street Collective has since moved next door to 1274 Library St.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/lafleur-manifest-destiny-0.jpg",
+        "alt": "Black billboard reading 'THERE ARE BLACK PEOPLE IN THE FUTURE' in white capital letters, mounted above a Detroit street with traffic signals and brick buildings.",
+        "credit": "Alisha B. Wormsley, *There Are Black People in the Future*. Image via Library Street Collective.",
+        "source": "https://lscgallery.com/exhibitions/manifest-destiny"
+      },
+      {
+        "src": "/img/art/lafleur-manifest-destiny-1.jpg",
+        "alt": "Installation view of 'Manifest Destiny' at Library Street Collective: dark gray gallery walls with luminous framed works, two plinths with colorful objects, and a black wall panel with the exhibition text.",
+        "credit": "*Manifest Destiny*, installation view, Library Street Collective, 2019. No photo credit printed.",
+        "source": "https://lscgallery.com/exhibitions/manifest-destiny"
+      },
+      {
+        "src": "/img/art/lafleur-manifest-destiny-2.jpg",
+        "alt": "Installation view: dark gallery with a projected black-and-white video of a woman, a tall blue sculptural tower at left, and a draped mixed-media work on the right wall.",
+        "credit": "*Manifest Destiny*, installation view, Library Street Collective, 2019. No photo credit printed.",
+        "source": "https://lscgallery.com/exhibitions/manifest-destiny"
+      }
+    ]
+  },
+  {
+    "id": "montoya-semillas",
+    "title": "Semillas",
+    "artists": "Ivan Montoya",
+    "year": "October 22–November 19, 2022",
+    "medium": "Acrylic paintings on wood panel; an in-gallery mural",
+    "places": [
+      {
+        "name": "Playground Detroit, 2845 Gratiot Ave, Detroit",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public commercial gallery",
+        "lat": 42.355073,
+        "lon": -83.030744
+      },
+      {
+        "name": "Chihuahua, Mexico (birthplace)",
+        "role": "history",
+        "geo": "historical",
+        "precision": "area",
+        "precisionReason": "City-level only",
+        "lat": 28.636867,
+        "lon": -106.076745
+      },
+      {
+        "name": "Metro Detroit (where he grew up; Spanish-language Catholic masses)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Family home and parish not named; do not pin"
+      }
+    ],
+    "geographies": {
+      "social": "Spanish-speaking Catholic masses in Metro Detroit connected Mexican American and Latino kids from across the area (Saenz 2022).",
+      "historical": "Montoya was born in Chihuahua, Mexico, and moved to the U.S. with his family at age five (Saenz 2022).",
+      "material": "Acrylic on wood panel (Playground Detroit 2022); a mural of blocky, limited-palette shapes with natural motifs near the back of the gallery (Saenz 2022).",
+      "representational": "The show explores the relationship between immigrant parents and first- and second-generation children (Saenz 2022)."
+    },
+    "background": "The title comes from the saying 'hoy semillas, mañana flores' (Saenz 2022). Influences named are early-20th-century Mexican muralists, ancient Maya and Aztec figure work, and Mexican folk artisans, textile makers and wood carvers (Saenz 2022). Works include Setting the Altar (2022) and Rito de Noche (Saenz 2022; Playground Detroit 2022).",
+    "artistWords": [
+      {
+        "quote": "I feel like the pieces I’m painting are lessons, or semillas, I’ve taken on throughout my childhood.",
+        "speaker": "Ivan Montoya",
+        "cite": "Saenz 2022"
+      },
+      {
+        "quote": "A lot of my work is in a space that’s mystical, more fantastical and folkloric.",
+        "speaker": "Ivan Montoya",
+        "cite": "Saenz 2022"
+      },
+      {
+        "quote": "The food they make, the dishes and recipes they bring with them are like offerings",
+        "speaker": "Ivan Montoya",
+        "cite": "Saenz 2022"
+      },
+      {
+        "quote": "My cultural identity is the core of what I am trying to understand and make peace with.",
+        "speaker": "Ivan Montoya",
+        "cite": "Playground Detroit 2022"
+      },
+      {
+        "quote": "I've grown up in two worlds and I don't always feel like I belong to one or the other too firmly.",
+        "speaker": "Ivan Montoya",
+        "cite": "Playground Detroit 2022"
+      }
+    ],
+    "connections": [
+      {
+        "to": "bakpak-durden",
+        "reason": "Search excerpts say Durden also exhibited at Playground Detroit (2021–22).",
+        "status": "needs research",
+        "cite": null
+      }
+    ],
+    "flags": [
+      "DATE CONFLICT: elcentralmedia.com page currently shows February 28, 2026; Playground Detroit's repost shows October 27, 2022 (matches student). Keep 2022 and note the El Central page date as a later update/repost date.",
+      "Work title appears as 'Setting of the Altar' in El Central and 'Setting the Altar' in Playground Detroit caption.",
+      "El Central gives no street address; 2845 Gratiot is from Playground Detroit.",
+      "Connection to bakpak-durden also relies on: search excerpt (kimfay.substack.com; not read)."
+    ],
+    "present": {
+      "text": "Exhibition closed November 19, 2022.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/montoya-semillas-0.jpg",
+        "alt": "Painting of two figures, an adult and a child, kneeling and bent forward with their heads hidden inside large white calla-lily-like flowers, in a warm desert landscape.",
+        "credit": "Ivan Montoya, *Tercos (Headstrong)*, 2022. Acrylic on birch panel, 24 × 36 in. Courtesy Playground Detroit.",
+        "source": "https://playgrounddetroit.com/semillas-ivan-montoya/"
+      },
+      {
+        "src": "/img/art/montoya-semillas-1.jpg",
+        "alt": "Installation view of 'Semillas' at Playground Detroit: white gallery walls hung with brightly colored figurative paintings, including a large profile portrait, and a tall patterned mural panel at the back.",
+        "credit": "Installation view, *Semillas*, Playground Detroit, 2022.",
+        "source": "https://playgrounddetroit.com/semillas-ivan-montoya/"
+      },
+      {
+        "src": "/img/art/montoya-semillas-2.jpg",
+        "alt": "Painting 'Setting of the Altar': a family carrying a long wooden table laden with Mexican dishes, fruit, a pot and bottled sodas, with an elderly woman at right.",
+        "credit": "Ivan Montoya, *Setting of the Altar*, 2022. Image via El Central (article photos by Alejandro Ugalde).",
+        "source": "https://elcentralmedia.com/seeds-today-flowers-tomorrow/"
+      }
+    ]
+  },
+  {
+    "id": "cass-corridor",
+    "title": "The Cass Corridor and Gallery 7",
+    "artists": "Charles McGee, Lester Johnson, Nancy Mitchnick",
+    "year": "1960s–1980s; Gallery 7, 1969–1979",
+    "medium": "Painting, sculpture, printmaking, salvaged materials",
+    "places": [
+      {
+        "name": "Cass Corridor (now often called Midtown), Detroit",
+        "role": "history",
+        "geo": "historical",
+        "precision": "area",
+        "precisionReason": "Neighborhood; coordinate is OSM centroid for 'Midtown'",
+        "lat": 42.351684,
+        "lon": -83.060844
+      },
+      {
+        "name": "Charles H. Wright Museum of African American History, 315 E Warren Ave (McGee, United We Stand, 2016)",
+        "role": "encountered",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum / public artwork",
+        "lat": 42.359127,
+        "lon": -83.060828
+      },
+      {
+        "name": "Public Pool, 3309 Caniff St, Hamtramck (Mitchnick, Why Bother?, 2017)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "area",
+        "precisionReason": "Public art space, but OSM matched only the street, not the building",
+        "lat": 42.395909,
+        "lon": -83.070392
+      },
+      {
+        "name": "MOCAD, 4454 Woodward Ave (Kinship: The Legacy of Gallery 7, June 28–Sept 15, 2024)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum",
+        "lat": 42.353695,
+        "lon": -83.061581
+      },
+      {
+        "name": "Gallery 7 (historic, 1969–1979)",
+        "role": "history",
+        "geo": "historical",
+        "precision": "withhold",
+        "precisionReason": "MOCAD gives no address; 8232 W McNichols appears only in a Wikipedia-derived excerpt No single mapped location."
+      },
+      {
+        "name": "Wayne State University (Cass Corridor Documentation Project; University Art Collection)",
+        "role": "archive",
+        "geo": "historical",
+        "precision": "exact",
+        "precisionReason": "Public university",
+        "lat": 42.35719,
+        "lon": -83.070944
+      }
+    ],
+    "geographies": {
+      "material": "Sharp's deck says Cass Corridor artists 'scrapped and repurposed anything they could get their hands on' through 'a literal process of salvage and reuse' (Sharp 2022).",
+      "historical": "Gallery 7, founded and run by McGee 1969–1979, is described as 'one of the first art venues in Detroit dedicated to the work of Black artists' (Museum of Contemporary Art Detroit 2024). It followed the 1969 Seven Black Artists show McGee curated at Detroit Artists Market at Gloria Whelan's invitation, which included Lester Johnson (Museum of Contemporary Art Detroit 2024).",
+      "social": "WSU's Cass Corridor Documentation Project, with the University Art Collection, documents Cass Corridor culture 1960s–1980s via oral histories by graduate students (Snowden 2011)."
+    },
+    "background": "Sharp's January 25, 2022 Hyperallergic piece frames the Cass Corridor through salvage and reuse; the full text is behind a free-account wall (Sharp 2022). MOCAD's 2024 Kinship exhibition, curated by Abel González Fernández, included Lester Johnson, Gilda Snowden, Allie McGhee, Charles McGee, Harold Neal, Robert Stull, Elizabeth Youngblood and Naomi Dickerson (Museum of Contemporary Art Detroit 2024). McGee was the 2008 Kresge Eminent Artist (Christian 2022, 117).",
+    "artistWords": [],
+    "connections": [
+      {
+        "to": "snowden",
+        "reason": "Snowden's interview is in the Cass Corridor Documentation Project, and she appears in MOCAD's Gallery 7 exhibition with McGee and Johnson.",
+        "status": "sourced",
+        "cite": "Snowden 2011; Museum of Contemporary Art Detroit 2024"
+      },
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Sister show Charles McGee: Time is Now was held at The Shepherd with Library Street Collective.",
+        "status": "sourced",
+        "cite": "Museum of Contemporary Art Detroit 2024"
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "Kresge foreword names McGee alongside Dabls.",
+        "status": "sourced",
+        "cite": "Christian 2022, 9"
+      }
+    ],
+    "flags": [
+      "BLOCKED: Sharp 2022 body is behind Hyperallergic's email wall. Verified only: byline, date, deck, Mitchnick caption. McGee/United We Stand caption is from a search excerpt. Lester Johnson NOT verified in Sharp 2022; student annotation should be checked against the full text.",
+      "MOCAD lists eight names for 'Seven Black Artists'.",
+      "Gallery 7 opening year given as 1969 or 1970 across sources."
+    ],
+    "present": {
+      "text": "Kinship closed Sept 15, 2024. Sharp (2022, per search excerpt) says McGee had 'recently passed away'; exact death date not in sources read.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/cass-corridor-0.jpg",
+        "alt": "Black-and-white photo looking through the glass doors of Gallery 7 into a gallery with tall vertical sculptural works by Lester Johnson.",
+        "credit": "Lester Johnson’s work at Gallery 7, Fisher Building, 1975. Courtesy of Lester Johnson; image via MOCAD.",
+        "source": "https://mocadetroit.org/editorial/kinship-the-legacy-of-gallery-7/"
+      },
+      {
+        "src": "/img/art/cass-corridor-1.jpg",
+        "alt": "Color 1969 magazine photo of four Black artists seated and standing in a room with a checkered floor, surrounded by colorful abstract paintings and a figurative sculpture.",
+        "credit": "Charles McGee, Harold Neal, James D. King and James Lee in *Detroit News Magazine*, November 16, 1969. Image via MOCAD.",
+        "source": "https://mocadetroit.org/exhibition/kinship-the-legacy-of-gallery-7/"
+      },
+      {
+        "src": "/img/art/cass-corridor-2.jpg",
+        "alt": "Charles McGee collage of black-and-white patterned dancing figures and snake-like forms over a speckled pastel background.",
+        "credit": "Charles McGee, *Play Patterns II*, 2011. Mixed media collage on enamel. Courtesy of Library Street Collective; image via MOCAD.",
+        "source": "https://mocadetroit.org/exhibition/kinship-the-legacy-of-gallery-7/"
+      }
+    ]
+  },
+  {
+    "id": "bakpak-durden",
+    "title": "Let's Build a Community",
+    "artists": "Bakpak Durden",
+    "year": "Mural 2019; birthmark-lineage paintings 2023",
+    "medium": "Mural; oil and archival ink on wood panel",
+    "places": [
+      {
+        "name": "Let's Build a Community, 16927 E Warren Ave, Detroit, MI 48224",
+        "role": "made",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public mural on a commercial street",
+        "lat": 42.405474,
+        "lon": -82.93172
+      },
+      {
+        "name": "Cranbrook Art Museum, Bloomfield Hills (The Eye of Horus, Nov 5, 2022–Mar 12, 2023)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum",
+        "lat": 42.568914,
+        "lon": -83.250135
+      },
+      {
+        "name": "Artist studio/home",
+        "role": "made",
+        "geo": "physical",
+        "precision": "withhold",
+        "precisionReason": "Private"
+      }
+    ],
+    "geographies": {
+      "physical": "The mural shows three Lego-style construction workers building a house together (Byron 2024).",
+      "material": "Commissioned through Detroit City Walls; Durden was a 2019 artist in residence in the Blight Abatement Artist Residency Program (BAARP) (Byron 2024).",
+      "social": "Panton names Sydney G. James, founder of BLKOUT Walls (2021), as a mentor of Ijania Cortez and Bakpak Durden (Panton 2026).",
+      "historical": "Per search excerpts, Sharp's piece links a historical document describing a laborer's hand scar to the artist's own birthmark (Sharp 2024, search excerpt)."
+    },
+    "background": "IFIP describes Durden as a 'self-taught artist from Detroit' and lists Let's Build a Community (2019) at 16927 E Warren (Byron 2024). Durden also took part in the BLKOUT Walls Mural Festival (Byron 2024). Sharp's May 13, 2024 article reproduces Sēdibus (pre) Frontalis (2023), oil and archival ink on wood panel (Sharp 2024).",
+    "artistWords": [],
+    "connections": [
+      {
+        "to": "firearm-data-ethics",
+        "reason": "The mural is featured on the IFIP NEA Lab blog, the same lab whose Detroit public art database is ICPSR 39450; whether this mural is a record in the dataset is unverified.",
+        "status": "needs research",
+        "cite": "Byron 2024; Prophet, Zimmerman, and Tharp 2026"
+      },
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Panton names Durden in the BLKOUT Walls mentorship lineage.",
+        "status": "sourced",
+        "cite": "Panton 2026"
+      },
+      {
+        "to": "umma",
+        "reason": "Metro Times reports Durden's exhibition Intermedium at U-M Stamps Gallery (date not verified).",
+        "status": "needs research",
+        "cite": null
+      }
+    ],
+    "flags": [
+      "BLOCKED: Sharp 2024 body behind Hyperallergic email wall; no Durden quotes verifiable. Exhibition/venue for the birthmark work not stated in available text.",
+      "Pronouns: Hyperallergic dek uses 'their'; confirm with the artist's own materials.",
+      "Spelling 'Bak Pak' (IFIP) vs 'Bakpak' (Hyperallergic).",
+      "Connection to umma also relies on: search excerpt (Metro Times).",
+      "IFIP spells the artist's name 'Bak Pak Durden'."
+    ],
+    "present": {
+      "text": "IFIP page dated Feb 1, 2024; current condition of the mural not verified as of Dec 2, 2026.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/bakpak-durden-0.jpg",
+        "alt": "Mural on a white-painted brick wall showing three Lego-style construction worker minifigures with tools beside a blue and yellow Lego-brick house.",
+        "credit": "Bak Pak Durden (Detroit), *Let’s Build a Community*, 2019. Detroit City Walls. Photo: Bak Pak Durden, via U-M Institute for Firearm Injury Prevention.",
+        "source": "https://firearminjury.umich.edu/detroit-murals-spotlight"
+      },
+      {
+        "src": "/img/art/bakpak-durden-1.jpg",
+        "alt": "Close cropped view of a Bakpak Durden work: photographs and painted panels mounted on a branching metal-rod armature, with a figure partly visible behind.",
+        "credit": "Bakpak Durden, *The Refrigerator*. Photo courtesy of Playground Detroit, Samantha Bankle Schefman and Cranbrook.",
+        "source": "https://playgrounddetroit.com/axios-detroit-artists-the-eye-of-horus-exhibition-debuts-at-cranbrook/"
+      }
+    ]
+  },
+  {
+    "id": "snowden",
+    "title": "Gilda Snowden, in her own voice",
+    "artists": "Gilda Snowden (1954–2014)",
+    "year": "Oral history recorded April 13, 2011",
+    "medium": "Oral history (audio), Cass Corridor Documentation Project",
+    "places": [
+      {
+        "name": "Wayne State University Libraries, Detroit (archive holder)",
+        "role": "archive",
+        "geo": "historical",
+        "precision": "exact",
+        "precisionReason": "Public university library (coordinate is the Adamany Undergraduate Library; the item is online-only, so this is symbolic)",
+        "lat": 42.356519,
+        "lon": -83.070193
+      },
+      {
+        "name": "Cass Corridor, Detroit",
+        "role": "history",
+        "geo": "historical",
+        "precision": "area",
+        "precisionReason": "Neighborhood",
+        "lat": 42.351684,
+        "lon": -83.060844
+      },
+      {
+        "name": "College for Creative Studies, Detroit (teaching)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Not geocoded in this pass No single mapped location."
+      }
+    ],
+    "geographies": {
+      "social": "The interview covers growing up in Detroit and influences on her art (Snowden 2011).",
+      "historical": "Interviews were conducted by graduate students in an oral history methods course in WSU's Archives Program under Dr. Joseph Turrini (Snowden 2011)."
+    },
+    "background": "Snowden graduated from Cass Technical High School and earned a BFA, MA and MFA in painting at Wayne State University (Kresge Arts in Detroit n.d.). She was Interim Chair and Professor of Fine Arts at the College for Creative Studies and Gallery Director of the Detroit Repertory Theatre, and received a 2009 Kresge Artist Fellowship (Kresge Arts in Detroit n.d.). Her work is in the Detroit Institute of Arts collection (Kresge Arts in Detroit n.d.).",
+    "artistWords": [],
+    "connections": [
+      {
+        "to": "cass-corridor",
+        "reason": "Same WSU documentation project; included in MOCAD's Gallery 7 show.",
+        "status": "sourced",
+        "cite": "Snowden 2011; Museum of Contemporary Art Detroit 2024"
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "Kresge's Gilda Awards (mentioned in the Dabls monograph) are reportedly named for Snowden.",
+        "status": "needs research",
+        "cite": "Christian 2022, 8"
+      }
+    ],
+    "flags": [
+      "BLOCKED: ContentDM item (wayne.contentdm.oclc.org/digital/collection/cass-corridor/id/29) returned HTTP 403; audio/transcript not reviewed, so no quotes. Catalog note says transcript PDF exists per one fetch summary; confirm.",
+      "Death age reported as 59 or 60 across sources (search excerpts).",
+      "Connection to dabls-mbad also relies on: naming from search excerpts only."
+    ],
+    "present": {
+      "text": "Snowden died in 2014 (Kresge Arts in Detroit n.d.).",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/snowden-0.jpg",
+        "alt": "Abstract painting by Gilda Snowden with radiating stripes of pink, yellow, blue and red bursting out from a dark vertical center.",
+        "credit": "Gilda Snowden, painting (work sample, untitled on source page). Image via Kresge Arts in Detroit; no photo credit printed.",
+        "source": "https://kresgeartsindetroit.org/artist/gilda-snowden/"
+      },
+      {
+        "src": "/img/art/snowden-1.jpg",
+        "alt": "Irregularly shaped encaustic and collage panel in rusty orange, red and brown, with embedded newspaper and scratched red lines.",
+        "credit": "Gilda Snowden, *Lot #804*, c. 1987. Mixed media. Wayne State University Art Collection.",
+        "source": "https://artcollection.wayne.edu/picture-of-the-week/gilda-snowden-lot-804-59039"
+      },
+      {
+        "src": "/img/art/snowden-2.jpg",
+        "alt": "Portrait of Gilda Snowden against a light gray background, wearing glasses, a red headband over long gray locs, and a blue top.",
+        "credit": "Gilda Snowden. Photo by Patrick Daly, via Kresge Arts in Detroit.",
+        "source": "https://kresgeartsindetroit.org/artist/gilda-snowden/"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-good-shepherd",
+    "title": "From Heidelberg to the Good Shepherd",
+    "artists": "Tyree Guyton; JJ and Anthony Curis",
+    "year": "Heidelberg Project 1986–; The Shepherd opened 2024",
+    "medium": "Site-specific outdoor installation; an arts campus in a former church",
+    "places": [
+      {
+        "name": "Heidelberg Project, 3600 Heidelberg St (Heidelberg and Mount Elliott), Detroit",
+        "role": "made",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public outdoor artwork open to visitors",
+        "lat": 42.358917,
+        "lon": -83.021502
+      },
+      {
+        "name": "The Shepherd (former Good Shepherd Catholic Church), 1265 Parkview St, Detroit (East Village)",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public arts venue",
+        "lat": 42.360627,
+        "lon": -82.984651
+      },
+      {
+        "name": "Matt Corbin site, Second and Clairmount (1987–present)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Intersection only; not geocoded No single mapped location."
+      },
+      {
+        "name": "Lumana (former shipyard on the Detroit River)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "No address in source No single mapped location."
+      }
+    ],
+    "geographies": {
+      "historical": "In 1999 Mayor Dennis Archer ordered demolition of three houses at the Heidelberg site; Guyton responded that his polka dots would spread across the city (Panton 2026).",
+      "material": "The Good Shepherd is planned as a campus of architect-designed buildings combining art spaces with high-end food and drink options (Panton 2026).",
+      "social": "Panton names the Curises as heavily involved with Dan Gilbert's downtown placemaking activities (Panton 2026).",
+      "representational": "Panton's article is framed around 'art, space and the right to the city' (Panton 2026, title)."
+    },
+    "background": "Panton's August 13, 2026 Newcity Art essay traces Detroit artist-run place projects from Heidelberg (Heidelberg and Mount Elliott, 1986–present) to the Good Shepherd on the east side (Panton 2026). UMMA's 2015–16 exhibition The Art of Tyree Guyton: A Thirty-Year Journey describes Heidelberg as covering more than two blocks on Detroit's East Side, begun with family and neighborhood children (UMMA 2015). Panton also names Object Orange (2006), Design 99/Power House Productions, Popps Packing, Bryce Detroit, BLKOUT Walls, Dreamtroit and Murals in the Market (2015) (Panton 2026).",
+    "artistWords": [
+      {
+        "quote": "It was the first time I saw art living and breathing.",
+        "speaker": "Halima Cassells, artist (on Heidelberg)",
+        "cite": "Panton 2026"
+      },
+      {
+        "quote": "one of the largest, best-known, and longest-running site-specific art installations in the country",
+        "speaker": "UMMA exhibition text",
+        "cite": "UMMA 2015"
+      }
+    ],
+    "connections": [
+      {
+        "to": "umma",
+        "reason": "UMMA exhibited The Art of Tyree Guyton, Aug 22, 2015–Jan 3, 2016.",
+        "status": "sourced",
+        "cite": "UMMA 2015"
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "Panton's 'triangular circuit' (Guyton, Dabls, Corbin).",
+        "status": "sourced",
+        "cite": "Panton 2026"
+      },
+      {
+        "to": "cass-corridor",
+        "reason": "Charles McGee: Time is Now shown at The Shepherd.",
+        "status": "sourced",
+        "cite": "Museum of Contemporary Art Detroit 2024"
+      },
+      {
+        "to": "lafleur-manifest-destiny",
+        "reason": "Curises' Library Street Collective hosted Manifest Destiny (2019).",
+        "status": "sourced",
+        "cite": "Catlow 2019; Panton 2026"
+      },
+      {
+        "to": "bakpak-durden",
+        "reason": "Durden named in BLKOUT Walls lineage.",
+        "status": "sourced",
+        "cite": "Panton 2026"
+      }
+    ],
+    "flags": [
+      "Heidelberg start year: 1986 (Panton; most sources) vs 1987 (Archipedia, search excerpt).",
+      "Panton gives no street addresses; 3600 Heidelberg and 1265 Parkview are from search excerpts/OSM.",
+      "Church built 1911 or 1912 per differing excerpts; closed 2016. Not in Panton.",
+      "Spelling 'Curis' (Panton) vs 'Curtis' in some excerpts; use 'Curis'.",
+      "URL slug begins 'art-in-michigan-', suggesting a column label; confirm whether the headline displays 'Art in Michigan:'.",
+      "The Shepherd’s May 2024 opening date comes from search excerpts only."
+    ],
+    "present": {
+      "text": "Panton (Aug 2026) describes the Good Shepherd as 'planned', i.e., partly prospective. Search excerpts: Heidelberg under transition led by director Andy Sturm, with sculptures moving to museums (Kresge/Michigan Public excerpts, not read). Note Playground Detroit (2845 Gratiot) sits in McDougall-Hunt near Heidelberg per OSM.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/heidelberg-good-shepherd-0.jpg",
+        "alt": "The Heidelberg Project's 'Dotty Wotty' house, a two-story house covered in multicolored polka dots, with a polka-dotted car parked on the lawn under a blue sky.",
+        "credit": "Tyree Guyton, the “Dotty Wotty” house, Heidelberg Project. Image via heidelberg.org; no photo credit printed.",
+        "source": "https://www.heidelberg.org/"
+      },
+      {
+        "src": "/img/art/heidelberg-good-shepherd-1.jpg",
+        "alt": "Archival color photo of Tyree Guyton standing beside his grandfather Sam Mackey, who holds a cane, in front of object-covered structures on Heidelberg Street.",
+        "credit": "Sam Mackey and Tyree Guyton, c. 1989. Heidelberg Project archives.",
+        "source": "https://www.heidelberg.org/history"
+      },
+      {
+        "src": "/img/art/heidelberg-good-shepherd-2.jpg",
+        "alt": "Front of the Shepherd, the former Good Shepherd church: a red-brick Romanesque church with twin towers and a lit arched entrance at dusk.",
+        "credit": "The Shepherd, former Good Shepherd church. Photo by Jason Keen, via Little Village Detroit.",
+        "source": "https://www.littlevillagedetroit.com/initiatives/the-shepherd/"
+      },
+      {
+        "src": "/img/art/heidelberg-good-shepherd-3.jpg",
+        "alt": "Visitors talking in a UMMA gallery in front of Guyton works: a painted American flag with bedspring coils, and an orange polka-dotted door with a Martin Luther King Jr. portrait and a 'ONE WAY' street sign.",
+        "credit": "*The Art of Tyree Guyton: A Thirty-Year Journey*, UMMA, 2015. Photo by Leisa Thompson.",
+        "source": "https://umma.umich.edu/exhibitions/the-art-of-tyree-guyton-a-thirty-year-journey/"
+      }
+    ]
+  },
+  {
+    "id": "firearm-data-ethics",
+    "title": "Public Art and Youth Firearm Injury: The Data",
+    "artists": "Jane Prophet, Marc A. Zimmerman, Stephanie Tharp; blog by Mary C. Byron",
+    "year": "Study 2022–2025; data released 2026",
+    "medium": "Research dataset (ICPSR 39450) and the IFIP “Detroit Murals Spotlight”",
+    "places": [
+      {
+        "name": "ICPSR / NADAC, Perry Building, 330 Packard St, Ann Arbor",
+        "role": "archive",
+        "geo": "historical",
+        "precision": "exact",
+        "precisionReason": "Public university research building (address from OSM, not from the source)",
+        "lat": 42.274575,
+        "lon": -83.745308
+      },
+      {
+        "name": "Detroit residential areas covered by the dataset (street-segment units)",
+        "role": "community",
+        "geo": "social",
+        "precision": "withhold",
+        "precisionReason": "Do not map injury data or street segments; restricted data require DUA and IRB; pinning could expose victims/neighborhoods"
+      },
+      {
+        "name": "Murals profiled by IFIP (e.g., 16927 E Warren; 13200 Fenelon; 901 Clay; 61 Clairmount)",
+        "role": "encountered",
+        "geo": "physical",
+        "precision": "withhold",
+        "precisionReason": "Public artworks; only Durden's is geocoded (see bakpak-durden) No single mapped location."
+      }
+    ],
+    "geographies": {
+      "social": "The study asks whether public art affects firearm violence and youth firearm victimization in Detroit, and whether the level of community engagement in making the art changes that effect (Prophet, Zimmerman, and Tharp 2026).",
+      "material": "Funded by National Endowment for the Arts grant 1891824-38-22 (Prophet, Zimmerman, and Tharp 2026). The data include artwork locations, descriptions, and how works were commissioned, created and preserved (ICPSR Staff 2026).",
+      "representational": "None stated in sources."
+    },
+    "background": "ICPSR 39450 documents 'almost 400' (Sample section) or '400+' (Response Rates section) Detroit public artworks; units of observation are GPS location, artwork and year created; the smallest geographic unit is the street segment (Prophet, Zimmerman, and Tharp 2026). Michigan State Police crime data used in preliminary findings are not public and not included (ICPSR Staff 2026). Restricted files require an institutional data use agreement, data security plan, and IRB approval or exemption (ICPSR Staff 2026).",
+    "artistWords": [],
+    "connections": [
+      {
+        "to": "bakpak-durden",
+        "reason": "Durden's mural is profiled on the same NEA Lab blog.",
+        "status": "sourced",
+        "cite": "Byron 2024"
+      },
+      {
+        "to": "umma",
+        "reason": "Both U-M Ann Arbor institutions; no documented joint work.",
+        "status": "needs research",
+        "cite": null
+      }
+    ],
+    "flags": [
+      "Student cites the post as a NADAC page; it is hosted on the DSDR site (also mirrored at icpsr.umich.edu/sites/icpsr/news/...). NADAC released the data.",
+      "Artwork count inconsistent within the study page (almost 400 vs 400+).",
+      "Survey of 54 responses via snowball sampling is from search excerpt only.",
+      "IFIP blog page does not describe the firearm study or name PIs."
+    ],
+    "present": {
+      "text": "As of Dec 2, 2026: dataset V1 (Feb 18, 2026) is current version seen.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/firearm-data-ethics-0.jpg",
+        "alt": "Mural covering the side of the Lasky Recreation Center showing children playing outdoors among large stylized trees and a sun in bright blues, greens and pinks.",
+        "credit": "Delicious Gold (Detroit), *Lasky Recreation Center*, 2020. Detroit City Walls. Photo: NEA Lab, via U-M Institute for Firearm Injury Prevention.",
+        "source": "https://firearminjury.umich.edu/detroit-murals-spotlight"
+      },
+      {
+        "src": "/img/art/firearm-data-ethics-1.jpg",
+        "alt": "Wide mural on a low building showing four brightly colored portraits of Black women blended with galaxy and nature imagery.",
+        "credit": "Max Sansing (Chicago) and ProBlak (Boston), *Afrofuturism*, 2021. BLKOUT Walls Mural Festival. Photo: NEA Lab, via U-M Institute for Firearm Injury Prevention.",
+        "source": "https://firearminjury.umich.edu/detroit-murals-spotlight"
+      },
+      {
+        "src": "/img/art/firearm-data-ethics-2.jpg",
+        "alt": "Four-story mural on the end wall of the Ruth Ellis Clairmount Center showing colorful portraits of LGBTQ activist Ruth Ellis.",
+        "credit": "Ijania Cortez (Detroit) and Richard Wilson (London-born Detroit-based), *Ruth Ellis Alive!*, 2022. Ruth Ellis Clairmount Center. Photo: LBBA Architects, via U-M Institute for Firearm Injury Prevention.",
+        "source": "https://firearminjury.umich.edu/detroit-murals-spotlight"
+      }
+    ]
+  },
+  {
+    "id": "umma",
+    "title": "UMMA: The “In” of In & Out",
+    "artists": "University of Michigan Museum of Art",
+    "year": "Detroit-related exhibitions and programs, 2015–2025",
+    "medium": "University art museum, Ann Arbor",
+    "places": [
+      {
+        "name": "UMMA, 525 S State St, Ann Arbor, MI",
+        "role": "exhibited",
+        "geo": "physical",
+        "precision": "exact",
+        "precisionReason": "Public museum",
+        "lat": 42.275591,
+        "lon": -83.739838
+      }
+    ],
+    "geographies": {
+      "historical": "UMMA says that in 1856, 'years before the great civic art museums in Detroit, Toledo, or Chicago were founded,' U-M offered free access to a campus art gallery; collection is more than 20,000 objects (UMMA n.d.).",
+      "social": "In 2018, director Christina Olsen said the Gertrude Kasle exhibition reflected U-M's 'strategic commitment to supporting Detroit' (Hawkins 2018). A fall 2021 Curriculum/Collection installation by Larry M. Gant (Social Work 560) used works 'exclusively by Detroit and Southeast Michigan artists' (UMMA 2021)."
+    },
+    "background": "UMMA showed The Art of Tyree Guyton: A Thirty-Year Journey (Aug 22, 2015–Jan 3, 2016) (UMMA 2015), Exercising the Eye: The Gertrude Kasle Collection on Detroit's 1960s–70s gallery scene (Mar 10–Jul 22, 2018) (Hawkins 2018), and hosted Mario Moore's Penny Stamps talk (Oct 16, 2025) (UMMA 2025). A UMMA Curriculum/Collection page lists Darcy Brandel (Residential College / Semester in Detroit) as faculty for RCCORE 100 'Weird Art, Fuller World'.",
+    "artistWords": [
+      {
+        "quote": "New ideas need an ecosystem to thrive in, and she helped develop that ecosystem in Detroit and the Midwest.",
+        "speaker": "Christina Olsen, UMMA director (on Gertrude Kasle)",
+        "cite": "Hawkins 2018"
+      }
+    ],
+    "connections": [
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Guyton exhibition 2015–16.",
+        "status": "sourced",
+        "cite": "UMMA 2015"
+      },
+      {
+        "to": "moore-pillars",
+        "reason": "Moore talk 2025.",
+        "status": "sourced",
+        "cite": "UMMA 2025"
+      }
+    ],
+    "flags": [
+      "No official description of the course 'Detroit Art In and Out of UMMA' found online; use the syllabus.",
+      "UMMA page lists ZIP 48108 in header and 48109 in footer.",
+      "Hawkins 2018 contains a typo (Kasle 'died in Florida in 1916')."
+    ],
+    "present": {
+      "text": "No current (2026) UMMA exhibition centered on Detroit artists found as of Dec 2, 2026.",
+      "asOf": "December 2, 2026"
+    },
+    "images": [
+      {
+        "src": "/img/art/umma-0.jpg",
+        "alt": "A large red sculpture stands tall over a green lawn, people walk on the sidewalk beside it. In the background, two large stone buildings silhouette a blue sky.",
+        "credit": "University of Michigan Museum of Art, front lawn. Image via UMMA; no photo credit printed.",
+        "source": "https://umma.umich.edu/about/"
+      }
+    ]
+  }
+]

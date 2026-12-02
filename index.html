@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Detroit Art In &amp; Out of UMMA · A Map</title>
+<meta name="description" content="An annotated map of Detroit art: places, communities, histories, materials and images, with sources and notes on ethical engagement.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#entries">Skip to the map entries</a>
+
+<header class="hero" id="intro">
+  <div class="masthead">
+    <span>Detroit Art In &amp; Out of UMMA</span><span>Dr. Darcy Brandel</span><span>University of Michigan</span><span>December 2026</span>
+  </div>
+  <h1 id="title"></h1>
+  <p class="byline">an annotated map by Alexander Salinas</p>
+  <div class="intro-grid">
+    <section><h2>Why this map</h2><div id="purpose"></div></section>
+    <section><h2>Where I'm standing</h2><div id="standpoint"></div></section>
+  </div>
+  <nav class="toc" aria-label="Sections">
+    <a href="#entries"><b>I.</b> The map</a><a href="#ethics"><b>II.</b> Engaging Detroit ethically</a><a href="#changed"><b>III.</b> How this map changed</a><a href="#works-cited"><b>IV.</b> Works cited</a>
+  </nav>
+</header>
+
+<section class="atlas" aria-label="Annotated map">
+  <div class="atlas-map">
+    <div id="map" role="region" aria-label="Map of places connected to the entries"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="atlas-entries" id="entries">
+    <div class="how">
+      <p class="kicker">the map</p>
+      <h2>How to read it</h2>
+      <p>Each entry is a web of places, not a single pin. Filter by one kind of geography to see it across every entry.</p>
+      <div class="filters" id="filters" role="group" aria-label="Show geography"></div>
+      <ul class="keys">
+        <li><span class="k-dot"></span> exact location (public sites only)</li>
+        <li><span class="k-area"></span> general area: precise spot not needed or not appropriate</li>
+        <li><span class="k-solid"></span> connection supported by a source</li>
+        <li><span class="k-dash"></span> connection I see but still need to research</li>
+      </ul>
+    </div>
+    <ol class="index" id="index" aria-label="Entries"></ol>
+    <div id="entryList"></div>
+  </div>
+</section>
+
+<section class="band" id="ethics">
+  <div class="wrap">
+    <p class="kicker">for anyone using this map</p>
+    <h2>Engaging Detroit ethically</h2>
+    <div id="ethicsGuide"></div>
+  </div>
+</section>
+
+<section class="band alt" id="changed">
+  <div class="wrap">
+    <p class="kicker">reflective statement</p>
+    <h2>How this map changed</h2>
+    <div id="reflection"></div>
+  </div>
+</section>
+
+<section class="band" id="works-cited">
+  <div class="wrap">
+    <h2>Works Cited</h2>
+    <ol class="cited" id="cited"></ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Places drawn at "area" precision are deliberately approximate.</p>
+</footer>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

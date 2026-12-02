@@ -1,0 +1,17 @@
+{
+  "welcome": {
+    "title": "Welcome to Detroit",
+    "body": "You're on Woodward Avenue at Campus Martius, downtown. Five pavilions around the city each tell the story of a work of Detroit art. Read each card and answer its questions to earn a stamp for your Detroit Art Passport. Follow the maize guide arrow at the top of the screen to the next stop. The farthest stop, at the DIA, is a QLine ride up Woodward."
+  },
+  "campusMartius": {
+    "title": "Campus Martius Park",
+    "body": "Campus Martius Park, at the heart of downtown, was dedicated on November 19, 2004. Its name is Latin for 'Field of Mars' and was borrowed from the main square of Marietta, Ohio, the first capital of the Northwest Territory. The Michigan Soldiers' and Sailors' Monument, a Civil War memorial by Randolph Rogers, was unveiled here on April 9, 1872.",
+    "sources": ["https://en.wikipedia.org/wiki/Campus_Martius_Park", "https://detroithistorical.org/learn/encyclopedia-of-detroit/campus-martius-park"]
+  },
+  "qline": {
+    "title": "QLINE streetcar",
+    "body": "The QLINE streetcar opened on May 12, 2017, Detroit's first streetcar in about 61 years. It runs 3.3 miles along Woodward Avenue from Congress Street downtown to Grand Boulevard, with a stop at Ferry Street near the DIA. (This ride is shortened to fit the game.)",
+    "sources": ["https://www.npr.org/sections/thetwo-way/2017/05/12/528190480/after-61-years-detroit-gets-a-streetcar-once-more", "https://www.qlinedetroit.com/on-the-line/"]
+  },
+  "scaleNote": "Detroit here is compressed: real stops are 1–4 miles apart, so distances in the game are shortened."
+}

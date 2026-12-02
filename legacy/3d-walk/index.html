@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#00274C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>UMMA to Detroit</title>
+<meta name="description" content="Walk the University of Michigan campus at 1:1 scale, step into UMMA, and land in Detroit for a five-stop art tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="c" aria-label="3D world"></canvas>
+
+<div id="hud" hidden>
+  <div class="hud-top">
+    <div class="chip place"><b id="place">Ann Arbor</b><span id="hint"></span></div>
+    <button class="chip stamps" id="stamps" type="button" aria-label="Open passport">Stamps 0/5</button>
+  </div>
+  <div id="guide" class="guide" hidden><span id="guideArrow" aria-hidden="true">▲</span><span><small>Next</small><b id="guideText"></b><em id="guideDist"></em></span></div>
+  <div id="prompt" hidden><kbd>E</kbd><span id="promptText"></span></div>
+  <div id="toast" role="status" hidden></div>
+  <p class="osm">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</p>
+</div>
+
+<aside id="card" hidden aria-live="polite">
+  <div class="card-head">
+    <span class="card-num" id="cardNum">01</span>
+    <div>
+      <p class="card-kicker">Detroit Art Tour · Audio guide</p>
+      <h2 id="cardTitle"></h2>
+    </div>
+    <button class="card-close" id="cardClose" type="button" aria-label="Close card">×</button>
+  </div>
+  <dl class="card-meta">
+    <div><dt>Artist</dt><dd id="cardArtist"></dd></div>
+    <div><dt>Year</dt><dd id="cardYear"></dd></div>
+    <div><dt>Where</dt><dd id="cardWhere"></dd></div>
+  </dl>
+  <p id="cardBody"></p>
+  <div id="cardMore">
+    <h3 class="card-sub">Look closer</h3>
+    <ul id="cardLook"></ul>
+    <p id="cardContext"></p>
+  </div>
+  <div class="quiz" id="cardQuiz">
+    <p class="quiz-step" id="cardStep"></p>
+    <p class="q" id="cardQ"></p>
+    <div id="cardOpts"></div>
+    <p id="cardFeedback"></p>
+    <button class="btn next" id="cardNext" type="button" hidden>Next question →</button>
+  </div>
+  <p class="card-src" id="cardSrc"></p>
+</aside>
+
+<div id="touch" hidden>
+  <div id="stickZone"><div id="stickBase"><div id="stickKnob"></div></div></div>
+  <div id="lookZone"></div>
+  <button id="actBtn" type="button" aria-label="Interact" hidden>E</button>
+  <button id="runBtn" type="button" aria-label="Run" aria-pressed="false">Run</button>
+</div>
+
+<div id="fade"><div class="travel">
+  <div class="i94" id="i94" hidden>
+    <div class="road"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="shield"><span>INTERSTATE</span><b>94</b></div>
+    <div class="green" id="i94sign"><small>EAST</small>Detroit</div>
+  </div>
+  <p id="fadeText">Heading east to Detroit…</p>
+</div></div>
+
+<div id="title" class="screen">
+  <div class="box">
+    <p class="kicker">University of Michigan · Ann Arbor</p>
+    <h1>UMMA <em>→</em> Detroit</h1>
+    <p>Walk the campus around the Michigan Union at 1:1 scale. Step through UMMA's front doors and find the way to downtown Detroit, then visit five stops in the city's art story.</p>
+    <div class="row">
+      <button class="btn go" id="play" type="button">Play</button>
+      <button class="btn" id="customize" type="button">Customize character</button>
+    </div>
+    <p class="controls" id="controlsHelp"></p>
+    <p class="loading" id="loading">Loading campus…</p>
+  </div>
+</div>
+
+<div id="custom" class="screen" hidden>
+  <div class="box">
+    <h2>Your character</h2>
+    <div class="custom-grid">
+      <canvas id="preview" width="260" height="300" aria-label="Character preview"></canvas>
+      <div class="opts">
+        <fieldset><legend>Shirt</legend><div class="swatches" data-k="body"></div></fieldset>
+        <fieldset><legend>Wear</legend><div class="seg" data-k="accessory">
+          <button type="button" data-v="cap">Cap</button><button type="button" data-v="backpack">Backpack</button><button type="button" data-v="both">Both</button>
+        </div></fieldset>
+        <fieldset><legend>Cap / backpack colour</legend><div class="swatches" data-k="accent"></div></fieldset>
+        <fieldset><legend>Skin</legend><div class="swatches" data-k="skin"></div></fieldset>
+      </div>
+    </div>
+    <div class="row"><button class="btn go" id="customDone" type="button">Done</button></div>
+  </div>
+</div>
+
+<div id="passport" class="screen" hidden>
+  <div class="box passport-box">
+    <p class="kicker">Detroit Art Passport</p>
+    <h2 id="passportTitle">Your stamps</h2>
+    <div id="stampGrid"></div>
+    <p id="passportMsg"></p>
+    <details id="recap" hidden><summary>What you learned</summary><ul id="recapList"></ul></details>
+    <div class="row">
+      <button class="btn go" id="passportClose" type="button">Keep exploring</button>
+      <button class="btn" id="passportReset" type="button">Reset stamps</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

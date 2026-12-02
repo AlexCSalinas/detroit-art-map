@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ann Arbor to Detroit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful campus game, friendly and plain-spoken
+   IDEA: a campus walk that turns into a museum audio-tour card
+   PICTURE: the full-screen 3D world itself
+   COLOUR and TYPE: Michigan blue and maize for UI; Archivo throughout
+   LAYOUT: world fills screen; HUD top, tour card bottom-left, pad bottom-right */
+:root{color-scheme:light dark;--blue:#00274C;--maize:#FFCB05;--ink:#0d1b2a;--card:#fffdf5}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#9cc9ea;font:16px/1.5 Archivo,system-ui,sans-serif;color:var(--ink)}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+[hidden]{display:none!important}
+.hud{position:fixed;top:12px;left:12px;right:12px;display:flex;gap:10px;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.chip{background:var(--blue);color:#fff;border-radius:12px;padding:10px 14px;max-width:min(520px,70vw);box-shadow:0 6px 20px #0003}
+.chip b{display:block;color:var(--maize);font-weight:800;font-size:17px}
+.chip span{font-size:14px;opacity:.9}
+#stamps{background:var(--maize);color:var(--blue);font-weight:800;white-space:nowrap}
+#panel{position:fixed;left:12px;bottom:12px;width:min(440px,calc(100vw - 24px));max-height:62vh;overflow:auto;background:var(--card);border-radius:16px;padding:18px 20px;box-shadow:0 12px 40px #0005;border-top:6px solid var(--acc,var(--maize))}
+#panel h2{margin:2px 0 8px;font-size:24px;line-height:1.1;font-weight:800;color:var(--blue)}
+.meta{margin:0;font-size:13px;font-weight:600;color:#5a6470}
+#pb{margin:0 0 12px;font-size:15px}
+.q{font-weight:700;margin:10px 0 8px}
+#qa{display:grid;gap:8px}
+#qa button,.btn{font:600 16px Archivo,sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--blue);background:#fff;color:var(--blue);padding:8px 12px;text-align:left;cursor:pointer}
+#qa button:hover{background:#eef3f9}
+#qa button:focus-visible,.btn:focus-visible{outline:3px solid var(--maize);outline-offset:2px}
+#qf{margin:10px 0 0;font-weight:700;min-height:1.5em}
+.ok{color:#1d7a3a}.no{color:#b0302a}
+#fade{position:fixed;inset:0;background:var(--blue);color:var(--maize);display:grid;place-items:center;font-size:clamp(22px,4vw,36px);font-weight:800;opacity:0;pointer-events:none;transition:opacity .6s;text-align:center;padding:20px}
+#fade.on{opacity:1;pointer-events:auto}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:#00274Ccc;padding:16px}
+#start .box{background:var(--card);border-radius:18px;padding:clamp(20px,4vw,36px);max-width:520px;box-shadow:0 20px 60px #0006}
+#start h1{margin:0 0 10px;font-size:clamp(32px,6vw,48px);line-height:1.05;color:var(--blue);font-weight:800}
+#start h1 em{font-style:normal;color:#c79a00}
+#start ul{padding-left:18px;margin:10px 0 18px;font-size:15px}
+.btn.go{background:var(--maize);border-color:var(--maize);font-weight:800;font-size:18px;padding:10px 26px;text-align:center}
+#pad{position:fixed;right:14px;bottom:14px;display:grid;grid-template-columns:repeat(3,56px);grid-template-rows:repeat(3,56px);gap:6px}
+#pad button{border-radius:14px;border:0;background:#00274Cdd;color:var(--maize);font:800 22px Archivo,sans-serif;touch-action:none}
+#toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:var(--maize);color:var(--blue);font-weight:800;padding:12px 18px;border-radius:12px;box-shadow:0 8px 24px #0004;max-width:90vw;text-align:center}
+@media(max-width:600px){#panel{max-height:48vh;bottom:200px}.chip span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){#fade{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="3D world"></canvas>
+<div class="hud">
+  <div class="chip"><b id="place">Ann Arbor · State St &amp; S. University</b><span id="hint">Cross State Street and walk into UMMA's glowing doors.</span></div>
+  <div class="chip" id="stamps">Stamps 0/5</div>
+</div>
+<aside id="panel" hidden>
+  <p class="meta" id="pm"></p>
+  <h2 id="pt"></h2>
+  <p id="pb"></p>
+  <p class="q" id="qq"></p>
+  <div id="qa"></div>
+  <p id="qf" aria-live="polite"></p>
+</aside>
+<div id="toast" hidden></div>
+<div id="pad" hidden>
+  <span></span><button data-d="up" aria-label="Forward">▲</button><span></span>
+  <button data-d="left" aria-label="Left">◀</button><span></span><button data-d="right" aria-label="Right">▶</button>
+  <span></span><button data-d="down" aria-label="Back">▼</button><span></span>
+</div>
+<div id="fade"><span id="fadeText">Heading east to Detroit…</span></div>
+<div id="start">
+  <div class="box">
+    <h1>Ann Arbor <em>→</em> Detroit</h1>
+    <p>Start outside the Michigan Union. Cross State Street and step through UMMA's doors to land in downtown Detroit, then visit five stops in the city's art story.</p>
+    <ul>
+      <li><b>Move:</b> WASD or arrow keys (Shift to run)</li>
+      <li><b>Look around:</b> drag the screen</li>
+      <li><b>Answer:</b> click an option, or press 1, 2 or 3</li>
+    </ul>
+    <button class="btn go" id="play">Play</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+
+/* ---------- content ---------- */
+const STOPS = [
+  { id:'rivera', title:'Detroit Industry Murals', meta:'Diego Rivera · 1932–33 · Detroit Institute of Arts', acc:'#c8742c',
+    body:"Mexican muralist Diego Rivera painted 27 fresco panels on the walls of the DIA's central courtyard, now called Rivera Court. Commissioned by Edsel Ford and DIA director William Valentiner, they show workers at Ford's River Rouge plant and tie industry to science and nature. They were named a National Historic Landmark in 2014.",
+    q:'What technique did Rivera use for the murals?', a:['Fresco, painting into wet plaster','Oil paint on canvas','Spray paint'], c:0 },
+  { id:'heidelberg', title:'The Heidelberg Project', meta:'Tyree Guyton · 1986–present · Heidelberg St, East Side', acc:'#e0393e',
+    body:"Tyree Guyton, working with his grandfather Sam Mackey, began turning abandoned houses on the street where he grew up into art, covering them in painted dots and found objects such as shoes, toys and old signs. The city demolished parts of it in 1991 and 1999, but it grew into one of Detroit's best-known artworks and a community arts organization.",
+    q:'What is the project mostly built from?', a:['Imported marble','Found objects','Neon tubing'], c:1 },
+  { id:'pewabic', title:'Pewabic Pottery', meta:'Mary Chase Perry Stratton · founded 1903 · E. Jefferson Ave', acc:'#2a8c8c',
+    body:"Mary Chase Perry Stratton co-founded Pewabic with Horace Caulkins during the Arts and Crafts movement. The studio is known for its iridescent glazes, and its tiles appear around the city, including in several Detroit People Mover stations. It still runs as a working pottery and school.",
+    q:'Pewabic is best known for…', a:['Car paint finishes','Stained-glass windows','Iridescent ceramic glazes'], c:2 },
+  { id:'spirit', title:'The Spirit of Detroit', meta:'Marshall Fredericks · 1958 · Coleman A. Young Municipal Center', acc:'#4f7f5a',
+    body:"This large bronze sculpture outside the city's municipal center shows a seated figure holding a gilded sphere in one hand and a family group in the other. It has become a symbol of the city: when Detroit teams make big playoff runs, it gets dressed in a giant team jersey.",
+    q:'What happens to it during big playoff runs?', a:['It gets a giant team jersey','It is painted gold','It is moved to the stadium'], c:0 },
+  { id:'market', title:'Murals in the Market', meta:'Organized by 1xRUN · since 2015 · Eastern Market', acc:'#7a4fd0',
+    body:"Each year, local and international artists paint new murals on warehouses and market buildings in Eastern Market, a public market dating to 1891. The festival has turned the district into one of the largest outdoor collections of murals in the region.",
+    q:'Where does the festival take place?', a:['Belle Isle','Eastern Market','Greektown'], c:1 },
+];
+const got = new Set();
+
+/* ---------- renderer ---------- */
+const R = new THREE.WebGLRenderer({ canvas:$('c'), antialias:true });
+R.setPixelRatio(Math.min(devicePixelRatio, 2));
+R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+const cam = new THREE.PerspectiveCamera(60, 1, 0.1, 900);
+function resize(){ R.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth/innerHeight; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+let seed = 7; const rnd = () => (seed = (seed*16807) % 2147483647) / 2147483647;
+const pick = a => a[Math.floor(rnd()*a.length)];
+const mats = {};
+const M = (c, o={}) => { const k = c + JSON.stringify(o); return mats[k] || (mats[k] = new THREE.MeshStandardMaterial({ color:c, roughness:.85, flatShading:true, ...o })); };
+
+function box(w, ctx){ // ctx: {x,z,w,d,h,c,y,solid,o}
+  const m = new THREE.Mesh(new THREE.BoxGeometry(ctx.w, ctx.h, ctx.d), M(ctx.c, ctx.o));
+  m.position.set(ctx.x, (ctx.y||0) + ctx.h/2, ctx.z);
+  m.castShadow = m.receiveShadow = true; w.scene.add(m);
+  if (ctx.solid !== false) w.solids.push({ x1:ctx.x-ctx.w/2, x2:ctx.x+ctx.w/2, z1:ctx.z-ctx.d/2, z2:ctx.z+ctx.d/2 });
+  return m;
+}
+const flat = (w, x, z, wd, d, c, y=0.02, rot=0) => { const m = new THREE.Mesh(new THREE.BoxGeometry(wd, .1, d), M(c)); m.position.set(x, y, z); m.rotation.y = rot; m.receiveShadow = true; w.scene.add(m); return m; };
+
+function label(text, {bg='#00274C', fg='#FFCB05', s=1}={}){
+  const cv = document.createElement('canvas'), x = cv.getContext('2d');
+  const f = '800 44px Archivo, system-ui, sans-serif'; x.font = f;
+  const wd = Math.ceil(x.measureText(text).width) + 48; cv.width = wd; cv.height = 80;
+  x.font = f; x.fillStyle = bg; x.beginPath(); x.moveTo(16,0); x.arcTo(wd,0,wd,80,16); x.arcTo(wd,80,0,80,16); x.arcTo(0,80,0,0,16); x.arcTo(0,0,wd,0,16); x.fill();
+  x.fillStyle = fg; x.textBaseline = 'middle'; x.fillText(text, 24, 43);
+  const t = new THREE.CanvasTexture(cv); t.minFilter = THREE.LinearFilter;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map:t, depthTest:false }));
+  sp.scale.set(wd/80*2.4*s, 2.4*s, 1); sp.renderOrder = 10; return sp;
+}
+const trunkG = new THREE.CylinderGeometry(.35,.45,3,6), leafG = new THREE.IcosahedronGeometry(2.2,0);
+function tree(w, x, z, s=1){
+  const t = new THREE.Mesh(trunkG, M('#6b4a2b')); t.position.set(x,1.5*s,z); t.scale.setScalar(s);
+  const l = new THREE.Mesh(leafG, M(pick(['#3f7d3a','#4c8a3f','#2f6b34','#5b9443']))); l.position.set(x,4.3*s,z); l.scale.setScalar(s);
+  t.castShadow = l.castShadow = true; w.scene.add(t, l);
+}
+function world(bg, sky, ground){
+  const s = new THREE.Scene(); s.background = new THREE.Color(bg); s.fog = new THREE.Fog(bg, 140, 420);
+  s.add(new THREE.HemisphereLight(sky, ground, .75));
+  return { scene:s, solids:[], triggers:[] };
+}
+
+/* ---------- Ann Arbor (stylized, approximate layout) ---------- */
+// x = east, -z = north. State St runs north–south at x=0; S. University runs east from State at z=0.
+const A2 = world('#9cc9ea', '#dff1ff', '#6d8f4e');
+{
+  const w = A2;
+  flat(w, 0, 0, 700, 700, '#7fae5a', 0);
+  flat(w, 0, -60, 14, 420, '#4d4f55');                 // State St
+  flat(w, 107, 0, 200, 12, '#4d4f55');                // S. University
+  flat(w, -9, -60, 4, 420, '#c9c4b8'); flat(w, 9, -60, 4, 420, '#c9c4b8');
+  for (let z=-250; z<150; z+=10) flat(w, 0, z, .4, 4, '#f2d34b', .05);
+  for (let x=-5; x<=5; x+=2) flat(w, x, 9, 1.2, 4, '#eeeeee', .05); // crosswalk
+
+  // Michigan Union (SW corner)
+  box(w, {x:-36,z:32,w:44,d:42,h:16,c:'#a8694a'});
+  box(w, {x:-16,z:32,w:9,d:10,h:27,c:'#b5785a'});
+  box(w, {x:-16,z:32,w:10,d:11,h:1.5,y:27,c:'#e8dcc4',solid:false});
+  box(w, {x:-12,z:32,w:2,d:8,h:6,c:'#3a2a20',solid:false});
+  const ul = label('Michigan Union'); ul.position.set(-28,22,32); w.scene.add(ul);
+
+  // UMMA (NE corner): classical hall + glass wing
+  box(w, {x:31,z:-24,w:30,d:28,h:14,c:'#e9e2d0'});
+  box(w, {x:31,z:-24,w:32,d:30,h:2,y:14,c:'#d8d0bd',solid:false});
+  for (let i=0;i<6;i++){ const col = new THREE.Mesh(new THREE.CylinderGeometry(.6,.7,12,10), M('#f4efe3')); col.position.set(13.8,6,-32+i*3.2); col.castShadow = true; w.scene.add(col); }
+  box(w, {x:13.8,z:-24,w:3,d:20,h:1.6,y:12,c:'#f4efe3',solid:false});
+  flat(w, 12, -24, 6, 16, '#ddd6c6', .08);
+  box(w, {x:38,z:-48,w:34,d:20,h:12,c:'#9cc4d2',o:{transparent:true,opacity:.75,roughness:.2,metalness:.3}});
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(5,7), new THREE.MeshBasicMaterial({ color:'#FFCB05' }));
+  door.position.set(15.95,3.5,-24); door.rotation.y = -Math.PI/2; w.scene.add(door); w.door = door;
+  const ml = label('UMMA · enter to go to Detroit', {s:1.1}); ml.position.set(28,21,-24); w.scene.add(ml);
+  w.triggers.push({ x1:11, x2:16.5, z1:-27, z2:-21, go:'det' });
+
+  // Angell Hall to the north
+  box(w, {x:30,z:-100,w:34,d:40,h:15,c:'#e4dccb'});
+  for (let i=0;i<8;i++){ const col = new THREE.Mesh(new THREE.CylinderGeometry(.6,.7,13,10), M('#f4efe3')); col.position.set(12,6.5,-112+i*3.4); w.scene.add(col); }
+  const al = label('Angell Hall', {s:.8}); al.position.set(30,20,-100); w.scene.add(al);
+
+  // The Diag
+  flat(w, 112, -62, 150, 110, '#6aa04c', .03);
+  const ang = Math.atan2(110,150);
+  flat(w, 112, -62, 186, 3.4, '#cfc6b2', .06, ang); flat(w, 112, -62, 186, 3.4, '#cfc6b2', .06, -ang);
+  flat(w, 112, -62, 150, 3.4, '#cfc6b2', .06); flat(w, 112, -62, 3.4, 110, '#cfc6b2', .06);
+  flat(w, 112, -62, 6, 6, '#FFCB05', .08);
+  const dl = label('The Diag', {s:.8}); dl.position.set(112,8,-62); w.scene.add(dl);
+  for (let i=0;i<40;i++){ const x = 40+rnd()*145, z = -115+rnd()*104; if (Math.abs(x-112)>6 || Math.abs(z+62)>6) tree(w, x, z, .9+rnd()*.5); }
+
+  // State St storefronts (west side) and S. University shops (south side)
+  const shop = ['#8c4b3a','#b2603f','#6f5b4d','#c89b6d','#7a3b33','#9a7a5a'];
+  for (let z=-12; z>-160; z-=17){ const h = 8+rnd()*6; box(w, {x:-24,z,w:22,d:15,h,c:pick(shop)}); box(w, {x:-12.6,z,w:.4,d:11,h:3,y:1,c:'#2b3a4a',solid:false}); }
+  for (let x=26; x<190; x+=19){ const h = 8+rnd()*5; box(w, {x,z:22,w:17,d:16,h,c:pick(shop)}); }
+  const sl = label('S. University Ave', {s:.7}); sl.position.set(60,13,8); w.scene.add(sl);
+  const st = label('State St', {s:.7}); st.position.set(0,10,-40); w.scene.add(st);
+  for (let z=-150; z<-20; z+=16) tree(w, 9, z, .8);
+  for (let x=-60; x<-10; x+=12) tree(w, x, 60, 1);
+}
+
+/* ---------- Detroit ---------- */
+const DET = world('#f2b07a', '#ffd9b0', '#3a3440');
+{
+  const w = DET; w.scene.fog = new THREE.Fog('#f2b07a', 160, 460);
+  flat(w, 0, 0, 800, 800, '#44434a', 0);
+  const plaza = new THREE.Mesh(new THREE.CylinderGeometry(56,56,.15,48), M('#cbbda4')); plaza.receiveShadow = true; w.scene.add(plaza);
+  flat(w, 0, -160, 16, 260, '#2f2f35', .05);                 // Woodward Ave
+  flat(w, 0, 230, 800, 70, '#3c6f96', .04);                  // Detroit River
+  const wl = label('Woodward Ave', {s:.8}); wl.position.set(0,6,-80); w.scene.add(wl);
+  const ft = new THREE.Mesh(new THREE.CylinderGeometry(5,5.5,1.4,24), M('#b8b0a2')); ft.position.y = .7; w.scene.add(ft);
+  const wt = new THREE.Mesh(new THREE.CylinderGeometry(4.3,4.3,.2,24), M('#5aa6d6',{roughness:.2})); wt.position.y = 1.45; w.scene.add(wt);
+  w.solids.push({ x1:-5.5,x2:5.5,z1:-5.5,z2:5.5 });
+  const cm = label('Campus Martius', {s:.8}); cm.position.set(0,6,0); w.scene.add(cm);
+
+  // skyline
+  const sky = ['#3b4a5e','#4a5568','#2e3a4c','#5b6577','#6b5a55'];
+  for (let i=0;i<70;i++){
+    const a = rnd()*Math.PI*2, r = 95+rnd()*90, x = Math.sin(a)*r, z = -Math.cos(a)*r;
+    if (Math.abs(x)<14 && z<0) continue; if (z>185) continue;
+    box(w, {x,z,w:10+rnd()*14,d:10+rnd()*14,h:18+rnd()*70,c:pick(sky)});
+  }
+  for (const [dx,dz,h] of [[0,0,78],[-12,0,52],[12,0,52],[0,-12,52],[0,12,52]]){
+    const t = new THREE.Mesh(new THREE.CylinderGeometry(5.5,5.5,h,20), M('#8ea4b8',{metalness:.5,roughness:.3})); t.position.set(90+dx,h/2,150+dz); t.castShadow = true; w.scene.add(t);
+  }
+  const rl = label('Renaissance Center', {s:.8}); rl.position.set(90,86,150); w.scene.add(rl);
+
+  // art stops: abstract pavilions (not reproductions of the artworks)
+  const angles = [-110,-55,0,55,110];
+  STOPS.forEach((s, i) => {
+    const a = angles[i]*Math.PI/180, x = Math.sin(a)*34, z = -Math.cos(a)*34;
+    const g = new THREE.Group(); g.position.set(x,0,z); g.rotation.y = Math.atan2(-x,-z); w.scene.add(g);
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(6,6.4,.6,8), M('#e8e0d0')); base.position.y = .3; base.receiveShadow = true; g.add(base);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(6.2,.15,6,40), new THREE.MeshBasicMaterial({ color:s.acc })); ring.rotation.x = Math.PI/2; ring.position.y = .65; g.add(ring);
+    const add = (geo, c, px, py, pz, o) => { const m = new THREE.Mesh(geo, M(c,o)); m.position.set(px,py,pz); m.castShadow = true; g.add(m); return m; };
+    if (s.id==='rivera'){ ['#c8742c','#3f6c8f','#e2c48d'].forEach((c,j)=>{ const p = add(new THREE.BoxGeometry(3.4,5,.4), c, (j-1)*3.6, 3.1, -1.5); p.rotation.y = (1-j)*.35; }); }
+    if (s.id==='heidelberg'){ for (let k=0;k<14;k++) add(k%2? new THREE.BoxGeometry(1,1,1) : new THREE.SphereGeometry(.6,8,6), pick(['#e0393e','#ffd23f','#2a6fdb','#ffffff','#1aa260']), (rnd()-.5)*4, .9+rnd()*2.4, (rnd()-.5)*3); }
+    if (s.id==='pewabic'){ add(new THREE.CylinderGeometry(1.6,2,3.6,10), '#9b4a32', -1.8, 2.4, -.5); add(new THREE.ConeGeometry(1.4,1.6,10), '#7e3a28', -1.8, 5, -.5);
+      for (let r=0;r<4;r++) for (let c=0;c<3;c++) add(new THREE.BoxGeometry(.9,.9,.2), pick(['#2a8c8c','#1f5f8b','#c9a227','#3fa7a0']), 1+c, 1.4+r, -1.2, {metalness:.6,roughness:.25}); }
+    if (s.id==='spirit'){ add(new THREE.BoxGeometry(2.6,4.5,2.6), '#4f7f5a', 0, 2.85, 0); add(new THREE.SphereGeometry(1.1,16,12), '#e0b23c', 0, 6.3, 0, {metalness:.8,roughness:.25}); }
+    if (s.id==='market'){ add(new THREE.BoxGeometry(8,5,.8), '#8a4535', 0, 3.1, -1.6); ['#7a4fd0','#ff7a1a','#1aa2a2','#ffd23f','#e0393e'].forEach((c,j)=> add(new THREE.BoxGeometry(1.3,4.2,.1), c, -3.2+j*1.6, 3.1, -1.15)); }
+    w.solids.push({ x1:x-4, x2:x+4, z1:z-4, z2:z+4 });
+    const lb = label(s.title, {bg:'#fffdf5', fg:'#00274C', s:.75}); lb.position.set(x,9.5,z); w.scene.add(lb);
+    const chk = label('✓ stamped', {bg:s.acc, fg:'#ffffff', s:.6}); chk.position.set(x,11.8,z); chk.visible = false; w.scene.add(chk);
+    s.chk = chk;
+    w.triggers.push({ cx:x, cz:z, r:8, stop:i });
+  });
+
+  // portal back to Ann Arbor
+  const portal = new THREE.Mesh(new THREE.TorusGeometry(3.4,.45,10,40), new THREE.MeshBasicMaterial({ color:'#FFCB05' }));
+  portal.position.set(0,4,46); w.scene.add(portal); w.door = portal;
+  const pf = new THREE.Mesh(new THREE.CircleGeometry(3,32), new THREE.MeshBasicMaterial({ color:'#00274C', side:THREE.DoubleSide })); pf.position.copy(portal.position); w.scene.add(pf);
+  const pl = label('Back to Ann Arbor', {s:.8}); pl.position.set(0,9.5,46); w.scene.add(pl);
+  w.triggers.push({ cx:0, cz:46, r:3, go:'a2' });
+}
+
+/* ---------- player, light, camera ---------- */
+const player = new THREE.Group();
+const body = new THREE.Mesh(new THREE.CylinderGeometry(.55,.65,1.7,12), M('#FFCB05')); body.position.y = 1.25;
+const head = new THREE.Mesh(new THREE.SphereGeometry(.5,14,10), M('#d9a77c')); head.position.y = 2.55;
+const pack = new THREE.Mesh(new THREE.BoxGeometry(.9,1,.4), M('#00274C')); pack.position.set(0,1.45,-.6);
+const cap = new THREE.Mesh(new THREE.CylinderGeometry(.52,.52,.25,14), M('#00274C')); cap.position.y = 2.9;
+[body,head,pack,cap].forEach(m => { m.castShadow = true; player.add(m); });
+const sun = new THREE.DirectionalLight('#ffffff', .9); sun.castShadow = true;
+Object.assign(sun.shadow.camera, { left:-80, right:80, top:80, bottom:-80, near:1, far:300 }); sun.shadow.mapSize.set(2048,2048);
+
+const P = { x:-7, z:14 }; let yaw = 0.35, pitch = 0.32, cur = null, moving = false, locked = true;
+function enter(w, x, z, y0){
+  cur = w; w.scene.add(player, sun, sun.target); P.x = x; P.z = z; yaw = y0;
+  sun.color.set(w===DET ? '#ffc78f' : '#ffffff'); sun.intensity = w===DET ? .8 : .95;
+  $('place').textContent = w===DET ? 'Detroit · Campus Martius' : 'Ann Arbor · State St & S. University';
+  $('hint').textContent = w===DET ? 'Walk up to each pavilion to learn about it and answer for a stamp. The maize ring takes you back.' : "Cross State Street and walk into UMMA's glowing doors.";
+  hidePanel();
+}
+enter(A2, -7, 14, 0.9);
+
+/* ---------- input ---------- */
+const keys = {}, pad = {};
+addEventListener('keydown', e => { keys[e.key.toLowerCase()] = true; if (['1','2','3'].includes(e.key) && openStop!=null) answer(+e.key-1); if (e.key.startsWith('Arrow')) e.preventDefault(); });
+addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
+addEventListener('blur', () => { for (const k in keys) keys[k] = false; });
+const cv = $('c'); let drag = null;
+cv.addEventListener('pointerdown', e => { drag = { x:e.clientX, y:e.clientY }; cv.setPointerCapture(e.pointerId); });
+cv.addEventListener('pointermove', e => { if (!drag) return; yaw -= (e.clientX-drag.x)*.006; pitch = Math.min(1.1, Math.max(.08, pitch + (e.clientY-drag.y)*.004)); drag = { x:e.clientX, y:e.clientY }; });
+cv.addEventListener('pointerup', () => drag = null); cv.addEventListener('pointercancel', () => drag = null);
+if (matchMedia('(pointer:coarse)').matches) $('pad').hidden = false;
+document.querySelectorAll('#pad button').forEach(b => {
+  const d = b.dataset.d;
+  b.addEventListener('pointerdown', e => { e.preventDefault(); pad[d] = true; });
+  ['pointerup','pointerleave','pointercancel'].forEach(t => b.addEventListener(t, () => pad[d] = false));
+});
+$('play').addEventListener('click', () => { $('start').hidden = true; locked = false; });
+
+/* ---------- panel + quiz ---------- */
+let openStop = null;
+function showStop(i){
+  if (openStop === i) return; openStop = i; const s = STOPS[i], p = $('panel');
+  p.style.setProperty('--acc', s.acc); $('pm').textContent = s.meta; $('pt').textContent = s.title; $('pb').textContent = s.body;
+  $('qq').textContent = s.q; $('qf').textContent = ''; $('qf').className = '';
+  $('qa').innerHTML = s.a.map((t,j) => `<button data-j="${j}">${j+1}. ${t}</button>`).join('');
+  $('qa').querySelectorAll('button').forEach(b => b.addEventListener('click', () => answer(+b.dataset.j)));
+  if (got.has(i)) { $('qf').textContent = 'Stamp collected ✓'; $('qf').className = 'ok'; }
+  p.hidden = false;
+}
+function hidePanel(){ openStop = null; $('panel').hidden = true; }
+function answer(j){
+  const i = openStop, s = STOPS[i]; if (i == null || j >= s.a.length) return;
+  if (j === s.c){
+    $('qf').textContent = got.has(i) ? 'Stamp collected ✓' : 'Correct! Stamp collected ✓'; $('qf').className = 'ok';
+    if (!got.has(i)){ got.add(i); s.chk.visible = true; $('stamps').textContent = `Stamps ${got.size}/5`;
+      if (got.size === 5) toast('All five stamps! Head back through the maize ring to Ann Arbor.'); }
+  } else { $('qf').textContent = 'Not quite. Reread the card and try again.'; $('qf').className = 'no'; }
+}
+let tt; function toast(m){ const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 4500); }
+
+/* ---------- travel ---------- */
+function travel(to){
+  locked = true; $('fadeText').textContent = to==='det' ? 'Heading east to Detroit…' : 'Heading back to Ann Arbor…'; $('fade').classList.add('on');
+  setTimeout(() => {
+    to==='det' ? enter(DET, 0, 30, 0) : enter(A2, 6, -24, -Math.PI/2);
+    $('fade').classList.remove('on'); setTimeout(() => locked = false, 400);
+  }, 900);
+}
+
+/* ---------- loop ---------- */
+const RAD = .7;
+const hit = (x,z) => Math.abs(x)>330 || Math.abs(z)>330 || cur.solids.some(b => x>b.x1-RAD && x<b.x2+RAD && z>b.z1-RAD && z<b.z2+RAD);
+const clock = new THREE.Clock(); let t = 0;
+function frame(){
+  const dt = Math.min(clock.getDelta(), .05); t += dt;
+  let f = 0, s = 0;
+  if (!locked){
+    if (keys.w || keys.arrowup || pad.up) f += 1; if (keys.s || keys.arrowdown || pad.down) f -= 1;
+    if (keys.d || keys.arrowright || pad.right) s += 1; if (keys.a || keys.arrowleft || pad.left) s -= 1;
+  }
+  moving = !!(f || s);
+  if (moving){
+    const sp = (keys.shift ? 15 : 8) * dt;
+    let mx = -Math.sin(yaw)*f + Math.cos(yaw)*s, mz = -Math.cos(yaw)*f - Math.sin(yaw)*s;
+    const L = Math.hypot(mx,mz); mx = mx/L*sp; mz = mz/L*sp;
+    if (!hit(P.x+mx, P.z)) P.x += mx; if (!hit(P.x, P.z+mz)) P.z += mz;
+    player.rotation.y = Math.atan2(mx, mz);
+  }
+  player.position.set(P.x, moving ? Math.abs(Math.sin(t*10))*.18 : 0, P.z);
+  const d = 11;
+  cam.position.set(P.x + Math.sin(yaw)*Math.cos(pitch)*d, 1.5 + Math.sin(pitch)*d, P.z + Math.cos(yaw)*Math.cos(pitch)*d);
+  cam.lookAt(P.x, 2.2, P.z);
+  sun.position.set(P.x+50, 90, P.z+30); sun.target.position.set(P.x, 0, P.z);
+  if (cur.door) cur.door.material.color.setHSL(.13, 1, .5 + Math.sin(t*3)*.12);
+
+  if (!locked){
+    let near = null;
+    for (const tr of cur.triggers){
+      const inside = tr.cx !== undefined ? Math.hypot(P.x-tr.cx, P.z-tr.cz) < tr.r : (P.x>tr.x1 && P.x<tr.x2 && P.z>tr.z1 && P.z<tr.z2);
+      if (!inside) continue;
+      if (tr.go){ travel(tr.go); break; }
+      if (tr.stop !== undefined) near = tr.stop;
+    }
+    if (near !== null) showStop(near); else if (openStop !== null) hidePanel();
+  }
+  R.render(cur.scene, cam);
+  requestAnimationFrame(frame);
+}
+frame();
+}
+</script>
+</body>
+</html>

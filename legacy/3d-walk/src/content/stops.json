@@ -1,0 +1,275 @@
+[
+  {
+    "id": "spirit",
+    "title": "The Spirit of Detroit",
+    "artist": "Marshall Fredericks",
+    "year": "1958",
+    "location": "Coleman A. Young Municipal Center, Woodward Ave at Jefferson · downtown",
+    "accent": "#4f7f5a",
+    "pavilion": "sphere",
+    "district": "downtown",
+    "position": [
+      22,
+      150
+    ],
+    "facing": -90,
+    "body": "This 26-foot bronze figure sits outside Detroit's municipal center and was dedicated on September 23, 1958. In its left hand it holds a gilded sphere with rays that stands for God, and in its right it holds a small family of a man, woman and child. Fredericks said he tried to show \"the spirit of man through the deity and the family.\" Over the years it has been dressed in giant jerseys to celebrate Detroit sports teams.",
+    "lookCloser": [
+      "The wall behind it quotes 2 Corinthians 3:17: \"Now the Lord is that Spirit: and where the Spirit of the Lord is, there is liberty.\"",
+      "The plaque in front reads: \"The artist expresses the concept that God, through the spirit of man, is manifested in the family.\"",
+      "The bronze was cast in Oslo, Norway. Fredericks never named it; Detroiters took the name from the verse on the wall."
+    ],
+    "context": "The Detroit-Wayne Joint Building Authority commissioned the statue in 1955 for the new civic center on Woodward Avenue. Today its image appears on the logos of many city departments.",
+    "quizzes": [
+      {
+        "question": "What does the Spirit of Detroit hold in its right hand?",
+        "options": [
+          "A family group",
+          "A car",
+          "A torch"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Where did the statue's name, 'The Spirit of Detroit', come from?",
+        "options": [
+          "A 1958 newspaper contest",
+          "A Bible verse on the wall behind it",
+          "A Motown song title"
+        ],
+        "correct": 1
+      }
+    ],
+    "sources": [
+      "https://historicdetroit.org/buildings/spirit-of-detroit",
+      "https://en.wikipedia.org/wiki/The_Spirit_of_Detroit",
+      "https://www.clickondetroit.com/features/2017/02/06/history-of-detroits-iconic-spirit-of-detroit-statue/",
+      "https://detroithistorical.org/learn/encyclopedia-of-detroit/spirit-detroit",
+      "https://www.hmdb.org/m.asp?m=42317"
+    ],
+    "flags": [
+      "A City of Detroit fact sheet calls the left-hand object a 'spire representing a higher power'; other sources say a sphere with rays.",
+      "Sources differ slightly on dimensions; 26 ft is the common figure.",
+      "Jersey tradition: the Detroit Historical Society says jerseys now go on only for national championships plus a $25,000 upkeep donation; other sources describe playoff jerseys. Body softened to 'has worn giant jerseys'.",
+      "Name-origin claim rests on Wikipedia/HMDB excerpts (HMDB page blocked)."
+    ]
+  },
+  {
+    "id": "market",
+    "title": "Murals in the Market",
+    "artist": "1xRUN, with Eastern Market Partnership",
+    "year": "since 2015",
+    "location": "Eastern Market · about 1 mi north-northeast of Campus Martius",
+    "accent": "#7a4fd0",
+    "pavilion": "wall",
+    "district": "eastern-market",
+    "position": [
+      310,
+      -310
+    ],
+    "facing": -45,
+    "body": "Murals in the Market started in September 2015, when about 45 local and international artists painted walls around Detroit's Eastern Market. In most years since, artists have come back to add new murals to warehouses and market buildings, and the district now has well over a hundred of them. Eastern Market itself goes back to 1891, when the city formally set up the market at its current site. The festival returned to Eastern Market in 2025 for its 10th anniversary.",
+    "lookCloser": [
+      "The first festival, in September 2015, brought about 45 artists from around the world to paint 45 murals in about 10 days.",
+      "1xRUN's Inner State Gallery showed smaller works by the festival's artists alongside the outdoor walls.",
+      "The 10th-anniversary edition in September 2025 brought 14 Detroit artists back to Eastern Market."
+    ],
+    "context": "Eastern Market has hosted public art since the early 1970s, including food-themed murals by Alex Pollack, and Murals in the Market built on that tradition starting in 2015.",
+    "quizzes": [
+      {
+        "question": "Where in Detroit does Murals in the Market take place?",
+        "options": [
+          "Belle Isle",
+          "Eastern Market",
+          "Corktown"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "About how many murals were painted at the first Murals in the Market in 2015?",
+        "options": [
+          "About 45",
+          "About 5",
+          "About 500"
+        ],
+        "correct": 0
+      }
+    ],
+    "sources": [
+      "https://www.metrotimes.com/detroit-guides/1xruns-inaugural-mural-festival-brings-color-to-eastern-market-2368961/",
+      "https://www.metrotimes.com/arts/detroits-murals-in-the-market-celebrates-10-years-with-return-to-eastern-market-40066052/",
+      "https://easternmarket.org/who-we-are/",
+      "https://detroithistorical.org/learn/encyclopedia-of-detroit/eastern-market-historic-district",
+      "https://hypebeast.com/2015/9/1xrun-murals-in-the-market"
+    ],
+    "flags": [
+      "Not annual: paused 2020–21, held as 'Murals in Islandview' around 2023–24 (sources disagree on dates), back in Eastern Market in 2025. No 2026 edition confirmed.",
+      "Mural counts: 'over 140' (2015–19) and '150+' (2025). The body says 'well over a hundred'.",
+      "The market's roots go back to 1841 at Cadillac Square; 1891 is the date for the current site.",
+      "2015 counts vary ('over thirty' artists per Street Art News; 45 murals per Hypebeast/Metro Times).",
+      "2025 details come from WCSX/Visit Detroit search excerpts."
+    ]
+  },
+  {
+    "id": "heidelberg",
+    "title": "The Heidelberg Project",
+    "artist": "Tyree Guyton",
+    "year": "1986–present",
+    "location": "Heidelberg St, McDougall-Hunt · about 2 mi northeast of Campus Martius",
+    "accent": "#e0393e",
+    "pavilion": "dots",
+    "district": "east-side",
+    "position": [
+      470,
+      -272
+    ],
+    "facing": 0,
+    "body": "In 1986, Tyree Guyton began turning empty houses on Heidelberg Street, where he grew up, into art, with help from his grandfather Sam Mackey. He covered them in bright polka dots and everyday objects people had thrown away, such as shoes, dolls, stuffed animals, clocks and car hoods. The city tore down parts of it in 1991 and 1999, and a string of arson fires in 2013–14 destroyed several more houses. The project turned 40 in 2026 and is still open, run by a nonprofit that is planning its next chapter on the site.",
+    "lookCloser": [
+      "Look for the polka dots, Guyton's signature, covering houses, cars and the street itself.",
+      "The Dotty Wotty House, a Guyton family home since 1947, got bigger dots in 2007–08 and was renamed the New White House.",
+      "Look for everyday objects that were once thrown away: shoes, dolls, stuffed animals, clocks and car hoods."
+    ],
+    "context": "Guyton came home in 1986 to a once-diverse, working-class street marked by abandonment and poverty, and answered it with art. Supporters incorporated the Heidelberg Project as a nonprofit in 1988.",
+    "quizzes": [
+      {
+        "question": "What is the Heidelberg Project mostly built from?",
+        "options": [
+          "Carved marble",
+          "Found and discarded everyday objects",
+          "Stained glass"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "What did Guyton rename the Dotty Wotty House after adding bigger dots in 2007–08?",
+        "options": [
+          "The Numbers House",
+          "The New White House",
+          "The Clock House"
+        ],
+        "correct": 1
+      }
+    ],
+    "sources": [
+      "https://kresge.org/news-views/pathbreaking-painter-arts-activist-and-heidelberg-project-founder-tyree-guyton-tapped-as-2026-kresge-eminent-artist/",
+      "https://www.heidelberg.org/our-future-by-the-numbers",
+      "https://en.wikipedia.org/wiki/Heidelberg_Project",
+      "https://www.heidelberg.org/history"
+    ],
+    "flags": [
+      "Guyton announced a piece-by-piece dismantling in 2016; 2026 sources describe keeping and reimagining the site instead. The body states only the 2026 status.",
+      "The fire count varies by source (nine houses vs about a dozen fires), so the body says 'a string of'.",
+      "Which houses still stand is disputed between sources and left out.",
+      "The 'grandfather's house dotted first' detail and the dots' meaning (jellybeans / MLK) rest only on The Art Story, a secondary source, so they're left out.",
+      "1967 isn't named as the cause of decline; only The Art Story says so."
+    ]
+  },
+  {
+    "id": "pewabic",
+    "title": "Pewabic Pottery",
+    "artist": "Mary Chase Perry Stratton with Horace J. Caulkins",
+    "year": "founded 1903",
+    "location": "10125 E. Jefferson Ave · about 4 mi east of Campus Martius",
+    "accent": "#2a8c8c",
+    "pavilion": "kiln",
+    "district": "jefferson",
+    "position": [
+      440,
+      150
+    ],
+    "facing": 0,
+    "body": "Artist Mary Chase Perry Stratton and kiln maker Horace J. Caulkins founded Pewabic Pottery in Detroit in 1903. It became a leader in Detroit's Arts and Crafts scene and is known for its shimmering, iridescent glazes. You can spot Pewabic tiles around the city, including in several Detroit People Mover stations. It is still a working pottery and education center today.",
+    "lookCloser": [
+      "The Tudor Revival studio on East Jefferson was built in 1907, designed by William B. Stratton with his partner Frank D. Baldwin.",
+      "It has been a National Historic Landmark since 1991.",
+      "Original cabinets, tables, the clay-making machine and the dumbwaiter are still in use inside the studio."
+    ],
+    "context": "Pewabic became a leader in Detroit's Arts and Crafts movement just as the auto industry was taking off, making handmade tile and pottery in a city of mass production.",
+    "quizzes": [
+      {
+        "question": "What is Pewabic Pottery best known for?",
+        "options": [
+          "Blown-glass chandeliers",
+          "Bronze statues",
+          "Iridescent ceramic glazes"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "What national honor has Pewabic Pottery held since 1991?",
+        "options": [
+          "UNESCO World Heritage Site",
+          "National Monument",
+          "National Historic Landmark"
+        ],
+        "correct": 2
+      }
+    ],
+    "sources": [
+      "https://www.pewabic.org/en-ca/pages/history",
+      "https://www.nps.gov/places/pewabic-pottery.htm",
+      "https://www.pewabic.org/products/detroit-people-mover-times-square-station",
+      "https://detroithistorical.org/learn/encyclopedia-of-detroit/pewabic-pottery"
+    ],
+    "flags": [
+      "People Mover stations confirmed by Pewabic: Times Square, Michigan Avenue and Cadillac Center. A secondary source claims five, which wasn't confirmed, so the body says 'several'.",
+      "Building date: NPS gives 1907, Wikipedia 1908; 1907 used.",
+      "'Tudor Revival' comes from the Detroit Historical Society only."
+    ]
+  },
+  {
+    "id": "rivera",
+    "title": "Detroit Industry Murals",
+    "artist": "Diego Rivera",
+    "year": "1932–33",
+    "location": "Rivera Court, Detroit Institute of Arts · about 2 mi north of Campus Martius",
+    "accent": "#c8742c",
+    "pavilion": "panels",
+    "district": "midtown",
+    "position": [
+      34,
+      -870
+    ],
+    "facing": -90,
+    "body": "Mexican muralist Diego Rivera painted 27 fresco panels across the four walls of the DIA's Rivera Court in 1932–33. DIA director William Valentiner arranged the commission, and Edsel Ford paid for it. Rivera spent months sketching at Ford's River Rouge plant, so the murals show its workers and machines alongside scenes from nature and science. Rivera considered it his most successful work, and it was named a National Historic Landmark in 2014.",
+    "lookCloser": [
+      "North wall: workers at the Rouge plant build the engine for Ford's 1932 V-8, amid blast furnaces, foundries and assembly conveyors.",
+      "South wall: workers make the car's outer body. Rivera modeled the giant stamping press on Coatlicue, the Aztec goddess of creation.",
+      "East wall: the cycle opens with a baby growing inside a plant bulb, rooting all human work in the earth."
+    ],
+    "context": "Rivera painted the murals during the Great Depression, when Detroit was the center of the auto industry. At their unveiling some clergy called them blasphemous, but Edsel Ford and Valentiner refused to have them removed.",
+    "quizzes": [
+      {
+        "question": "What technique did Rivera use for the Detroit Industry Murals?",
+        "options": [
+          "Fresco (paint on wet plaster)",
+          "Oil on canvas",
+          "Spray paint"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "On the south wall, Rivera modeled the stamping press on what?",
+        "options": [
+          "A Ford Model T",
+          "An Aztec goddess, Coatlicue",
+          "Detroit's city hall"
+        ],
+        "correct": 1
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/places/detroit-industry-murals-detroit-institute-of-arts.htm",
+      "https://dia.org/sites/default/files/2024-09/Rivera%20Court%20Fact%20Sheet.pdf",
+      "https://www.michiganpublic.org/arts-culture/2014-04-24/diego-riveras-detroit-murals-get-landmark-status",
+      "https://en.wikipedia.org/wiki/Detroit_Industry_Murals",
+      "https://dia.org/about/blog/5-details-detroit-industry-murals-most-visitors-miss"
+    ],
+    "flags": [
+      "NPS credits the DIA Arts Commission with Edsel B. Ford Fund money and doesn't name Valentiner; DIA sources credit Valentiner with arranging it. The wording fits both.",
+      "NHL designation reported April 2014; one NPS page groups it with 2013 designations.",
+      "DIA pages blocked direct fetches; wall descriptions come from DIA search excerpts, Wikipedia and NPS. 'V-8' detail and controversy are from Wikipedia."
+    ]
+  }
+]
