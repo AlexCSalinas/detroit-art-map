@@ -16,7 +16,8 @@ npm run smoke    # headless Chrome: loads the page, screenshots to .smoke/page/,
 |---|---|---|
 | `src/content/entries.json` | facts, places, quotes, connections, research flags | research, cited |
 | `src/content/citations.json` | Works Cited entries (Chicago author-date) | research + my bibliography, corrected |
-| `src/content/writing/**/*.md` | annotations, questions, ethics notes, intro, ethics guide, reflection | **me** |
+| `src/content/finds.json`, `classmates.json` | classmates' sources placed on the map, and who found each | classmates' bibliographies, checked against the sources |
+| `src/content/writing/**/*.md` | annotations, questions, ethics notes, intro, ethics guide, reflection | **me** (sections marked `DRAFT` in a hidden comment still need my own revision) |
 
 Any empty writing section shows up on the page as a dashed yellow "To write" box with the prompt in it. When it's filled in, the box disappears.
 
@@ -25,6 +26,14 @@ Any empty writing section shows up on the page as a dashed yellow "To write" box
 - Each `## Heading` is one section. Keep the headings exactly as they are.
 - Anything inside `<!-- … -->` is a note to myself and never appears on the page. The prof's prompts and my bibliography notes are kept there.
 - To cite, write `(Author Year)`, optionally with a page: `(Christian 2022, 18)`. Matching keys turn into links to the Works Cited. `npm run check` reports any key that doesn't match.
+
+## Interactive features
+
+- **Opening film** (`public/video/more-than-a-pin.mp4`): a code-drawn collage animation of the map's argument. Its source is in `video/` (see `video/README.md` to re-render).
+- **Scroll sync:** the map flies to each entry, pulses its places and inks in its lines.
+- **Play the map:** the tour bar on the map steps through every stop; `←` / `→` (or `j` / `k`) move by hand, `⤮` jumps somewhere at random. Nothing is scored or collected.
+- **Found by the class:** sources from classmates' annotated bibliographies, drawn as yellow diamonds. Data in `src/content/finds.json`; each has `foundBy` ids from `src/content/classmates.json`, and the same ids go in a citation's `via` list. Names appear on the card, on the related entry, in the Credit section and in the Works Cited.
+- **A question to carry** (ethics section) and the **version 1 / version 2 slider** (reflection). The slider's right-hand image is `public/img/v2/map.png`, re-made by `node scripts/shots.mjs`.
 
 ## Map conventions
 

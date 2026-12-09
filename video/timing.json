@@ -1,0 +1,438 @@
+{
+ "words": [
+  {
+   "w": "start",
+   "raw": "Start",
+   "t": 0.4,
+   "f": 12,
+   "span": 0
+  },
+  {
+   "w": "with",
+   "raw": "with",
+   "t": 0.72,
+   "f": 22,
+   "span": 0
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 1.04,
+   "f": 31,
+   "span": 0
+  },
+  {
+   "w": "pin",
+   "raw": "pin.",
+   "t": 1.68,
+   "f": 50,
+   "span": 0
+  },
+  {
+   "w": "detroit",
+   "raw": "Detroit",
+   "t": 3.4,
+   "f": 102,
+   "span": 1
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 3.844,
+   "f": 115,
+   "span": 1
+  },
+  {
+   "w": "36",
+   "raw": "36",
+   "t": 4.067,
+   "f": 122,
+   "span": 1
+  },
+  {
+   "w": "miles",
+   "raw": "miles",
+   "t": 4.956,
+   "f": 149,
+   "span": 1
+  },
+  {
+   "w": "east",
+   "raw": "east.",
+   "t": 5.178,
+   "f": 155,
+   "span": 1
+  },
+  {
+   "w": "but",
+   "raw": "But",
+   "t": 6.9,
+   "f": 207,
+   "span": 2
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 7.2,
+   "f": 216,
+   "span": 2
+  },
+  {
+   "w": "art",
+   "raw": "art",
+   "t": 7.5,
+   "f": 225,
+   "span": 2
+  },
+  {
+   "w": "wont",
+   "raw": "won't",
+   "t": 7.8,
+   "f": 234,
+   "span": 2
+  },
+  {
+   "w": "stay",
+   "raw": "stay",
+   "t": 8.1,
+   "f": 243,
+   "span": 2
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 8.4,
+   "f": 252,
+   "span": 2
+  },
+  {
+   "w": "its",
+   "raw": "its",
+   "t": 8.7,
+   "f": 261,
+   "span": 2
+  },
+  {
+   "w": "pin",
+   "raw": "pin.",
+   "t": 9.0,
+   "f": 270,
+   "span": 2
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 13.0,
+   "f": 390,
+   "span": 3
+  },
+  {
+   "w": "gets",
+   "raw": "gets",
+   "t": 13.286,
+   "f": 399,
+   "span": 3
+  },
+  {
+   "w": "shown",
+   "raw": "shown",
+   "t": 13.571,
+   "f": 407,
+   "span": 3
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 13.857,
+   "f": 416,
+   "span": 3
+  },
+  {
+   "w": "grand",
+   "raw": "Grand",
+   "t": 14.143,
+   "f": 424,
+   "span": 3
+  },
+  {
+   "w": "rapids",
+   "raw": "Rapids.",
+   "t": 14.429,
+   "f": 433,
+   "span": 3
+  },
+  {
+   "w": "funded",
+   "raw": "Funded",
+   "t": 16.1,
+   "f": 483,
+   "span": 4
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 16.7,
+   "f": 501,
+   "span": 4
+  },
+  {
+   "w": "troy",
+   "raw": "Troy.",
+   "t": 17.0,
+   "f": 510,
+   "span": 4
+  },
+  {
+   "w": "archived",
+   "raw": "Archived",
+   "t": 18.4,
+   "f": 552,
+   "span": 5
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 18.9,
+   "f": 567,
+   "span": 5
+  },
+  {
+   "w": "ann",
+   "raw": "Ann",
+   "t": 19.15,
+   "f": 574,
+   "span": 5
+  },
+  {
+   "w": "arbor",
+   "raw": "Arbor.",
+   "t": 19.4,
+   "f": 582,
+   "span": 5
+  },
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 21.0,
+   "f": 630,
+   "span": 6
+  },
+  {
+   "w": "starts",
+   "raw": "starts",
+   "t": 21.243,
+   "f": 637,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 21.486,
+   "f": 645,
+   "span": 6
+  },
+  {
+   "w": "mississippi",
+   "raw": "Mississippi.",
+   "t": 21.729,
+   "f": 652,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 23.8,
+   "f": 714,
+   "span": 7
+  },
+  {
+   "w": "chihuahua",
+   "raw": "Chihuahua.",
+   "t": 24.0,
+   "f": 720,
+   "span": 7
+  },
+  {
+   "w": "eleven",
+   "raw": "Eleven",
+   "t": 26.4,
+   "f": 792,
+   "span": 8
+  },
+  {
+   "w": "works",
+   "raw": "works.",
+   "t": 27.067,
+   "f": 812,
+   "span": 8
+  },
+  {
+   "w": "twentyfive",
+   "raw": "Twenty-five",
+   "t": 27.289,
+   "f": 819,
+   "span": 8
+  },
+  {
+   "w": "places",
+   "raw": "places.",
+   "t": 27.956,
+   "f": 839,
+   "span": 8
+  },
+  {
+   "w": "thirteen",
+   "raw": "Thirteen",
+   "t": 29.3,
+   "f": 879,
+   "span": 9
+  },
+  {
+   "w": "more",
+   "raw": "more",
+   "t": 29.76,
+   "f": 893,
+   "span": 9
+  },
+  {
+   "w": "left",
+   "raw": "left",
+   "t": 29.99,
+   "f": 900,
+   "span": 9
+  },
+  {
+   "w": "off",
+   "raw": "off",
+   "t": 30.22,
+   "f": 907,
+   "span": 9
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 30.45,
+   "f": 914,
+   "span": 9
+  },
+  {
+   "w": "map",
+   "raw": "map",
+   "t": 30.68,
+   "f": 920,
+   "span": 9
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 30.91,
+   "f": 927,
+   "span": 9
+  },
+  {
+   "w": "purpose",
+   "raw": "purpose.",
+   "t": 31.14,
+   "f": 934,
+   "span": 9
+  },
+  {
+   "w": "more",
+   "raw": "More",
+   "t": 32.6,
+   "f": 978,
+   "span": 10
+  },
+  {
+   "w": "than",
+   "raw": "than",
+   "t": 32.875,
+   "f": 986,
+   "span": 10
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 33.15,
+   "f": 994,
+   "span": 10
+  },
+  {
+   "w": "pin",
+   "raw": "pin.",
+   "t": 33.425,
+   "f": 1003,
+   "span": 10
+  }
+ ],
+ "beats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10
+ ],
+ "spans": [
+  [
+   0.4,
+   2.0,
+   "Start with one pin."
+  ],
+  [
+   3.4,
+   5.4,
+   "Detroit is 36 miles east."
+  ],
+  [
+   6.9,
+   9.3,
+   "But the art won't stay on its pin."
+  ],
+  [
+   13.0,
+   15.0,
+   "It gets shown in Grand Rapids."
+  ],
+  [
+   16.1,
+   17.3,
+   "Funded in Troy."
+  ],
+  [
+   18.4,
+   19.9,
+   "Archived in Ann Arbor."
+  ],
+  [
+   21.0,
+   22.7,
+   "It starts in Mississippi."
+  ],
+  [
+   23.8,
+   24.8,
+   "In Chihuahua."
+  ],
+  [
+   26.4,
+   28.4,
+   "Eleven works. Twenty-five places."
+  ],
+  [
+   29.3,
+   31.6,
+   "Thirteen more left off the map on purpose."
+  ],
+  [
+   32.6,
+   33.7,
+   "More than a pin."
+  ]
+ ],
+ "duration": 33.7
+}

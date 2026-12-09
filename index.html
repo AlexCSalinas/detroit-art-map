@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Detroit Art In &amp; Out of UMMA · A Map</title>
-<meta name="description" content="An annotated map of Detroit art: places, communities, histories, materials and images, with sources and notes on ethical engagement.">
+<meta name="description" content="An interactive, annotated map of Detroit art: places, communities, histories, materials and images, with sources, classmates' finds and notes on ethical engagement.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Permanent+Marker&display=swap" rel="stylesheet">
 </head>
 <body>
 <a class="skip" href="#entries">Skip to the map entries</a>
@@ -18,37 +18,77 @@
   <div class="masthead">
     <span>Detroit Art In &amp; Out of UMMA</span><span>Dr. Darcy Brandel</span><span>University of Michigan</span><span>December 2026</span>
   </div>
-  <h1 id="title"></h1>
-  <p class="byline">an annotated map by Alexander Salinas</p>
+  <div class="hero-top">
+    <div class="hero-title">
+      <h1 id="title"></h1>
+      <p class="byline">an interactive, annotated map by Alexander Salinas</p>
+      <p class="hero-cta">
+        <a class="btn solid" href="#entries" data-act="tour">▶ Play the map</a>
+        <a class="btn" href="#entries">Explore it yourself ↓</a>
+      </p>
+    </div>
+    <figure class="film" id="film">
+      <video id="filmVideo" muted loop playsinline preload="metadata" poster="/video/more-than-a-pin.jpg" aria-label="Animated map: one pin at UMMA in Ann Arbor becomes a web of places reaching Detroit, Grand Rapids, Mississippi and Chihuahua.">
+        <source src="/video/more-than-a-pin.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="film-toggle" id="filmToggle" aria-label="Pause the animation">❙❙</button>
+      <figcaption><b>Fig. 0</b> The argument in half a minute: one pin becomes a web of places. Drawn entirely in code, no photographs. <button type="button" class="link" id="filmReplay">Replay</button></figcaption>
+    </figure>
+  </div>
   <div class="intro-grid">
     <section><h2>Why this map</h2><div id="purpose"></div></section>
     <section><h2>Where I'm standing</h2><div id="standpoint"></div></section>
   </div>
   <nav class="toc" aria-label="Sections">
-    <a href="#entries"><b>I.</b> The map</a><a href="#ethics"><b>II.</b> Engaging Detroit ethically</a><a href="#changed"><b>III.</b> How this map changed</a><a href="#works-cited"><b>IV.</b> Works cited</a>
+    <a href="#entries"><b>I.</b> The map</a><a href="#finds"><b>II.</b> Found by the class</a><a href="#ethics"><b>III.</b> Engaging Detroit ethically</a><a href="#changed"><b>IV.</b> How this map changed</a><a href="#credits"><b>V.</b> Credit</a><a href="#works-cited"><b>VI.</b> Works cited</a>
   </nav>
 </header>
 
 <section class="atlas" aria-label="Annotated map">
   <div class="atlas-map">
     <div id="map" role="region" aria-label="Map of places connected to the entries"></div>
+    <div class="tour" id="tour" role="group" aria-label="Tour of the map">
+      <button type="button" id="tourPlay" class="tour-play" aria-pressed="false"><span class="ico">▶</span><span class="txt">Play the map</span></button>
+      <button type="button" id="tourPrev" aria-label="Previous stop">←</button>
+      <button type="button" id="tourNext" aria-label="Next stop">→</button>
+      <button type="button" id="tourRandom" aria-label="Take me somewhere at random" title="Take me somewhere">⤮</button>
+      <span class="tour-where" id="tourWhere" aria-live="polite"></span>
+      <i class="tour-bar" id="tourBar"></i>
+    </div>
     <div class="legend" id="legend"></div>
   </div>
   <div class="atlas-entries" id="entries">
     <div class="how">
       <p class="kicker">the map</p>
-      <h2>How to read it</h2>
-      <p>Each entry is a web of places, not a single pin. Filter by one kind of geography to see it across every entry.</p>
+      <h2>How to use it</h2>
+      <p>This map moves. Each entry is a web of places, not a single pin, and the map redraws that web as you read.</p>
+      <ul class="moves">
+        <li><b>Scroll</b><span>and the map flies to each entry and inks in its lines.</span></li>
+        <li><b>Click a dot</b><span>or a yellow diamond to jump to its note. Hover for its name.</span></li>
+        <li><b>Filter</b><span>to one kind of geography across every entry.</span></li>
+        <li><b>Press ▶</b><span>to be taken through it, or use the <kbd>←</kbd> <kbd>→</kbd> keys.</span></li>
+      </ul>
       <div class="filters" id="filters" role="group" aria-label="Show geography"></div>
+      <label class="finds-toggle"><input type="checkbox" id="findsToggle" checked> <span class="k-find"></span> Show what my classmates found <span id="findsCount"></span></label>
       <ul class="keys">
         <li><span class="k-dot"></span> exact location (public sites only)</li>
         <li><span class="k-area"></span> general area: precise spot not needed or not appropriate</li>
         <li><span class="k-solid"></span> connection supported by a source</li>
         <li><span class="k-dash"></span> connection I see but still need to research</li>
+        <li><span class="k-find"></span> a source from a classmate's bibliography, credited to them</li>
       </ul>
+      <p class="tally" id="tally"></p>
     </div>
     <ol class="index" id="index" aria-label="Entries"></ol>
     <div id="entryList"></div>
+
+    <section class="finds" id="finds" aria-labelledby="findsH">
+      <p class="kicker">part two of the map</p>
+      <h2 id="findsH">Found by the class</h2>
+      <div id="findsIntro"></div>
+      <ol class="index" id="findsIndex" aria-label="Classmates' finds"></ol>
+      <div id="findList"></div>
+    </section>
   </div>
 </section>
 
@@ -57,6 +97,7 @@
     <p class="kicker">for anyone using this map</p>
     <h2>Engaging Detroit ethically</h2>
     <div id="ethicsGuide"></div>
+    <div class="carry" id="carry"></div>
   </div>
 </section>
 
@@ -68,15 +109,25 @@
   </div>
 </section>
 
-<section class="band" id="works-cited">
+<section class="band" id="credits">
+  <div class="wrap">
+    <p class="kicker">credit where it is due</p>
+    <h2>The class's bibliographies</h2>
+    <div id="creditsIntro"></div>
+    <ul class="credits" id="creditList"></ul>
+  </div>
+</section>
+
+<section class="band alt" id="works-cited">
   <div class="wrap">
     <h2>Works Cited</h2>
+    <p class="cited-key" id="citedKey"></p>
     <ol class="cited" id="cited"></ol>
   </div>
 </section>
 
 <footer class="foot">
-  <p>Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Places drawn at "area" precision are deliberately approximate.</p>
+  <p>Basemap © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Places drawn at "area" precision are deliberately approximate. The opening animation uses <a href="https://www.naturalearthdata.com/">Natural Earth</a> map data (public domain) with simplified coastlines.</p>
 </footer>
 
 <script type="module" src="/src/main.ts"></script>

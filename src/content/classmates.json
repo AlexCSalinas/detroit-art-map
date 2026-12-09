@@ -1,0 +1,14 @@
+[
+  { "id": "ford", "name": "Langston Ford" },
+  { "id": "foote", "name": "Alexander Foote" },
+  { "id": "winans", "name": "Claire Winans" },
+  { "id": "ilgen", "name": "Jacob Ilgen" },
+  { "id": "loria-carino", "name": "Lucas Loria Carino" },
+  { "id": "evans", "name": "Lily Evans", "shared": ["Green 2025"] },
+  { "id": "diamond", "name": "James Diamond" },
+  { "id": "wyckoff", "name": "Ella Wyckoff" },
+  { "id": "swatek", "name": "Isabella Swatek", "shared": ["Grand Rapids Art Museum 2024", "Sharp 2024"] },
+  { "id": "wu", "name": "Minjin Wu" },
+  { "id": "anon-a", "name": null, "label": "A classmate (bibliography with a foreword, no name on the PDF)", "shared": ["Kresge Arts in Detroit n.d."] },
+  { "id": "anon-b", "name": null, "label": "A classmate (\"Final Project Annotated Bibliography\", no name on the PDF)", "shared": ["Green 2025"] }
+]

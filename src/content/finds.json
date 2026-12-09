@@ -1,0 +1,520 @@
+[
+  {
+    "id": "james-d-earring",
+    "kind": "article",
+    "title": "Girl with the D Earring",
+    "who": "Sydney G. James · BLKOUT Walls",
+    "year": "mural on the Chroma Building; article 2026",
+    "place": {
+      "name": "Chroma Building, East Grand Boulevard, Detroit",
+      "lat": 42.3719782,
+      "lon": -83.0675877,
+      "precision": "exact",
+      "reason": "A public mural on a commercial building. The street position comes from OpenStreetMap, not the article"
+    },
+    "geo": "representational",
+    "note": "The mural is nine stories tall and reworks Vermeer with the Detroit Tigers' gothic D as the earring; patches on the figure's shirt name Black-owned businesses, including Apex Bar (AFAR 2026). James co-founded the BLKOUT Walls mural festival with Thomas \"Detour\" Evans and Max Sansing in 2021 (AFAR 2026). The article is sponsored content paid for by Visit Detroit and has no byline, so I read it as tourism writing that happens to quote the artist. To hear James at length, the *Detroit is Different* episode with her is in the bibliography of a classmate whose PDF has no name on it (Frazier 2025).",
+    "quote": {
+      "text": "art can feel so elitist and exclusionary, and I want people to feel like, ‘This [art] is mine, this belongs to me.’",
+      "speaker": "Sydney G. James",
+      "cite": "AFAR 2026"
+    },
+    "why": "My Bakpak Durden entry already named James as Durden's mentor, but only as a name in someone else's sentence. Isabella's source puts her own nine-story wall on the map. It also shows me a problem I can't solve from here: the easiest article to find about this mural was paid for by the tourism bureau.",
+    "url": "https://www.afar.com/magazine/explore-detroits-north-end-through-street-art",
+    "cta": "Read the article",
+    "cite": "AFAR 2026",
+    "foundBy": [
+      "swatek"
+    ],
+    "alongside": [
+      {
+        "to": "bakpak-durden",
+        "reason": "Panton names James as a mentor of Durden (Panton 2026); this is her own wall."
+      }
+    ]
+  },
+  {
+    "id": "malice-green-mural",
+    "kind": "interview",
+    "title": "A mural for Malice Green",
+    "who": "Sydney G. James, with Bakpak Durden, Ijania Cortez and Cyrah Powers",
+    "year": "2020",
+    "place": {
+      "name": "Highland Park, on the side of the gallery James co-owns",
+      "lat": 42.4100942,
+      "lon": -83.1117576,
+      "precision": "area",
+      "reason": "The interview names the gallery and the city but gives no address, so this is drawn at neighborhood level"
+    },
+    "geo": "historical",
+    "note": "Malice Green was unarmed when plainclothes Detroit police officers killed him in 1992; an earlier memorial mural by Bennie White Jr. had been demolished (Randolph 2020). James's crowdfunding campaign met its goal in less than a day, her assistants included Bakpak Durden, Ijania Cortez and Cyrah Powers, and the unveiling was set for June 19, 2020 (Randolph 2020). The interview was published before the mural was finished. I have not confirmed its condition today.",
+    "quote": {
+      "text": "So, I’m painting Malice Green because he became a symbol and we need that symbol.",
+      "speaker": "Sydney G. James",
+      "cite": "Randolph 2020"
+    },
+    "why": "This is the same mentorship line my Durden entry draws, seen at work: Durden is on the scaffold as James's assistant. It is also a mural that replaces a mural. The first memorial was torn down, which is a reason to map public art carefully, and soon.",
+    "url": "https://outliermedia.org/malice-green-mural-detroit-sydney-g-james/",
+    "cta": "Read the interview",
+    "cite": "Randolph 2020",
+    "foundBy": [
+      "anon-a"
+    ],
+    "alongside": [
+      {
+        "to": "bakpak-durden",
+        "reason": "Durden assisted James on this wall (Randolph 2020)."
+      },
+      {
+        "to": "firearm-data-ethics",
+        "reason": "Another case where a mural is asked to answer violence; here the artist sets the terms."
+      }
+    ]
+  },
+  {
+    "id": "pbs-bead-museum",
+    "kind": "video",
+    "title": "Dabls on camera: “Anyone can come”",
+    "who": "Olayami Dabls and Maurice Cox · PBS NewsHour",
+    "year": "2019",
+    "place": {
+      "name": "MBAD African Bead Museum, Grand River Avenue at West Grand Boulevard, Detroit",
+      "lat": 42.3562,
+      "lon": -83.1075,
+      "precision": "exact",
+      "reason": "Public museum campus; drawn a few steps from my own pin for the museum so both stay visible"
+    },
+    "geo": "social",
+    "note": "The segment describes a bead gallery and 18 outdoor sculptures covering a city block, and says the museum has given its neighborhood two decades of stability (Geist 2019). Dabls says of the campus, \"You can access it 24/7. Anyone can come\" (Geist 2019). Maurice Cox, the city's former planning director, says Dabls has \"begun to show us how the city can recover in increments,\" and also that the corner building's roof had caved in and was waiting for investment (Geist 2019). James Diamond's bibliography adds a 2026 AFAR piece in which Dabls walks the surrounding neighborhood; it is sponsored by Visit Detroit (AFAR 2026b).",
+    "quote": {
+      "text": "Just because a person is poor, just because a person is homeless, just because a person doesn’t have anything, they still can have an appreciation for art.",
+      "speaker": "Olayami Dabls",
+      "cite": "Geist 2019"
+    },
+    "why": "My entry on the museum is built from a foundation's book. This is four minutes of Dabls talking, and it changes the entry: the book calls him a culture keeper, and here a city official calls him a model for planning. I want both descriptions on the map, because the second one is how artists end up in redevelopment plans.",
+    "url": "https://www.pbs.org/newshour/show/this-detroit-bead-museum-honors-an-african-legacy-while-modeling-revitalization",
+    "cta": "Watch with the transcript",
+    "cite": "Geist 2019",
+    "foundBy": [
+      "anon-b"
+    ],
+    "youtube": "hFa2KW2MfLo",
+    "alongside": [
+      {
+        "to": "dabls-mbad",
+        "reason": "The same museum, in Dabls's voice and a city planner's (Geist 2019)."
+      }
+    ]
+  },
+  {
+    "id": "hocking-ziggurat",
+    "kind": "scholarship",
+    "title": "Ziggurat and Fisher Body 21",
+    "who": "Scott Hocking",
+    "year": "2007–2009; destroyed",
+    "place": {
+      "name": "Fisher Body Plant 21, Milwaukee Junction, Detroit",
+      "lat": 42.3692286,
+      "lon": -83.061942,
+      "precision": "area",
+      "reason": "The work no longer exists and stood inside a closed factory, so this marks the area only, not a place to visit"
+    },
+    "geo": "material",
+    "note": "Over eight months Hocking stacked 6,201 wooden floor blocks, once shock absorbers under factory machinery, into a ziggurat inside the abandoned plant; the Environmental Protection Agency later destroyed it while clearing hazardous materials (Küttel 2024, 155). Küttel sets it beside Dabls's *Iron Teaching Rocks How to Rust*, which is made of iron, mirrors, rocks and wood found in the city and \"still exists today\" (Küttel 2024, 149, 153). In the interview four classmates cite, Hocking describes his family as Cornish copper miners and talks about the labor in the piece (VanZandt 2019).",
+    "quote": {
+      "text": "always just going through this cycle of death and rebirth and life and death and rebirth.",
+      "speaker": "Scott Hocking, on nature",
+      "cite": "Küttel 2024, 155"
+    },
+    "why": "Five classmates cited Hocking or Küttel, more than any other source in the class, so this is the nearest thing we have to a shared reading. It belongs here because it is a pin for something that is gone. The dashed circle says: this happened here, and you cannot go and see it.",
+    "url": "https://doi.org/10.5194/gh-79-149-2024",
+    "cta": "Read the open-access article",
+    "cite": "Küttel 2024",
+    "foundBy": [
+      "foote",
+      "ilgen",
+      "wu",
+      "swatek",
+      "anon-b"
+    ],
+    "alongside": [
+      {
+        "to": "dabls-mbad",
+        "reason": "Küttel reads Dabls's installation and Hocking's ziggurat together as art in which found materials act (Küttel 2024)."
+      },
+      {
+        "to": "cass-corridor",
+        "reason": "Another generation of the salvage Sharp describes in the Cass Corridor (Sharp 2022)."
+      }
+    ]
+  },
+  {
+    "id": "weber-forest",
+    "kind": "article",
+    "title": "New Forest, Ancient Thrones",
+    "who": "Jordan Weber · Sidewalk Detroit · Canfield Consortium",
+    "year": "2024",
+    "place": {
+      "name": "East Canfield Art Park, East Canfield Village, Detroit",
+      "lat": 42.3815128,
+      "lon": -82.9857839,
+      "precision": "exact",
+      "reason": "A public art park. The article names the park; the coordinates are OpenStreetMap's for the park's street address"
+    },
+    "geo": "material",
+    "note": "The sculpture stands at the entry to the Detroit Remediation Forest and holds air-quality sensors that change color with the monitoring system; conifers were planted to collect particulate matter (Keenan 2024). It was commissioned by the nonprofit Sidewalk Detroit and made with Canfield Consortium, founded by East Canfield residents and sisters Kim and Rhonda Theus (Keenan 2024). The pollution it answers comes from the nearby Stellantis assembly plant (Keenan 2024).",
+    "quote": {
+      "text": "This isn’t a beautification project. We’re not sugar-coating the trauma here. This is about utility.",
+      "speaker": "Jordan Weber",
+      "cite": "Keenan 2024"
+    },
+    "why": "Most public art on this map is asked to mean something. This one is asked to measure something, and the people who commissioned it live next to the factory. I put it beside the firearm-injury dataset because both connect art to health, but here the neighbors hold the instrument.",
+    "url": "https://www.theartnewspaper.com/2024/06/03/jordan-weber-detroit-public-sculpture-air-quality-environmental-racism",
+    "cta": "Read the article",
+    "cite": "Keenan 2024",
+    "foundBy": [
+      "foote"
+    ],
+    "alongside": [
+      {
+        "to": "firearm-data-ethics",
+        "reason": "Both tie public art to public health; here residents commissioned the work and can read its data (Keenan 2024)."
+      }
+    ]
+  },
+  {
+    "id": "hamtramck-disneyland",
+    "kind": "article",
+    "title": "Hamtramck Disneyland",
+    "who": "Dmytro Szylak · maintained by Hatch Hamtramck",
+    "year": "mid-1980s–2015; ongoing care",
+    "place": {
+      "name": "Hamtramck, a backyard seen from the alley",
+      "lat": 42.4072,
+      "lon": -83.0586,
+      "precision": "area",
+      "reason": "It was built in the artist's backyard on a residential block, so I show the general area and leave the address to people who go looking respectfully"
+    },
+    "geo": "physical",
+    "note": "Szylak came to Hamtramck from Soviet-occupied Ukraine in the 1950s, worked thirty years for General Motors, and after retiring built in his backyard for thirty years until his death in 2015: brightly colored wooden contraptions, many of them windmills made from discarded bicycle wheels (Chauhan 2026). Hatch Hamtramck, a local gallery and collective, has maintained the site since (Chauhan 2026). Chauhan writes about it together with the Heidelberg Project and the MBAD African Bead Museum as Detroit's three art environments.",
+    "quote": {
+      "text": "There’s an attitude of mutual support. At Hamtramck Disneyland, we’re definitely fans of the other two sites",
+      "speaker": "Suzanne Baumann, Hatch Hamtramck",
+      "cite": "Chauhan 2026"
+    },
+    "why": "Panton gave me a triangle of artist-built sites. Ella's source redraws it with a different third corner: a retired autoworker's backyard, now kept up by his neighbors' collective. It is the clearest case on this map of what happens to a place after its artist dies, and of people deciding to look after it.",
+    "url": "https://art.newcity.com/2026/08/25/polka-dots-windmills-and-african-beads-the-legacy-of-detroits-art-environments/",
+    "cta": "Read the article",
+    "cite": "Chauhan 2026",
+    "foundBy": [
+      "wyckoff"
+    ],
+    "alongside": [
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Chauhan groups it with Heidelberg as one of three Detroit art environments (Chauhan 2026)."
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "The third of Chauhan's three sites (Chauhan 2026)."
+      }
+    ]
+  },
+  {
+    "id": "stovall-liquor-store-theatre",
+    "kind": "interview",
+    "title": "Liquor Store Theatre",
+    "who": "Maya Stovall",
+    "year": "videos shown 2017–2018; book 2020",
+    "place": {
+      "name": "McDougall-Hunt, Detroit",
+      "lat": 42.3545,
+      "lon": -83.0275,
+      "precision": "area",
+      "reason": "The interview names the neighborhood, not the stores. Their sidewalks are where residents were filmed, so no store is pinned"
+    },
+    "geo": "social",
+    "note": "Stovall, born and raised in Detroit, staged dance performances on the sidewalks and lots outside liquor stores in McDougall-Hunt, where she counts eight stores in less than half a square mile, and talked with the people who stopped (Bucknell n.d.). She says she never approaches anyone to ask for an interview (Bucknell n.d.). Video from the project was shown in the 2017 Whitney Biennial, and her book *Liquor Store Theatre* followed in 2020 (Bucknell n.d.; Stovall 2020). The book is in the bibliography of a classmate whose PDF carries no name.",
+    "quote": {
+      "text": "I don’t approach people and ask them to be interviewed for the project, ever.",
+      "speaker": "Maya Stovall",
+      "cite": "Bucknell n.d."
+    },
+    "why": "McDougall-Hunt is the Heidelberg Project's neighborhood, and my entry treats it as the ground under a famous artwork. Stovall treats it as a place where people shop, wait and talk. Her rule about never asking for an interview is the best answer I found all semester to my own question about how to learn from residents without turning them into data.",
+    "url": "https://archive.pinupmagazine.org/articles/interview-maya-stovall-liquor-dance-theatre-detroit",
+    "cta": "Read the interview",
+    "cite": "Bucknell n.d.",
+    "foundBy": [
+      "ilgen",
+      "anon-a"
+    ],
+    "alongside": [
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "The same neighborhood, approached through its residents instead of its landmark."
+      },
+      {
+        "to": "bakpak-durden",
+        "reason": "A method for the question that entry leaves open: how to ask neighbors anything."
+      }
+    ]
+  },
+  {
+    "id": "massey-7-mile",
+    "kind": "interview",
+    "title": "7 Mile + Livernois",
+    "who": "Tiff Massey",
+    "year": "Detroit Institute of Arts, 2024–2025",
+    "place": {
+      "name": "West 7 Mile Road and Livernois Avenue, Detroit",
+      "lat": 42.431617,
+      "lon": -83.141499,
+      "precision": "area",
+      "reason": "The neighborhood the exhibition is named for, drawn at intersection level. The exhibition itself was at the Detroit Institute of Arts and has closed"
+    },
+    "geo": "representational",
+    "note": "Massey named her Detroit Institute of Arts exhibition for the intersection she calls home, and made work in response to pieces by Donald Judd and Louise Nevelson in the museum's collection (VanZandt 2024). The interview's introduction calls her the youngest artist to have a solo exhibition in the museum's history (VanZandt 2024). She says she has bought land that she intends to develop for creative events (VanZandt 2024). Lily Evans's bibliography adds V. Mitch McEwen's essay on Massey's jewelry and sculpture, including a 2017 work whose raised letters read \"THIS IS NOT FOR YOU\" (McEwen 2017).",
+    "quote": {
+      "text": "It’s how do I create a larger table for people who look like me to eat.",
+      "speaker": "Tiff Massey",
+      "cite": "VanZandt 2024"
+    },
+    "why": "My UMMA entry notices that Detroit artists travel to the museum. Massey went into Detroit's biggest museum and put a west-side intersection in the title, so the pin goes on the intersection and not on the museum. Lucas and Lily found the two halves of this separately; together they show an artist deciding who an institution is for.",
+    "url": "https://detroitcultural.com/2024/04/29/2469/",
+    "cta": "Read the interview",
+    "cite": "VanZandt 2024",
+    "foundBy": [
+      "loria-carino",
+      "evans"
+    ],
+    "alongside": [
+      {
+        "to": "umma",
+        "reason": "A different direction of travel between artist, neighborhood and museum."
+      },
+      {
+        "to": "lafleur-manifest-destiny",
+        "reason": "Both ask who a prominent Detroit art space is for."
+      }
+    ]
+  },
+  {
+    "id": "gallery-7-found",
+    "kind": "oral history",
+    "title": "Gallery 7, located",
+    "who": "Charles McGee · Allie McGhee",
+    "year": "1969–1979",
+    "place": {
+      "name": "West McNichols Road across from Marygrove College, Detroit (Gallery 7's first home)",
+      "lat": 42.417154,
+      "lon": -83.152681,
+      "precision": "area",
+      "reason": "A historic site. The gallery is gone and I have not checked what the building is now, so it is drawn as an area"
+    },
+    "geo": "historical",
+    "note": "MOCAD's essay places Gallery 7 at 8232 W. McNichols, across from Marygrove College, in a building McGee owned, from 1969 to the early 1970s; it then moved to the Fisher Building until 1979 (González Fernández n.d.). The Kresge monograph gives the same address and says McGee's school there gave children free and low-cost lessons (Levytsky 2010). Allie McGhee, who moved to Detroit at ten and painted the 1967 Rebellion and police brutality until about 1975, remembers that the gallery changed its exhibition every month (Mott 2025).",
+    "quote": {
+      "text": "It was over on McNichols, right across from Marygrove College. We would change the exhibition every month.",
+      "speaker": "Allie McGhee",
+      "cite": "Mott 2025"
+    },
+    "why": "My Cass Corridor entry lists Gallery 7 as \"not pinned\" because the page I had gave no address. Three classmates had read the essay that does, and two more sources they found agree with it. This diamond is a research note being answered by the class. I still draw it as an area, because a vanished gallery should not look like a place you can walk into.",
+    "url": "https://mocadetroit.org/editorial/kinship-the-legacy-of-gallery-7/",
+    "cta": "Read MOCAD's essay",
+    "cite": "González Fernández n.d.",
+    "foundBy": [
+      "foote",
+      "ilgen",
+      "wu",
+      "swatek"
+    ],
+    "alongside": [
+      {
+        "to": "cass-corridor",
+        "reason": "Supplies the location that entry withholds (González Fernández n.d.; Levytsky 2010)."
+      },
+      {
+        "to": "snowden",
+        "reason": "Snowden appears in the MOCAD exhibition this essay accompanies (Museum of Contemporary Art Detroit 2024)."
+      }
+    ]
+  },
+  {
+    "id": "grand-river-4731",
+    "kind": "article",
+    "title": "“Here’s your eviction”",
+    "who": "Thirty-one artists · Allied Media Projects",
+    "year": "2019",
+    "place": {
+      "name": "4731 Grand River Avenue, Detroit",
+      "lat": 42.3474683,
+      "lon": -83.0864978,
+      "precision": "exact",
+      "reason": "A former furniture showroom used as public studio space, now a nonprofit's headquarters; not a residence"
+    },
+    "geo": "material",
+    "note": "The building had given cheap studio space to 31 artists and been an arts incubator since 2001; its owners bought it for $185,000 in 2000 and sold it in 2018 for $1 million to Allied Media Projects, which planned a headquarters, and the artists were evicted in 2019 (Kurth 2019). Kurth quotes Jenny Lee of Allied Media Projects: \"It sucks that our vision has to come at the cost of artists who have used and loved that space\" (Kurth 2019).",
+    "quote": {
+      "text": "It was artists moving back to Detroit that started the renaissance, and now those are the people getting pushed out.",
+      "speaker": "Pat Domanski, painter",
+      "cite": "Kurth 2019"
+    },
+    "why": "This one is uncomfortable in a useful way. Allied Media Projects sponsors the community technology work behind my Mother Cyborg entry, and here it is the buyer whose plans displace artists. There is no villain in the article, only a price going from $185,000 to $1 million. Material geography means following that number.",
+    "url": "https://bridgemi.com/urban-affairs/thanks-making-detroit-cool-artists-heres-your-eviction/",
+    "cta": "Read the article",
+    "cite": "Kurth 2019",
+    "foundBy": [
+      "anon-b"
+    ],
+    "alongside": [
+      {
+        "to": "mother-cyborg",
+        "reason": "The Detroit Community Technology Project is a sponsored project of Allied Media Projects, the buyer here (Detroit Community Technology Project 2016; Kurth 2019)."
+      },
+      {
+        "to": "heidelberg-good-shepherd",
+        "reason": "Panton's question about who holds the land, with a sale price attached."
+      }
+    ]
+  },
+  {
+    "id": "clerard-lost-map",
+    "kind": "article",
+    "title": "The map that disappeared",
+    "who": "Viranel Clerard · The Detroit Museum of Public Art",
+    "year": "2016–2020",
+    "place": {
+      "name": "No place: a website that covered the whole city",
+      "precision": "withhold",
+      "reason": "There is nothing to pin. That is the point of including it"
+    },
+    "geo": "representational",
+    "note": "Clerard started the Detroit Mural Project website in 2016, later renamed The Detroit Museum of Public Art, photographed every piece himself and recorded each one's geographic coordinates; he took the site down in 2020 because he could not afford to maintain it, and the record is now a few spreadsheets only he can open (Overall 2024). In 2022 the city launched its own mural map, which Sharp introduces as coming \"after years of penalizing and white-washing independent and unauthorized street art\" (Sharp 2022b).",
+    "quote": {
+      "text": "I really don’t know what exists and what doesn’t anymore.",
+      "speaker": "Viranel Clerard",
+      "cite": "Overall 2024"
+    },
+    "why": "Jacob's source is the one that made me nervous about my own project. A Detroiter mapped the city's public art by himself for years and could not afford to keep the map online. Mine exists because a university course gave me the time. A map is also a thing that needs upkeep, and who can pay for upkeep decides whose map survives.",
+    "url": "https://outliermedia.org/viranel-clerard-detroit-museum-of-public-art/",
+    "cta": "Read the article",
+    "cite": "Overall 2024",
+    "foundBy": [
+      "ilgen"
+    ],
+    "alongside": [
+      {
+        "to": "firearm-data-ethics",
+        "reason": "Two records of Detroit's public art: one a resident could not afford to keep online, one held by a university under restricted access (Overall 2024; ICPSR Staff 2026)."
+      },
+      {
+        "to": "bakpak-durden",
+        "reason": "Durden's mural was commissioned through City Walls, the city program behind the official mural map (Byron 2024)."
+      }
+    ]
+  },
+  {
+    "id": "mobile-homestead",
+    "kind": "archive",
+    "title": "Mobile Homestead",
+    "who": "Mike Kelley · MOCAD",
+    "year": "2010; full house opened 2013",
+    "place": {
+      "name": "Mobile Homestead, on the grounds of MOCAD, 4454 Woodward Avenue, Detroit",
+      "lat": 42.35345,
+      "lon": -83.06215,
+      "precision": "exact",
+      "reason": "A permanent public artwork beside a public museum, drawn a few steps from my MOCAD pin"
+    },
+    "geo": "representational",
+    "note": "A full-scale replica of the 1950s ranch house in the suburbs where Kelley grew up, and the only public artwork he made (Museum of Contemporary Art Detroit n.d.). In 2010 its mobile section travelled from MOCAD along Michigan Avenue to the original house; MOCAD describes the return trip as reversing the \"white flight\" of the 1960s (Museum of Contemporary Art Detroit n.d.). The ground-floor rooms serve as a community gallery and gathering space (Museum of Contemporary Art Detroit n.d.). Langston Ford's bibliography led me here through a 2010 *Art in America* notice that I could not open, so every fact above is from MOCAD's own page.",
+    "why": "Langston's bibliography keeps asking how Detroit's past is pictured. This is an artwork that is literally a trip between Detroit and its suburbs, made by an artist who grew up outside the city. As someone writing from Ann Arbor, I recognize the route. I also notice the house ended up parked at a museum.",
+    "url": "https://mocadetroit.org/mike-kelleys-mobile-homestead/",
+    "cta": "See MOCAD's page",
+    "cite": "Museum of Contemporary Art Detroit n.d.",
+    "foundBy": [
+      "ford"
+    ],
+    "alongside": [
+      {
+        "to": "cass-corridor",
+        "reason": "It stands beside MOCAD, where the Gallery 7 exhibition was shown (Museum of Contemporary Art Detroit 2024)."
+      },
+      {
+        "to": "umma",
+        "reason": "Another work about travelling between the city and what surrounds it."
+      }
+    ]
+  },
+  {
+    "id": "rivera-detroit-industry",
+    "kind": "scholarship",
+    "title": "Detroit Industry, argued over twice",
+    "who": "Diego Rivera · read by Megan Flattley",
+    "year": "1932–33; article 2024",
+    "place": {
+      "name": "Rivera Court, Detroit Institute of Arts, 5200 Woodward Avenue, Detroit",
+      "lat": 42.359506,
+      "lon": -83.064523,
+      "precision": "exact",
+      "reason": "Public museum"
+    },
+    "geo": "historical",
+    "note": "Rivera painted the frescoes between July 25, 1932 and March 13, 1933; they were the gift of Edsel B. Ford (Detroit Institute of Arts n.d.). Flattley's abstract describes the murals as \"a site of contested meaning both at the time of its creation in 1933, as well as at the time of the city of Detroit's municipal bankruptcy in 2013,\" and as an example of an artist working within corporate patronage to make art for the working class (Flattley 2024). I have read the abstract, not the full article.",
+    "why": "Every funding line on this map, Kresge, the National Endowment for the Arts, the city's mural program, raises the question Claire's source asks about the oldest example in town: what can an artist say with a patron's money? The answer was being argued in 1933 and again in 2013, when the collection around these walls was at risk.",
+    "url": "https://doi.org/10.1386/aps_00104_1",
+    "cta": "See the article record",
+    "cite": "Flattley 2024",
+    "foundBy": [
+      "winans"
+    ],
+    "alongside": [
+      {
+        "to": "dabls-mbad",
+        "reason": "Patronage arriving at an artist's work: Ford money in 1932, foundation money in 2022."
+      },
+      {
+        "to": "moore-pillars",
+        "reason": "Two large Michigan paintings of labor, ninety years apart, both in museums."
+      }
+    ]
+  },
+  {
+    "id": "i-detroit",
+    "kind": "archive",
+    "title": "i.Detroit: a human atlas",
+    "who": "Marcus Lyon and 100 Detroiters",
+    "year": "2020",
+    "place": {
+      "name": "Charles H. Wright Museum of African American History, 315 East Warren Avenue, Detroit (the project's local home)",
+      "lat": 42.35945,
+      "lon": -83.06035,
+      "precision": "exact",
+      "reason": "Public museum, named as the project's fiscal sponsor and local home; drawn a few steps from my own pin there"
+    },
+    "geo": "social",
+    "note": "A book and multimedia project profiling 100 Detroiters through photography, writing, DNA science and cartography, funded by the Kresge Foundation with the Wright Museum as fiscal sponsor and local home (Kresge Foundation 2020). It used ancestral DNA analysis to map each person's generational migration to Detroit (Kresge Foundation 2020). My source is the funder's own announcement.",
+    "quote": {
+      "text": "It is to inspire a new generation to co-author their lives, not in the shadow of those who came before them, but in honor of them.",
+      "speaker": "Marcus Lyon",
+      "cite": "Kresge Foundation 2020"
+    },
+    "why": "James found another atlas of Detroit, and it does something mine only gestures at. My lines to Mississippi and Chihuahua are two artists' birthplaces. This project drew a migration line for each of a hundred people, with their consent and their DNA. It is a reminder that the web of places behind a city is made of people first and artworks second.",
+    "url": "https://kresge.org/news-views/book-presents-portrait-of-detroit-through-100-detroiters-images-lives-dna/",
+    "cta": "Read the announcement",
+    "cite": "Kresge Foundation 2020",
+    "foundBy": [
+      "diamond"
+    ],
+    "alongside": [
+      {
+        "to": "montoya-semillas",
+        "reason": "Both draw Detroit as a map of arrivals."
+      },
+      {
+        "to": "dabls-mbad",
+        "reason": "Kresge funded this atlas and honored Dabls (Kresge Foundation 2020; Christian 2022, 9)."
+      }
+    ]
+  }
+]

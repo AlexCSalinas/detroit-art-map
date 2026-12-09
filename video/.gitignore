@@ -1,0 +1,9 @@
+.venv/
+atlas_cache/
+geo/
+fonts/
+out/
+__pycache__/
+*.pyc
+out_atlas_preview*.png
+qc_*.png

@@ -60,6 +60,50 @@ export interface Citation {
   /** Full Works Cited entry (Chicago author-date), may contain *italics*. */
   full: string;
   url?: string;
-  /** "student" = from my annotated bibliography; "additional" = found during map research. */
-  origin: 'student' | 'additional';
+  /** "student" = from my annotated bibliography; "additional" = found during map research; "classmate" = found in a classmate's annotated bibliography. */
+  origin: 'student' | 'additional' | 'classmate';
+  /** Classmate ids (see classmates.json) whose bibliographies list this source. Credit goes with the source wherever it appears. */
+  via?: string[];
+}
+
+/** A classmate whose annotated bibliography this map draws on. */
+export interface Classmate {
+  id: string;
+  /** Display name as written on their bibliography. null = the PDF carries no name. */
+  name: string | null;
+  /** What to show when there is no name. */
+  label?: string;
+  /** Sources of theirs that overlap with my own bibliography (citation keys). */
+  shared?: string[];
+}
+
+export type FindKind = 'video' | 'interview' | 'poem' | 'article' | 'essay' | 'archive' | 'scholarship' | 'oral history';
+
+/** A source from a classmate's bibliography, placed on the map and credited to them. */
+export interface Find {
+  id: string;
+  kind: FindKind;
+  title: string;
+  /** Artist / people at the centre. */
+  who: string;
+  year: string;
+  place: { name: string; lat?: number; lon?: number; precision: Precision; reason?: string };
+  geo: Geo;
+  /** Factual note with inline (Author Year) citations. */
+  note: string;
+  quote?: { text: string; speaker: string; cite: string };
+  /** My own sentence or two on why this source belongs on this map. */
+  why: string;
+  /** Where the source can be read, watched or heard. */
+  url: string;
+  /** Label for the link button, e.g. "Watch on YouTube". */
+  cta: string;
+  /** Citation key of the source in citations.json. */
+  cite: string;
+  /** Classmate ids. */
+  foundBy: string[];
+  /** Entries of mine this source talks to. */
+  alongside: { to: string; reason: string }[];
+  /** YouTube video id, when the source is a video that can be played in place. */
+  youtube?: string;
 }
