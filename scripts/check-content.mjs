@@ -57,7 +57,7 @@ for (const c of cites) for (const who of c.via ?? []) if (!classmates.has(who)) 
 sections('src/content/writing/class.md', ['Found by the class', 'Credit']);
 sections('src/content/writing/intro.md', ['Purpose', 'Standpoint']);
 sections('src/content/writing/ethics-guide.md', ['Questions to carry', 'Strategies']);
-sections('src/content/writing/reflection.md', ['Starting position', 'Specific encounters', 'Map choices', 'Continuing responsibility']);
+sections('src/content/writing/reflection.md', ['Starting position', 'Specific encounters', 'Map choices', 'What I do differently now', 'Continuing responsibility']);
 
 const unused = cites.filter((c) => !used.has(c.key)).map((c) => c.key);
 console.log(`${entries.length} entries, ${finds.length} classmates' finds, ${cites.length} sources.`);

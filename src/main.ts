@@ -211,6 +211,7 @@ $('reflection').innerHTML = `
   <figcaption>Version 1 is archived in <code>legacy/3d-walk</code>.</figcaption></figure>
   <h3>Specific encounters</h3>${writing('reflection', 'Specific encounters')}
   <h3>Map choices</h3>${writing('reflection', 'Map choices')}
+  <h3>What I do differently now</h3>${writing('reflection', 'What I do differently now')}
   <h3>Continuing responsibility</h3>${writing('reflection', 'Continuing responsibility')}`;
 const cmp = $('compare');
 cmp.querySelector('input')!.addEventListener('input', (ev) => cmp.style.setProperty('--x', `${(ev.target as HTMLInputElement).value}%`));

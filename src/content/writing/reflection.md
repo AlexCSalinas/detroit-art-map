@@ -20,13 +20,15 @@ That design shows what I assumed before I had examined it: that Detroit is a pla
 <!-- Two course examples that challenged or developed that position. Cite them, e.g. (Kresge Foundation 2022). -->
 <!-- DRAFT: written from the facts and sources on this page and from the version 1 code in legacy/. Revise so it sounds like you, and add what only you know. -->
 
-Two encounters with course material changed the project.
+Three encounters with course material changed the project, and a fourth came from my classmates.
 
 The first was Olayami Dabls. In the monograph from my bibliography, he says: "If you say you're an artist, then there's a perimeter which you're working in. If you're a storyteller, that means there has to be some relevance to whatever you're doing" (Christian 2022, 13). My game had drawn a perimeter around every artwork, literally a pavilion with walls. Dabls's museum does not work that way. It starts in Canton, Mississippi, runs through two downtown galleries in the 1980s, and reaches a block he was handed in 1998 that had "debris and trash everywhere" (Christian 2022, 19, 29, 54). A quiz question about the African Bead Museum could only ask for a date, and this story needed lines between places.
 
 The second was the firearm-injury dataset from my own bibliography. Researchers at this university recorded about 400 Detroit artworks by GPS location, and then restricted the files: access takes a data use agreement, a security plan and ethics review (Prophet, Zimmerman, and Tharp 2026; ICPSR Staff 2026). Until I read that, I thought a more complete map was always a better one. People who had far more data than I do had decided that some locations should not circulate. My game had a passport that rewarded you for reaching every stop. After reading that, I started listing the places my own map should leave off.
 
-A third push came late, from reading my classmates' bibliographies. Jacob Ilgen cited an article about Viranel Clerard, a Detroiter who photographed and geolocated the city's public art by himself and had to take the site down in 2020 because he could not afford to keep it running (Overall 2024). I am making a map of Detroit art with a university's time and resources behind me. He made a far bigger one without them and lost it. I do not have a neat answer to that, but it is why this map names where it is written from.
+The third was Steve Panton's essay on Heidelberg and the Good Shepherd, also from my bibliography. In the game, Heidelberg was one of five pavilions, a famous artwork with a card. Panton writes about it as a fight over land. The mayor ordered three of its houses demolished in 1999, and the founders of a downtown gallery are now building an arts campus with high-end food and drink about two miles away (Panton 2026). After that I could not write about an artwork on this map without asking who owns the ground under it and who pays for it. That is why funders like the Kresge Foundation get their own dots and lines here.
+
+The fourth push came late, from reading my classmates' bibliographies. Jacob Ilgen cited an article about Viranel Clerard, a Detroiter who photographed and geolocated the city's public art by himself and had to take the site down in 2020 because he could not afford to keep it running (Overall 2024). I am making a map of Detroit art with a university's time and resources behind me. He made a far bigger one without them and lost it. I do not have a neat answer to that, but it is why this map names where it is written from.
 
 ## Map choices
 <!-- How those changes shaped this map's argument, sources, form, or omissions: five geographies instead of pins, area markers, withheld locations, artists' own words, "needs research" links, dropping the quiz. -->
@@ -42,6 +44,15 @@ Each change in my thinking became a decision you can see on this page.
 - The quiz and the passport are gone. Each entry ends with a question I cannot answer yet, and the "play" button only moves you through the entries without scoring anything.
 - Of the game's five landmarks, only Heidelberg is still an entry, and it now shares that entry with a developer's campus and a question about land (Panton 2026). Rivera's murals came back through Claire Winans's source, which asks what an artist can say with a patron's money (Flattley 2024).
 - Eleven sources came from classmates. Each is drawn as a yellow diamond with its finder's name, so a reader can tell my reading from theirs.
+
+## What I do differently now
+<!-- DRAFT: the rubric asks for personal growth with specific examples. Replace or add to these with what is true for you. -->
+
+The clearest change is in how I read. At the start I read a source for facts I could put on a card. Now the first thing I check is who is speaking and who paid for it. That is how I noticed that the easiest article to find about Sydney G. James's mural was sponsored by the tourism bureau (AFAR 2026), and that my main source on Dabls was published by the foundation that gave him its award (Christian 2022). I still use both, and the entries say where each one comes from.
+
+I also got more comfortable saying what I don't know. Version 1 had a right answer at every stop. This map has thirteen withheld places, dashed lines marked "needs research," two entries with no artist quotation because I could not verify one, and research notes that record where sources disagree. Earlier in the semester I would have counted each of those as a hole in the project. I now think they are its most accurate parts.
+
+The last change is about where I stand. The game began at UMMA and treated that as the obvious place to begin. This map still begins there, because that is where I am. But the UMMA entry now asks why the Detroit artists in my examples reach Ann Arbor only after they are established, and the standpoint note says plainly that I have not lived in these neighborhoods. I started the course wanting to show people Detroit. I am ending it more interested in how to be a decent visitor.
 
 ## Continuing responsibility
 <!-- An unresolved question, plus a concrete strategy for further engagement. -->
