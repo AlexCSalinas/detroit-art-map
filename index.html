@@ -40,7 +40,7 @@
     <section><h2>Where I'm standing</h2><div id="standpoint"></div></section>
   </div>
   <nav class="toc" aria-label="Sections">
-    <a href="#entries"><b>I.</b> The map</a><a href="#finds"><b>II.</b> Found by the class</a><a href="#ethics"><b>III.</b> Engaging Detroit ethically</a><a href="#changed"><b>IV.</b> How this map changed</a><a href="#credits"><b>V.</b> Credit</a><a href="#works-cited"><b>VI.</b> Works cited</a>
+    <a href="#entries"><b>I.</b> The map</a><a href="#finds"><b>II.</b> Found by the class</a><a href="#ethics"><b>III.</b> Engaging Detroit ethically</a><a href="#credits"><b>IV.</b> Credit</a><a href="#works-cited"><b>V.</b> Works cited</a><a href="#changed"><b>VI.</b> Reflective statement</a>
   </nav>
 </header>
 
@@ -61,22 +61,22 @@
     <div class="how">
       <p class="kicker">the map</p>
       <h2>How to use it</h2>
-      <p>This map moves. Each entry is a web of places, not a single pin, and the map redraws that web as you read.</p>
+      <p>Each entry is a web of places, not one pin. Scroll, and the map redraws that web and labels what you are looking at.</p>
       <ul class="moves">
-        <li><b>Scroll</b><span>and the map flies to each entry and inks in its lines.</span></li>
-        <li><b>Click a dot</b><span>or a yellow diamond to jump to its note. Hover for its name.</span></li>
-        <li><b>Filter</b><span>to one kind of geography across every entry.</span></li>
-        <li><b>Press ▶</b><span>to be taken through it, or use the <kbd>←</kbd> <kbd>→</kbd> keys.</span></li>
+        <li><b>Scroll</b><span>the map follows and labels each place.</span></li>
+        <li><b>Click a dot</b><span>or a yellow diamond to jump to its note.</span></li>
+        <li><b>Filter</b><span>to one kind of geography.</span></li>
+        <li><b>Press ▶</b><span>for a tour, or use <kbd>←</kbd> <kbd>→</kbd>.</span></li>
       </ul>
       <div class="filters" id="filters" role="group" aria-label="Show geography"></div>
       <label class="finds-toggle"><input type="checkbox" id="findsToggle" checked> <span class="k-find"></span> Show what my classmates found <span id="findsCount"></span></label>
-      <ul class="keys">
+      <details class="fold keyfold"><summary>Map key</summary><div class="fold-body"><ul class="keys">
         <li><span class="k-dot"></span> exact location (public sites only)</li>
         <li><span class="k-area"></span> general area: precise spot not needed or not appropriate</li>
         <li><span class="k-solid"></span> connection supported by a source</li>
         <li><span class="k-dash"></span> connection I see but still need to research</li>
         <li><span class="k-find"></span> a source from a classmate's bibliography, credited to them</li>
-      </ul>
+      </ul></div></details>
       <p class="tally" id="tally"></p>
     </div>
     <ol class="index" id="index" aria-label="Entries"></ol>
@@ -101,15 +101,7 @@
   </div>
 </section>
 
-<section class="band alt" id="changed">
-  <div class="wrap">
-    <p class="kicker">reflective statement</p>
-    <h2>How this map changed</h2>
-    <div id="reflection"></div>
-  </div>
-</section>
-
-<section class="band" id="credits">
+<section class="band alt" id="credits">
   <div class="wrap">
     <p class="kicker">credit where it is due</p>
     <h2>The class's bibliographies</h2>
@@ -118,11 +110,20 @@
   </div>
 </section>
 
-<section class="band alt" id="works-cited">
+<section class="band" id="works-cited">
   <div class="wrap">
     <h2>Works Cited</h2>
     <p class="cited-key" id="citedKey"></p>
     <ol class="cited" id="cited"></ol>
+  </div>
+</section>
+
+<section class="band alt" id="changed">
+  <div class="wrap">
+    <p class="kicker">reflective statement</p>
+    <h2>How this map changed</h2>
+    <p class="lede">The map above is the evidence. This is the account of how I got to it.</p>
+    <div id="reflection"></div>
   </div>
 </section>
 

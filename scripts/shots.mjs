@@ -20,7 +20,7 @@ for (const [name, viewport, mobile] of [['desktop', { width: 1366, height: 860 }
   if (!mobile) { await page.screenshot({ path: 'public/img/v2/map.png', clip: { x: 0, y: 0, width: 1366, height: 854 } }); }
   await go('#e-dabls-mbad .mine', 600); await page.screenshot({ path: `${out}/${name}-2b-entry-text.png` });
   await go('#finds', 1500); await page.screenshot({ path: `${out}/${name}-3-finds.png` });
-  await go('#f-pbs-bead-museum'); await page.screenshot({ path: `${out}/${name}-4-find.png` });
+  await go('#f-hocking-ziggurat'); await page.screenshot({ path: `${out}/${name}-4-find.png` });
   await go('#f-clerard-lost-map'); await page.screenshot({ path: `${out}/${name}-4b-find-nopin.png` });
   await go('#ethics', 600); await page.screenshot({ path: `${out}/${name}-5-ethics.png` });
   await go('#carry', 600); await page.screenshot({ path: `${out}/${name}-5b-carry.png` });

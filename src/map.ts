@@ -13,6 +13,13 @@ const ROLE: Record<Place['role'], string> = {
   made: 'Made', exhibited: 'Exhibited', encountered: 'Encountered', community: 'Community', history: 'History', funding: 'Funding', archive: 'Archive',
 };
 
+/** How a place's role reads as a label on the map. */
+const HERE: Record<Place['role'], string> = {
+  made: 'Made here', exhibited: 'Shown here', encountered: 'Encountered here', community: 'Community', history: 'History', funding: 'Funded from here', archive: 'Archived here',
+};
+const near = (p: { lat?: number; lon?: number }) => p.lat! > 41 && p.lat! < 46.5 && p.lon! > -87.5 && p.lon! < -82;
+const SIDES: L.Direction[] = ['top', 'right', 'left', 'bottom'];
+
 /** Short label for hover: the part of a place name before the first comma or bracket. */
 const short = (name: string) => name.split(/[,(]/)[0].trim();
 
@@ -29,6 +36,8 @@ export class AtlasMap {
   private drawn: Drawn[] = [];
   private finds = new Map<string, { find: Find; marker: L.Marker | L.Circle }>();
   private pulses = L.layerGroup();
+  private labels = L.layerGroup();
+  private seeing: HTMLElement;
   private active: string | null = null;
   private filter: Geo | null = null;
   private findsOn = true;
@@ -37,7 +46,7 @@ export class AtlasMap {
   private caption: HTMLElement;
   private token = 0;
 
-  constructor(el: HTMLElement, private entries: Entry[], finds: Find[], private onPick: (id: string) => void) {
+  constructor(el: HTMLElement, private entries: Entry[], finds: Find[], private who: (ids: string[]) => string, private onPick: (id: string) => void) {
     this.map = L.map(el, { zoomControl: true, scrollWheelZoom: false, attributionControl: true, zoomSnap: 0.25 });
     this.map.attributionControl.setPosition('topright'); // the legend owns the bottom edge
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -48,11 +57,22 @@ export class AtlasMap {
     this.note = Object.assign(document.createElement('p'), { className: 'map-note', hidden: true });
     this.caption = Object.assign(document.createElement('p'), { className: 'map-caption', hidden: true });
     this.caption.setAttribute('aria-live', 'polite');
-    el.parentElement!.append(this.note, this.caption);
+    this.seeing = Object.assign(document.createElement('aside'), { className: 'seeing' });
+    this.seeing.setAttribute('aria-live', 'polite');
+    el.parentElement!.append(this.note, this.caption, this.seeing);
     this.pulses.addTo(this.map);
+    this.labels.addTo(this.map);
+    // rows in the "what you're looking at" panel fly to their place
+    this.seeing.addEventListener('click', (ev) => {
+      const li = (ev.target as HTMLElement).closest<HTMLElement>('[data-ll]');
+      if (!li) return;
+      const [lat, lon] = li.dataset.ll!.split(',').map(Number);
+      this.map.flyTo([lat, lon], Math.max(this.map.getZoom(), near({ lat, lon }) ? 14 : 6), { duration: still() ? 0 : 0.8 });
+    });
     this.draw();
     this.drawFinds(finds);
     this.overview(false);
+    this.explain(null);
     el.addEventListener('click', () => this.map.scrollWheelZoom.enable(), { once: true });
     // popup links jump to the entry instead of reloading the hash
     el.addEventListener('click', (ev) => {
@@ -158,18 +178,22 @@ export class AtlasMap {
     this.say('');
     this.restyle();
     this.pulses.clearLayers();
+    this.labels.clearLayers();
     this.map.closePopup();
+    this.explain(id);
     if (!id) return;
     if (id.startsWith('find:')) {
       const f = this.finds.get(id.slice(5));
       if (!f) return;
       const { lat, lon } = f.find.place;
-      this.map.flyTo([lat!, lon!], Math.max(13, Math.min(this.map.getZoom(), 14)), { duration: still() ? 0 : 0.8 });
+      if (lat != null) {
+        this.map.flyTo([lat, lon!], Math.max(13, Math.min(this.map.getZoom(), 14)), { duration: still() ? 0 : 0.8 });
+        this.tag([lat, lon!], f.find.place.precision === 'area' ? 'Somewhere around here' : 'This is where', short(f.find.place.name), 'top', true);
+      }
       return;
     }
     const e = this.entries.find((x) => x.id === id);
     // Frame the entry's Michigan places; far-off ones (a birthplace in Mississippi) stay drawn as lines leaving the frame.
-    const near = (p: Place) => p.lat! > 41 && p.lat! < 46.5 && p.lon! > -87.5 && p.lon! < -82;
     const places = e?.places.filter((p) => p.precision !== 'withhold' && p.lat != null && (!this.filter || p.geo === this.filter)) ?? [];
     const pts = places.filter(near).map((p) => [p.lat!, p.lon!] as [number, number]);
     for (const p of places) {
@@ -177,12 +201,50 @@ export class AtlasMap {
     }
     const lines = this.linesOf(id);
     if (!still()) for (const d of lines) d.layer.getElement()?.classList.add('pending');
+    places.filter(near).forEach((p, i) => this.tag([p.lat!, p.lon!], HERE[p.role] + (p.precision === 'area' ? ' · general area' : ''), short(p.name), SIDES[i % SIDES.length]));
     const after = () => { if (t === this.token) this.drawOn(id); };
     this.map.once('moveend', after);
     setTimeout(after, 1100); // if the view did not need to move
     const duration = still() ? 0 : 0.8;
     if (pts.length === 1) this.map.flyTo(pts[0], 13, { duration });
     else if (pts.length) this.map.flyToBounds(L.latLngBounds(pts), { paddingTopLeft: [50, 70], paddingBottomRight: [50, 90], maxZoom: 14, duration });
+  }
+
+  /** A paper label pinned to a place, so a dot is never just a dot. */
+  private tag(ll: [number, number], role: string, name: string, side: L.Direction, find = false) {
+    L.tooltip({ permanent: true, direction: side, className: `place-label${find ? ' is-find' : ''}`, offset: side === 'top' ? [0, -10] : side === 'bottom' ? [0, 10] : side === 'right' ? [10, 0] : [-10, 0], interactive: false })
+      .setLatLng(ll).setContent(`<b>${esc(role)}</b>${esc(name)}`).addTo(this.labels);
+  }
+
+  /** The panel on the map that says, in words, what is on screen right now. */
+  private explain(id: string | null) {
+    const row = (color: string, role: string, name: string, ll?: [number, number], extra = '') => `<li${ll ? ` data-ll="${ll[0]},${ll[1]}" tabindex="0"` : ''}><i style="--c:${color}"></i><span><b>${esc(role)}</b> ${esc(name)}${extra}</span></li>`;
+    if (!id) {
+      const n = this.entries.reduce((k, e) => k + e.places.filter((p) => p.precision !== 'withhold' && p.lat != null).length, 0);
+      this.seeing.innerHTML = `<p class="q-label">What you're looking at</p><h4>The whole map</h4><ul>
+        ${row('#111', 'Dots', `${n} places tied to ${this.entries.length} entries, coloured by kind of geography`)}
+        ${row('dashed', 'Dashed circles', 'general areas, on purpose')}
+        ${row('#ff3b1f', 'Red lines', 'entries to read alongside each other')}
+        ${row('find', 'Yellow diamonds', `${this.finds.size} sources my classmates found`)}</ul>
+        <p class="hint">Scroll to see one entry at a time.</p>`;
+      return;
+    }
+    if (id.startsWith('find:')) {
+      const f = this.finds.get(id.slice(5))?.find;
+      if (!f) { this.seeing.innerHTML = `<p class="q-label">What you're looking at</p><h4>Nothing is pinned for this one</h4><p class="hint">This source has no single place. The note explains why.</p>`; return; }
+      this.seeing.innerHTML = `<p class="q-label">What you're looking at</p><h4>${esc(f.title)}</h4><ul>
+        ${row('find', f.place.precision === 'area' ? 'General area' : 'This is where', short(f.place.name), [f.place.lat!, f.place.lon!])}</ul>
+        <p class="hint">Found by ${esc(this.who(f.foundBy))}. The faded dots are my own entries nearby.</p>`;
+      return;
+    }
+    const e = this.entries.find((x) => x.id === id)!;
+    const shown = e.places.filter((p) => p.precision !== 'withhold' && p.lat != null);
+    const held = e.places.length - shown.length;
+    const links = e.connections.map((c) => this.entries.find((x) => x.id === c.to)?.title).filter(Boolean);
+    this.seeing.innerHTML = `<p class="q-label">What you're looking at</p><h4>${esc(e.title)}</h4><ul>
+      ${shown.map((p) => row(p.precision === 'area' ? 'dashed' : geoColor(p.geo), HERE[p.role], short(p.name), [p.lat!, p.lon!], near(p) ? '' : ' <em>far off the frame: follow the line, or click</em>')).join('')}
+      ${links.length ? row('#ff3b1f', 'Red lines', `read alongside ${links.join(', ')}`) : ''}</ul>
+      ${held ? `<p class="hint">${held} more ${held === 1 ? 'place is' : 'places are'} left off the map on purpose. See “Not pinned” in the entry.</p>` : ''}`;
   }
 
   private linesOf(id: string | null) {

@@ -232,7 +232,7 @@ kbd { font: 500 12px var(--mono); border: 1px solid var(--line); border-bottom-w
 .tour-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--red); }
 .tour-bar.run { animation: tourbar 9s linear forwards; }
 @keyframes tourbar { to { width: 100%; } }
-.map-caption { position: absolute; left: 50%; bottom: 64px; transform: translateX(-50%); z-index: 500; margin: 0; background: var(--tag); color: var(--ink); border: 1px solid var(--ink); padding: 8px 14px; font: 500 15px/1.35 var(--sans); max-width: min(90%, 440px); text-align: center; box-shadow: 3px 3px 0 var(--ink); animation: slap .28s cubic-bezier(.3,1.6,.5,1); }
+.map-caption { position: absolute; left: 50%; top: 66px; transform: translateX(-50%); z-index: 500; margin: 0; background: var(--tag); color: var(--ink); border: 1px solid var(--ink); padding: 8px 14px; font: 500 15px/1.35 var(--sans); max-width: min(90%, 440px); text-align: center; box-shadow: 3px 3px 0 var(--ink); animation: slap .28s cubic-bezier(.3,1.6,.5,1); }
 .map-caption[hidden] { display: none; }
 @keyframes slap { from { transform: translateX(-50%) scale(1.12) rotate(-1.5deg); opacity: 0; } to { transform: translateX(-50%) scale(1) rotate(0); opacity: 1; } }
 .leaflet-tooltip.tip { background: var(--ink); color: var(--paper); border: 0; border-radius: 0; box-shadow: none; font: 500 12px/1.35 var(--sans); padding: 5px 8px; }
@@ -333,7 +333,7 @@ a.by { color: inherit; font-weight: 500; }
   .tour button { padding: 0 10px; min-height: 36px; }
   .tour .txt { display: none; }
   .map-note { top: 52px; }
-  .map-caption { bottom: 52px; font-size: 13px; }
+  .map-caption { top: 52px; font-size: 13px; }
   .stop { scroll-margin-top: calc(40dvh + 8px); }
   .finds { margin-top: 64px; }
 }
@@ -342,3 +342,44 @@ a.by { color: inherit; font-weight: 500; }
   .tour-bar.run { width: 100%; }
   .btn:hover { transform: none; }
 }
+
+
+/* ---------- map explains itself: labels on places, and a panel in words ---------- */
+.leaflet-tooltip.place-label { background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 0; box-shadow: 2px 2px 0 var(--ink); font: 500 12px/1.3 var(--sans); padding: 4px 8px; white-space: nowrap; max-width: none; animation: label-in .3s cubic-bezier(.3,1.5,.5,1) both; animation-delay: .7s; }
+.leaflet-tooltip.place-label b { display: block; font: 500 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--red); }
+.leaflet-tooltip.place-label.is-find { background: var(--tag); }
+.leaflet-tooltip.place-label.is-find b { color: var(--ink); }
+.leaflet-tooltip.place-label::before { display: none; }
+@keyframes label-in { from { opacity: 0; scale: 1.12; } to { opacity: 1; scale: 1; } }
+.seeing { position: absolute; left: 12px; bottom: 52px; z-index: 500; width: min(320px, calc(100% - 24px)); max-height: 46%; overflow: auto; background: var(--paper); border: 1px solid var(--ink); box-shadow: 4px 4px 0 var(--tag); padding: 10px 12px 12px; }
+.seeing .q-label { margin-bottom: 2px; }
+.seeing h4 { font: 500 17px/1.2 var(--sans); letter-spacing: -.01em; margin: 0 0 8px; }
+.seeing ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 5px; font: 400 13px/1.35 var(--sans); }
+.seeing li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: start; }
+.seeing li[data-ll] { cursor: pointer; }
+.seeing li[data-ll]:hover span, .seeing li[data-ll]:focus-visible span { text-decoration: underline; }
+.seeing li i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); border: 1px solid var(--ink); margin-top: 4px; }
+.seeing li i[style*="dashed"] { background: transparent; border-style: dashed; width: 12px; height: 12px; margin-top: 3px; }
+.seeing li i[style*="find"] { background: var(--tag); border-radius: 0; transform: rotate(45deg); width: 9px; height: 9px; }
+.seeing li i[style*="ff3b1f"] { height: 0; border: 0; border-top: 2px solid var(--red); border-radius: 0; width: 14px; margin-top: 8px; }
+.seeing li b { font-weight: 600; }
+.seeing li em { display: block; font-style: normal; color: var(--grey); font-size: 12px; }
+.seeing .hint { font: 400 12px/1.4 var(--sans); color: var(--grey); margin: 8px 0 0; }
+
+/* ---------- condensed reading ---------- */
+.more { margin: -4px 0 14px; }
+.more summary { font: 500 13px var(--sans); color: var(--ink); cursor: pointer; list-style: none; display: inline-block; border-bottom: 1px solid var(--ink); }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: ' +'; }
+.more[open] summary { display: none; }
+.more[open] { margin-top: 0; }
+.keyfold { border-top: 1px solid var(--line); margin-top: 14px; }
+.keyfold .keys { margin: 0; }
+.find .folds { margin: 18px 0; }
+.find .fold-body .note { margin-bottom: 10px; }
+.lede { font-size: 19px; max-width: 60ch; margin: -16px 0 28px; color: #3a3833; }
+@media (max-width: 860px) {
+  .seeing { display: none; } /* the tour bar already names the stop; labels on the map do the pointing */
+  .leaflet-tooltip.place-label { font-size: 11px; padding: 3px 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .leaflet-tooltip.place-label { animation: none; } }

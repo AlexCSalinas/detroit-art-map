@@ -30,6 +30,12 @@ const creditLink = (id: string) => `<a class="by" href="#credit-${esc(id)}">${es
 const list = (xs: string[]) => xs.length < 2 ? xs.join('') : xs.length === 2 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`;
 const credit = (ids: string[]) => list(ids.map(creditLink));
 
+/** Show the first paragraph; tuck the rest behind a "keep reading" toggle so the column stays skimmable. */
+function gist(text: string, more = 'Keep reading'): string {
+  const [first, ...rest] = text.split(/\n\s*\n/);
+  return md(first) + (rest.length ? `<details class="more"><summary>${more}</summary>${md(rest.join('\n\n'))}</details>` : '');
+}
+
 // ---------- intro ----------
 const introDoc = doc('intro');
 const title = [...introDoc.sections.keys()].length ? section(introDoc, 'title').text : '';
@@ -84,9 +90,8 @@ function entryHtml(e: Entry, i: number): string {
   </header>
   ${hero ? fig(hero, 'hero-img') : ''}
   ${lead ? quote(lead) : ''}
-  ${mine('Annotation') ? `<div class="mine">${md(mine('Annotation'))}</div>` : ''}
+  ${mine('Annotation') ? `<div class="mine">${gist(mine('Annotation'))}</div>` : ''}
   ${mine('Question for continued engagement') ? `<div class="mine question"><span class="q-label">A question I'm still carrying</span>${md(mine('Question for continued engagement'))}</div>` : ''}
-  ${mine('Ethics note') ? `<aside class="ethics-note"><span class="q-label">Ethics note</span>${md(mine('Ethics note'))}</aside>` : ''}
   ${missing.length ? `<p class="todo"><b>[to write: ${missing.map((h) => h.toLowerCase()).join(' · ')}]</b><small>src/content/writing/entries/${e.id}.md</small></p>` : ''}
   ${geos.length ? `<div class="geos" data-entry="${e.id}">
     <p class="q-label">Five geographies: pick one</p>
@@ -94,6 +99,7 @@ function entryHtml(e: Entry, i: number): string {
     ${geos.map((g, j) => `<div class="geo-text" data-geo="${g.id}" ${j ? 'hidden' : ''}><p class="geo-q">${esc(g.question)}</p><p>${md(e.geographies[g.id]!, true)}</p></div>`).join('')}
   </div>` : ''}
   <div class="folds">
+    ${mine('Ethics note') ? fold('Ethics note: what this entry leaves out', md(mine('Ethics note'))) : ''}
     ${fold('Background', `<p class="medium">${esc(e.medium)}</p>${md(e.background)}${e.present ? `<p class="present"><b>As of ${esc(e.present.asOf)}</b> ${md(e.present.text, true)}</p>` : ''}`)}
     ${gallery.length ? fold(`More images <span>${gallery.length}</span>`, `<div class="gallery">${gallery.map((g) => fig(g)).join('')}</div>`) : ''}
     ${more.length ? fold(`In their words <span>+${more.length}</span>`, more.map(quote).join('')) : ''}
@@ -123,7 +129,7 @@ function showGeo(box: Element, g: string) {
 $('index').innerHTML = ENTRIES.map((e, i) => `<li><a href="#e-${e.id}"><span>${pad(i + 1)}</span><b>${esc(e.title)}</b><i>${esc(e.artists.split(/[;,]/)[0])}</i></a></li>`).join('');
 
 // ---------- found by the class ----------
-$('findsIntro').innerHTML = writing('class', 'Found by the class');
+$('findsIntro').innerHTML = `<div class="mine">${gist(section(doc('class'), 'Found by the class').text, 'How I chose them')}</div>`;
 $('findsIndex').innerHTML = FINDS.map((f) => `<li><a href="#f-${f.id}"><span class="dia"></span><b>${esc(f.title)}</b><i>${esc(list(f.foundBy.map(nameOf)))}</i></a></li>`).join('');
 $('findList').innerHTML = FINDS.map(findHtml).join('');
 $('findsCount').textContent = `(${FINDS.length})`;
@@ -143,9 +149,10 @@ function findHtml(f: Find, i: number): string {
   ${f.youtube ? `<button type="button" class="yt" data-yt="${esc(f.youtube)}" style="background-image:url(https://i.ytimg.com/vi/${esc(f.youtube)}/hqdefault.jpg)" aria-label="Play the video here: ${esc(f.title)}"><span>▶ Play it here</span></button>` : ''}
   ${f.quote ? `<blockquote><p>${esc(f.quote.text)}</p><footer>${esc(f.quote.speaker)} ${md(`(${f.quote.cite})`, true)}</footer></blockquote>` : ''}
   <div class="mine">${md(f.why)}</div>
-  <p class="note">${md(f.note, true)}</p>
-  <p class="place">${where}</p>
-  ${f.alongside.length ? `<ul class="alongside">${f.alongside.map((a) => { const o = byId.get(a.to); return o ? `<li><a href="#e-${o.id}">${esc(o.title)}</a> ${md(a.reason, true)}</li>` : ''; }).join('')}</ul>` : ''}
+  <div class="folds">
+    <details class="fold"><summary>The facts, and where it is</summary><div class="fold-body"><p class="note">${md(f.note, true)}</p><p class="place">${where}</p></div></details>
+    ${f.alongside.length ? `<details class="fold"><summary>Talks to my entries <span>${f.alongside.length}</span></summary><div class="fold-body"><ul class="alongside">${f.alongside.map((a) => { const o = byId.get(a.to); return o ? `<li><a href="#e-${o.id}">${esc(o.title)}</a> ${md(a.reason, true)}</li>` : ''; }).join('')}</ul></div></details>` : ''}
+  </div>
   <p class="find-go"><a class="btn solid" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.cta)} ↗</a><a class="cite-jump" href="#${citeId(f.cite)}">full citation</a></p>
 </article>`;
 }
@@ -235,7 +242,7 @@ $('cited').innerHTML = sorted.map((c) => `<li id="${citeId(c.key)}">${md(c.full,
 const stops = [...document.querySelectorAll<HTMLElement>('.stop')];
 const stopTitle = (el: HTMLElement) => el.querySelector('h3')?.textContent ?? '';
 const goTo = (el: HTMLElement | null) => el?.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
-const atlas = new AtlasMap($('map'), ENTRIES, FINDS, (id) => goTo(document.getElementById(id.startsWith('find:') ? `f-${id.slice(5)}` : `e-${id}`)));
+const atlas = new AtlasMap($('map'), ENTRIES, FINDS, (ids) => list(ids.map(nameOf)), (id) => goTo(document.getElementById(id.startsWith('find:') ? `f-${id.slice(5)}` : `e-${id}`)));
 let current: string | null = null;
 const io = new IntersectionObserver((items) => {
   const vis = items.filter((i) => i.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
