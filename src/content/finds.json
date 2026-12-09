@@ -13,7 +13,7 @@
       "reason": "A public mural on a commercial building. The street position comes from OpenStreetMap, not the article"
     },
     "geo": "representational",
-    "note": "The mural is nine stories tall and reworks Vermeer with the Detroit Tigers' gothic D as the earring; patches on the figure's shirt name Black-owned businesses, including Apex Bar (AFAR 2026). James co-founded the BLKOUT Walls mural festival with Thomas \"Detour\" Evans and Max Sansing in 2021 (AFAR 2026). The article is sponsored content paid for by Visit Detroit and has no byline, so I read it as tourism writing that happens to quote the artist. To hear James at length, the *Detroit is Different* episode with her is in the bibliography of a classmate whose PDF has no name on it (Frazier 2025).",
+    "note": "The mural is nine stories tall and reworks Vermeer with the Detroit Tigers' gothic D as the earring; patches on the figure's shirt name Black-owned businesses, including Apex Bar (AFAR 2026). James co-founded the BLKOUT Walls mural festival with Thomas \"Detour\" Evans and Max Sansing in 2021 (AFAR 2026). The article is sponsored content paid for by Visit Detroit and has no byline, so I read it as tourism writing that happens to quote the artist.",
     "quote": {
       "text": "art can feel so elitist and exclusionary, and I want people to feel like, ‘This [art] is mine, this belongs to me.’",
       "speaker": "Sydney G. James",
@@ -34,79 +34,6 @@
     ]
   },
   {
-    "id": "malice-green-mural",
-    "kind": "interview",
-    "title": "A mural for Malice Green",
-    "who": "Sydney G. James, with Bakpak Durden, Ijania Cortez and Cyrah Powers",
-    "year": "2020",
-    "place": {
-      "name": "Highland Park, on the side of the gallery James co-owns",
-      "lat": 42.4100942,
-      "lon": -83.1117576,
-      "precision": "area",
-      "reason": "The interview names the gallery and the city but gives no address, so this is drawn at neighborhood level"
-    },
-    "geo": "historical",
-    "note": "Malice Green was unarmed when plainclothes Detroit police officers killed him in 1992; an earlier memorial mural by Bennie White Jr. had been demolished (Randolph 2020). James's crowdfunding campaign met its goal in less than a day, her assistants included Bakpak Durden, Ijania Cortez and Cyrah Powers, and the unveiling was set for June 19, 2020 (Randolph 2020). The interview was published before the mural was finished. I have not confirmed its condition today.",
-    "quote": {
-      "text": "So, I’m painting Malice Green because he became a symbol and we need that symbol.",
-      "speaker": "Sydney G. James",
-      "cite": "Randolph 2020"
-    },
-    "why": "This is the same mentorship line my Durden entry draws, seen at work: Durden is on the scaffold as James's assistant. It is also a mural that replaces a mural. The first memorial was torn down, which is a reason to map public art carefully, and soon.",
-    "url": "https://outliermedia.org/malice-green-mural-detroit-sydney-g-james/",
-    "cta": "Read the interview",
-    "cite": "Randolph 2020",
-    "foundBy": [
-      "anon-a"
-    ],
-    "alongside": [
-      {
-        "to": "bakpak-durden",
-        "reason": "Durden assisted James on this wall (Randolph 2020)."
-      },
-      {
-        "to": "firearm-data-ethics",
-        "reason": "Another case where a mural is asked to answer violence; here the artist sets the terms."
-      }
-    ]
-  },
-  {
-    "id": "pbs-bead-museum",
-    "kind": "video",
-    "title": "Dabls on camera: “Anyone can come”",
-    "who": "Olayami Dabls and Maurice Cox · PBS NewsHour",
-    "year": "2019",
-    "place": {
-      "name": "MBAD African Bead Museum, Grand River Avenue at West Grand Boulevard, Detroit",
-      "lat": 42.3562,
-      "lon": -83.1075,
-      "precision": "exact",
-      "reason": "Public museum campus; drawn a few steps from my own pin for the museum so both stay visible"
-    },
-    "geo": "social",
-    "note": "The segment describes a bead gallery and 18 outdoor sculptures covering a city block, and says the museum has given its neighborhood two decades of stability (Geist 2019). Dabls says of the campus, \"You can access it 24/7. Anyone can come\" (Geist 2019). Maurice Cox, the city's former planning director, says Dabls has \"begun to show us how the city can recover in increments,\" and also that the corner building's roof had caved in and was waiting for investment (Geist 2019). James Diamond's bibliography adds a 2026 AFAR piece in which Dabls walks the surrounding neighborhood; it is sponsored by Visit Detroit (AFAR 2026b).",
-    "quote": {
-      "text": "Just because a person is poor, just because a person is homeless, just because a person doesn’t have anything, they still can have an appreciation for art.",
-      "speaker": "Olayami Dabls",
-      "cite": "Geist 2019"
-    },
-    "why": "My entry on the museum is built from a foundation's book. This is four minutes of Dabls talking, and it changes the entry: the book calls him a culture keeper, and here a city official calls him a model for planning. I want both descriptions on the map, because the second one is how artists end up in redevelopment plans.",
-    "url": "https://www.pbs.org/newshour/show/this-detroit-bead-museum-honors-an-african-legacy-while-modeling-revitalization",
-    "cta": "Watch with the transcript",
-    "cite": "Geist 2019",
-    "foundBy": [
-      "anon-b"
-    ],
-    "youtube": "hFa2KW2MfLo",
-    "alongside": [
-      {
-        "to": "dabls-mbad",
-        "reason": "The same museum, in Dabls's voice and a city planner's (Geist 2019)."
-      }
-    ]
-  },
-  {
     "id": "hocking-ziggurat",
     "kind": "scholarship",
     "title": "Ziggurat and Fisher Body 21",
@@ -120,13 +47,13 @@
       "reason": "The work no longer exists and stood inside a closed factory, so this marks the area only, not a place to visit"
     },
     "geo": "material",
-    "note": "Over eight months Hocking stacked 6,201 wooden floor blocks, once shock absorbers under factory machinery, into a ziggurat inside the abandoned plant; the Environmental Protection Agency later destroyed it while clearing hazardous materials (Küttel 2024, 155). Küttel sets it beside Dabls's *Iron Teaching Rocks How to Rust*, which is made of iron, mirrors, rocks and wood found in the city and \"still exists today\" (Küttel 2024, 149, 153). In the interview four classmates cite, Hocking describes his family as Cornish copper miners and talks about the labor in the piece (VanZandt 2019).",
+    "note": "Over eight months Hocking stacked 6,201 wooden floor blocks, once shock absorbers under factory machinery, into a ziggurat inside the abandoned plant; the Environmental Protection Agency later destroyed it while clearing hazardous materials (Küttel 2024, 155). Küttel sets it beside Dabls's *Iron Teaching Rocks How to Rust*, which is made of iron, mirrors, rocks and wood found in the city and \"still exists today\" (Küttel 2024, 149, 153). In the interview three classmates cite, Hocking describes his family as Cornish copper miners and talks about the labor in the piece (VanZandt 2019).",
     "quote": {
       "text": "always just going through this cycle of death and rebirth and life and death and rebirth.",
       "speaker": "Scott Hocking, on nature",
       "cite": "Küttel 2024, 155"
     },
-    "why": "Five classmates cited Hocking or Küttel, more than any other source in the class, so this is the nearest thing we have to a shared reading. It belongs here because it is a pin for something that is gone. The dashed circle says: this happened here, and you cannot go and see it.",
+    "why": "Four classmates cited Hocking or Küttel, more than any other source in the class, so this is the nearest thing we have to a shared reading. It belongs here because it is a pin for something that is gone. The dashed circle says: this happened here, and you cannot go and see it.",
     "url": "https://doi.org/10.5194/gh-79-149-2024",
     "cta": "Read the open-access article",
     "cite": "Küttel 2024",
@@ -134,8 +61,7 @@
       "foote",
       "ilgen",
       "wu",
-      "swatek",
-      "anon-b"
+      "swatek"
     ],
     "alongside": [
       {
@@ -234,7 +160,7 @@
       "reason": "The interview names the neighborhood, not the stores. Their sidewalks are where residents were filmed, so no store is pinned"
     },
     "geo": "social",
-    "note": "Stovall, born and raised in Detroit, staged dance performances on the sidewalks and lots outside liquor stores in McDougall-Hunt, where she counts eight stores in less than half a square mile, and talked with the people who stopped (Bucknell n.d.). She says she never approaches anyone to ask for an interview (Bucknell n.d.). Video from the project was shown in the 2017 Whitney Biennial, and her book *Liquor Store Theatre* followed in 2020 (Bucknell n.d.; Stovall 2020). The book is in the bibliography of a classmate whose PDF carries no name.",
+    "note": "Stovall, born and raised in Detroit, staged dance performances on the sidewalks and lots outside liquor stores in McDougall-Hunt, where she counts eight stores in less than half a square mile, and talked with the people who stopped (Bucknell n.d.). She says she never approaches anyone to ask for an interview (Bucknell n.d.). Video from the project was shown in the 2017 Whitney Biennial, and her book *Liquor Store Theatre* followed in 2020 (Bucknell n.d.).",
     "quote": {
       "text": "I don’t approach people and ask them to be interviewed for the project, ever.",
       "speaker": "Maya Stovall",
@@ -245,8 +171,7 @@
     "cta": "Read the interview",
     "cite": "Bucknell n.d.",
     "foundBy": [
-      "ilgen",
-      "anon-a"
+      "ilgen"
     ],
     "alongside": [
       {
@@ -336,44 +261,6 @@
       {
         "to": "snowden",
         "reason": "Snowden appears in the MOCAD exhibition this essay accompanies (Museum of Contemporary Art Detroit 2024)."
-      }
-    ]
-  },
-  {
-    "id": "grand-river-4731",
-    "kind": "article",
-    "title": "“Here’s your eviction”",
-    "who": "Thirty-one artists · Allied Media Projects",
-    "year": "2019",
-    "place": {
-      "name": "4731 Grand River Avenue, Detroit",
-      "lat": 42.3474683,
-      "lon": -83.0864978,
-      "precision": "exact",
-      "reason": "A former furniture showroom used as public studio space, now a nonprofit's headquarters; not a residence"
-    },
-    "geo": "material",
-    "note": "The building had given cheap studio space to 31 artists and been an arts incubator since 2001; its owners bought it for $185,000 in 2000 and sold it in 2018 for $1 million to Allied Media Projects, which planned a headquarters, and the artists were evicted in 2019 (Kurth 2019). Kurth quotes Jenny Lee of Allied Media Projects: \"It sucks that our vision has to come at the cost of artists who have used and loved that space\" (Kurth 2019).",
-    "quote": {
-      "text": "It was artists moving back to Detroit that started the renaissance, and now those are the people getting pushed out.",
-      "speaker": "Pat Domanski, painter",
-      "cite": "Kurth 2019"
-    },
-    "why": "This one is uncomfortable in a useful way. Allied Media Projects sponsors the community technology work behind my Mother Cyborg entry, and here it is the buyer whose plans displace artists. There is no villain in the article, only a price going from $185,000 to $1 million. Material geography means following that number.",
-    "url": "https://bridgemi.com/urban-affairs/thanks-making-detroit-cool-artists-heres-your-eviction/",
-    "cta": "Read the article",
-    "cite": "Kurth 2019",
-    "foundBy": [
-      "anon-b"
-    ],
-    "alongside": [
-      {
-        "to": "mother-cyborg",
-        "reason": "The Detroit Community Technology Project is a sponsored project of Allied Media Projects, the buyer here (Detroit Community Technology Project 2016; Kurth 2019)."
-      },
-      {
-        "to": "heidelberg-good-shepherd",
-        "reason": "Panton's question about who holds the land, with a sale price attached."
       }
     ]
   },

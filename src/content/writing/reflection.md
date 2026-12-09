@@ -41,7 +41,7 @@ Each change in my thinking became a decision you can see on this page.
 - **Dates on the present.** Anything about how a place is "now" sits in a note with a date, because murals and galleries change faster than web pages.
 - **No quiz, no passport.** Each entry ends with a question I cannot answer yet, instead of one I can grade. The map has a "play" button, but it only moves you through the entries; nothing is collected or scored.
 - **Different stops.** Of the game's five landmarks, only Heidelberg is still an entry, and it now shares that entry with a developer's campus and a question about land (Panton 2026). Rivera's murals came back through Claire Winans's source, which asks what an artist can say with a patron's money (Flattley 2024).
-- **Credit.** Fourteen sources came from classmates. Each one is drawn as a yellow diamond with its finder's name, so that a reader can tell my reading from theirs.
+- **Credit.** Eleven sources came from classmates. Each one is drawn as a yellow diamond with its finder's name, so that a reader can tell my reading from theirs.
 
 ## Continuing responsibility
 <!-- An unresolved question, plus a concrete strategy for further engagement. -->
