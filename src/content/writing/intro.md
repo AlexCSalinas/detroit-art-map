@@ -28,6 +28,6 @@ e.g. who you are, where you're writing from (Ann Arbor, UMMA), what this map doe
 -->
 <!-- DRAFT: written from the facts and sources on this page and from the version 1 code in legacy/. Revise so it sounds like you, and add what only you know. -->
 
-I'm writing from Ann Arbor, as a University of Michigan student in Dr. Brandel's course, about 36 miles west of downtown Detroit. What I know here comes through the course, published interviews, and museum and foundation web pages. It does not come from living in the neighborhoods on the map.
+I'm writing from Ann Arbor, as a University of Michigan student in Dr. Brandel's course, about 36 miles west of downtown Detroit. What I know here comes through the course, published interviews, and museum and foundation web pages. I have not lived in the neighborhoods on the map.
 
-Eleven entries and eleven sources borrowed from classmates make a syllabus-sized sample. It leans toward artists whom museums, foundations and magazines have already written about, because those are the artists I could cite. Where I could not read a source in full, or where two sources disagree, the entry says so under "research notes." Please read this as one student's route through the material and not as a guide to Detroit art.
+Eleven entries and eleven sources borrowed from classmates make a syllabus-sized sample. It leans toward artists whom museums, foundations and magazines have already written about, because those are the artists I could cite. Where I could not read a source in full, or where two sources disagree, the entry says so under "research notes." Please read it as one student's route through the material.

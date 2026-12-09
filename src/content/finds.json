@@ -273,7 +273,7 @@
     "place": {
       "name": "No place: a website that covered the whole city",
       "precision": "withhold",
-      "reason": "There is nothing to pin. That is the point of including it"
+      "reason": "There is nothing to pin, which is why it is here"
     },
     "geo": "representational",
     "note": "Clerard started the Detroit Mural Project website in 2016, later renamed The Detroit Museum of Public Art, photographed every piece himself and recorded each one's geographic coordinates; he took the site down in 2020 because he could not afford to maintain it, and the record is now a few spreadsheets only he can open (Overall 2024). In 2022 the city launched its own mural map, which Sharp introduces as coming \"after years of penalizing and white-washing independent and unauthorized street art\" (Sharp 2022b).",
@@ -386,7 +386,7 @@
       "speaker": "Marcus Lyon",
       "cite": "Kresge Foundation 2020"
     },
-    "why": "James found another atlas of Detroit, and it does something mine only gestures at. My lines to Mississippi and Chihuahua are two artists' birthplaces. This project drew a migration line for each of a hundred people, with their consent and their DNA. It is a reminder that the web of places behind a city is made of people first and artworks second.",
+    "why": "James found another atlas of Detroit, and it does something mine only gestures at. My lines to Mississippi and Chihuahua are two artists' birthplaces. This project drew a migration line for each of a hundred people, with their consent and their DNA, so its web is made of people where mine is made of artworks.",
     "url": "https://kresge.org/news-views/book-presents-portrait-of-detroit-through-100-detroiters-images-lives-dna/",
     "cta": "Read the announcement",
     "cite": "Kresge Foundation 2020",

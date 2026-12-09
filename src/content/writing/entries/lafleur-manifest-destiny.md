@@ -11,9 +11,9 @@ Cite as (Author Year), e.g. (Christian 2022, 18).
 -->
 <!-- DRAFT: written from the cited facts in entries.json. Revise so it sounds like you; keep the (Author Year) citations. -->
 
-*Manifest Destiny* was installed at Library Street Collective and in the Belt alley, in the part of downtown that LaFleur describes as about 90 percent white in a city that is about 85 percent Black (Catlow 2019). Those are her figures from a 2019 interview, not census data, and I cite them as her claim. Through Afrofuturism, with workshops on quantum futurism, 3D printing and a three-day session imagining Detroit in 2040, the exhibition treats the future as something Black Detroiters plan, not something planned for them (Catlow 2019).
+*Manifest Destiny* was installed at Library Street Collective and in the Belt alley, in the part of downtown that LaFleur describes as about 90 percent white in a city that is about 85 percent Black (Catlow 2019). Those are her figures from a 2019 interview, not census data, and I cite them as her claim. Through Afrofuturism, with workshops on quantum futurism, 3D printing and a three-day session imagining Detroit in 2040, the exhibition treats the future as something Black Detroiters plan for themselves (Catlow 2019).
 
-Read alongside Panton's account of the same gallery's founders building the Shepherd campus on the east side (Panton 2026), it suggests an uncomfortable overlap: a show that named downtown's exclusions was hosted by people who are helping to remake the city. LaFleur's own line holds both facts at once: "You cannot heal that which you do not acknowledge exists" (Catlow 2019).
+Read alongside Panton's account of the same gallery's founders building the Shepherd campus on the east side (Panton 2026), it suggests an uncomfortable overlap: a show that named downtown's exclusions was hosted by people who are helping to remake the city. In LaFleur's words, "You cannot heal that which you do not acknowledge exists" (Catlow 2019).
 
 ## Question for continued engagement
 <!-- One specific question this entry leaves open for you. -->

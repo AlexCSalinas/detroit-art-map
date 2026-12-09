@@ -13,7 +13,7 @@ Cite as (Author Year), e.g. (Christian 2022, 18).
 
 UMMA is where this map is written from, so it gets an entry instead of being treated as neutral ground. The museum says the university has offered free access to a campus art gallery since 1856, "years before the great civic art museums in Detroit, Toledo, or Chicago were founded" (UMMA n.d.). Its Detroit programming over the last decade includes the 2015 Tyree Guyton exhibition (UMMA 2015), a 2018 show on Gertrude Kasle's Detroit gallery that its director tied to the university's "strategic commitment to supporting Detroit" (Hawkins 2018), a 2021 teaching installation of Detroit and Southeast Michigan artists (UMMA 2021), and Mario Moore's talk in 2025 (UMMA 2025).
 
-Read alongside the Heidelberg entry, a pattern shows: in these examples, Detroit artists come to Ann Arbor once they are established. "In & Out of UMMA" names a course. It also names a direction of travel that I want to keep noticing.
+Read alongside the Heidelberg entry, a pattern shows: in these examples, Detroit artists come to Ann Arbor once they are established. The course title, "In & Out of UMMA," also describes a direction of travel that I want to keep noticing.
 
 ## Question for continued engagement
 <!-- One specific question this entry leaves open for you. -->

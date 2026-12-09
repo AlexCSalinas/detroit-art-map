@@ -11,7 +11,7 @@ Cite as (Author Year), e.g. (Christian 2022, 18).
 -->
 <!-- DRAFT: written from the cited facts in entries.json. Revise so it sounds like you; keep the (Author Year) citations. -->
 
-The MBAD African Bead Museum is connected to the corner of Grand River and West Grand Boulevard, and also to Canton, Mississippi, where Dabls was born in 1948 (Christian 2022, 29). Through salvage (scrap wood, iron, broken mirror, painted dots) he turned a block that had "debris and trash everywhere" into eighteen outdoor installations (Christian 2022, 19, 110). The materials do the teaching. He says beads gave him "a softer inroad to expose my people to African culture" (Christian 2022, 56).
+The MBAD African Bead Museum is connected to the corner of Grand River and West Grand Boulevard, and also to Canton, Mississippi, where Dabls was born in 1948 (Christian 2022, 29). Through salvage (scrap wood, iron, broken mirror, painted dots) he turned a block that had "debris and trash everywhere" into eighteen outdoor installations (Christian 2022, 19, 110). The materials do the teaching: he says beads gave him "a softer inroad to expose my people to African culture" (Christian 2022, 56).
 
 Read alongside Heidelberg, which Panton places with Dabls in a "triangular circuit" of artist-built sites (Panton 2026), the museum suggests that some of Detroit's most important art institutions were built by artists themselves, years before a foundation recognized them. The line from this corner to the Kresge Foundation in Troy is on the map on purpose: Dabls arrived in 1998, and the Eminent Artist award came in 2022 (Christian 2022, 9, 19).
 

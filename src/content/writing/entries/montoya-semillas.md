@@ -25,4 +25,4 @@ The exhibition closed in November 2022. Where does a show like this live afterwa
 <!-- One choice my map makes is ___. That choice could obscure or imply ___. I will address this by ___. -->
 <!-- DRAFT: written from the cited facts in entries.json. Revise so it sounds like you; keep the (Author Year) citations. -->
 
-One choice my map makes is to mark Chihuahua only at city level and not to pin a parish or a family home. That could flatten a specific family's story into "Mexico." I address this by keeping Montoya's own words at the top of the entry and by treating his family's places as theirs to share, not mine to locate.
+One choice my map makes is to mark Chihuahua only at city level and not to pin a parish or a family home. That could flatten a specific family's story into "Mexico." I address this by keeping Montoya's own words at the top of the entry and by leaving it to his family to share their own places.
